@@ -359,6 +359,18 @@
       "description": "Hanime1 的第三方原生 iOS 客户端（未签名 IPA）。"
     },
     {
+      "id": "jhentai",
+      "name": "JHenTai",
+      "type": "github",
+      "repo": "jiangtian616/JHenTai",
+      "asset_regex": "^JHenTai_.*\\.ipa$",
+      "developer": "jiangtian616",
+      "subtitle": "Cross-platform E-Hentai manga app",
+      "category": "entertainment",
+      "tintColor": "#7C3AED",
+      "description": "使用 Flutter 开发的跨平台 E-Hentai / ExHentai 漫画阅读客户端。"
+    },
+    {
       "id": "reynard-browser",
       "name": "Reynard Browser",
       "type": "github",

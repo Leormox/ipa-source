@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-20T20:30:17Z",
+          "date": "2026-12-20T21:11:22Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -899,6 +899,37 @@
       "screenshotURLs": []
     },
     {
+      "name": "JHenTai",
+      "bundleIdentifier": "top.jtmonster.jhentai",
+      "developerName": "jiangtian616",
+      "subtitle": "Cross-platform E-Hentai manga app",
+      "localizedDescription": "使用 Flutter 开发的跨平台 E-Hentai / ExHentai 漫画阅读客户端。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/jhentai.png",
+      "tintColor": "#7C3AED",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "8.0.18",
+          "date": "2026-10-23T15:40:51Z",
+          "localizedDescription": "- 修复解锁归档时出现卡解析Ⅰ的异常问题\n\n--------------------\n\n- Fix the bug that caused a parsing error I when unlocking archives.",
+          "downloadURL": "https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18/JHenTai_8.0.18%2B344.ipa",
+          "size": 13027008,
+          "buildVersion": "344",
+          "minOSVersion": "13.0",
+          "sha256": "9da792f811e7a201adc96d281b5610915c1c9e28adc47d13a9bfef46cc4cc181"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Auth identity",
+          "NSPhotoLibraryAddUsageDescription": "Pick up image to search",
+          "NSPhotoLibraryUsageDescription": "Pick up image to search"
+        }
+      },
+      "screenshotURLs": []
+    },
+    {
       "name": "Reynard Browser",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
@@ -935,10 +966,10 @@
   ],
   "news": [
     {
-      "title": "自动同步完成 (27 个应用)",
+      "title": "自动同步完成 (28 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-20 · 每 6 小时自动更新",
-      "date": "2026-12-20T20:30:24Z",
+      "date": "2026-12-20T21:11:30Z",
       "tintColor": "#4F46E5",
       "notify": false
     }
