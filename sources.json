@@ -357,6 +357,24 @@
       "category": "entertainment",
       "tintColor": "#E11D48",
       "description": "Hanime1 的第三方原生 iOS 客户端（未签名 IPA）。"
+    },
+    {
+      "id": "reynard-browser",
+      "name": "Reynard Browser",
+      "type": "github",
+      "repo": "minh-ton/reynard-browser",
+      "extensions": [
+        ".tipa"
+      ],
+      "asset_regex": "^Reynard-TrollStore\\.tipa$",
+      "targets": [
+        "trollstore"
+      ],
+      "developer": "minh-ton",
+      "subtitle": "Gecko-based browser with Firefox add-ons (TIPA)",
+      "category": "utilities",
+      "tintColor": "#FF7139",
+      "description": "基于 Mozilla Gecko 内核的开源 iOS 浏览器（支持 Firefox 扩展）。此包为 Reynard-TrollStore.tipa，适用于 TrollStore / TrollStore Lite（iPadOS 16.7–16.7.16 越狱环境可自动启用 JIT；请勿放入 LiveContainer）。"
     }
   ]
 }

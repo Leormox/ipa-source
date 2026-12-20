@@ -4,7 +4,8 @@
 
 ## 订阅地址
 
-- **GitHub Pages（推荐）**：`https://leormox.github.io/ipa-source/source.json`
+- **SideStore / LiveContainer（纯 IPA，推荐）**：`https://leormox.github.io/ipa-source/source.json`
+- **TrollStore / TrollStore Lite / TrollApps（含 `.tipa`，如 Reynard）**：`https://leormox.github.io/ipa-source/trollstore.json`
 - **备用 Raw 地址（兼容旧链接）**：`https://raw.githubusercontent.com/Leormox/ipa-source/main/apps.json`
 - **网页预览 / 一键添加**：https://leormox.github.io/ipa-source/
 

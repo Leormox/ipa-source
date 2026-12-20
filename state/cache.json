@@ -696,5 +696,35 @@
         "size": 20622381
       }
     }
+  },
+  "reynard-browser": {
+    "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-TrollStore.tipa",
+    "assetSize": 111237702,
+    "assetUpdated": "2026-12-15T15:13:21Z",
+    "actualSize": 111237702,
+    "sha256": "c99a8665cb2363f46e5e6ce1fd5211c0d1cab5632e0281da2fcc04a8fee0ff3f",
+    "tag": "0.25.1",
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "version": "0.25.1",
+    "buildVersion": "b23e5be",
+    "minOSVersion": "13.0",
+    "privacy": {
+      "NSPhotoLibraryAddUsageDescription": "Photo library access lets this browser save images and other media you download from websites to Photos.",
+      "NSLocationWhenInUseUsageDescription": "Location access lets websites in this browser provide location-based content such as maps, directions, and nearby places.",
+      "NSMicrophoneUsageDescription": "Microphone access lets websites in this browser capture your voice for calls and audio recordings.",
+      "NSBluetoothAlwaysUsageDescription": "Bluetooth access lets websites in this browser connect to nearby Bluetooth devices.",
+      "NSCameraUsageDescription": "Camera access lets websites in this browser scan QR codes, capture photos, and start video calls.",
+      "NSPhotoLibraryUsageDescription": "Photo library access lets this browser upload photos and videos from your library and save images and other media you download from websites to Photos."
+    },
+    "displayName": "Reynard",
+    "history": {
+      "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-TrollStore.tipa": {
+        "version": "0.25.1",
+        "buildVersion": "b23e5be",
+        "minOSVersion": "13.0",
+        "sha256": "c99a8665cb2363f46e5e6ce1fd5211c0d1cab5632e0281da2fcc04a8fee0ff3f",
+        "size": 111237702
+      }
+    }
   }
 }

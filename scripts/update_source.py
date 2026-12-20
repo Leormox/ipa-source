@@ -41,6 +41,7 @@ ICONS_DIR = DOCS_DIR / "icons"
 STATE_DIR = ROOT / "state"
 CACHE_PATH = STATE_DIR / "cache.json"
 SOURCE_JSON_PATH = DOCS_DIR / "source.json"
+TROLLSTORE_JSON_PATH = DOCS_DIR / "trollstore.json"
 ROOT_APPS_JSON_PATH = ROOT / "apps.json"
 INDEX_HTML_PATH = DOCS_DIR / "index.html"
 
@@ -397,7 +398,8 @@ def process_github_app(
 ) -> dict[str, Any]:
     repo = app_cfg["repo"]
     include_pre = bool(app_cfg.get("include_prereleases", False))
-    asset_re = re.compile(app_cfg.get("asset_regex", r"\.ipa$"), re.IGNORECASE)
+    allowed_exts = tuple(str(e).lower() for e in (app_cfg.get("extensions") or [".ipa"]))
+    asset_re = re.compile(app_cfg.get("asset_regex", r"\.(?:ipa|tipa)$"), re.IGNORECASE)
     excl_re = re.compile(app_cfg["asset_exclude_regex"], re.IGNORECASE) if app_cfg.get("asset_exclude_regex") else None
 
     releases = gh_api_json(f"repos/{repo}/releases?per_page=15")
@@ -412,7 +414,7 @@ def process_github_app(
             continue
         for asset in rel.get("assets") or []:
             aname = asset.get("name", "")
-            if not aname.lower().endswith(".ipa"):
+            if not aname.lower().endswith(allowed_exts):
                 continue
             if not asset_re.search(aname):
                 continue
@@ -428,7 +430,7 @@ def process_github_app(
                 continue
             for asset in rel.get("assets") or []:
                 aname = asset.get("name", "")
-                if not aname.lower().endswith(".ipa"):
+                if not aname.lower().endswith(allowed_exts):
                     continue
                 if not asset_re.search(aname):
                     continue
@@ -438,7 +440,7 @@ def process_github_app(
                 break
 
     if not matched_releases:
-        raise ValueError(f"No matching .ipa release asset found in {repo}")
+        raise ValueError(f"No matching {'/'.join(allowed_exts)} release asset found in {repo}")
 
     latest_rel, latest_asset = matched_releases[0]
     dl_url = latest_asset["browser_download_url"]
@@ -707,13 +709,22 @@ def generate_source_icon(dest: Path) -> None:
     dest.write_bytes(out.getvalue())
 
 
-def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, raw_source_url: str) -> str:
+def render_index_html(
+    sidestore_source: dict[str, Any],
+    trollstore_source: dict[str, Any],
+    updated_iso: str,
+    base_url: str,
+    raw_source_url: str,
+) -> str:
     source_url = f"{base_url}/source.json"
+    trollstore_url = f"{base_url}/trollstore.json"
     enc_url = urllib.parse.quote(source_url, safe="")
     sidestore_link = f"sidestore://source?url={enc_url}"
     altstore_link = f"altstore://source?url={enc_url}"
     feather_link = f"feather://source/{source_url}"
-    apps = source.get("apps") or []
+    apps = trollstore_source.get("apps") or []
+    sidestore_count = len(sidestore_source.get("apps") or [])
+    trollstore_count = len(apps)
     updated_display = updated_iso.replace("T", " ").replace("Z", " UTC")
 
     cards_html = []
@@ -722,7 +733,10 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
         v0 = vs[0]
         ver = html.escape(str(v0.get("version") or "—"))
         date_str = html.escape(str(v0.get("date") or "")[:10])
-        dl = html.escape(str(v0.get("downloadURL") or "#"))
+        dl_raw = str(v0.get("downloadURL") or "#")
+        dl = html.escape(dl_raw)
+        is_tipa = dl_raw.lower().endswith(".tipa")
+        ext_badge = '<span class="tipa-badge">TIPA</span>' if is_tipa else ""
         size_mb = f"{(v0.get('size') or 0) / 1048576:.1f} MB" if v0.get("size") else ""
         icon_rel = f"icons/{html.escape(str(a.get('iconURL', '')).rsplit('/', 1)[-1])}"
         name = html.escape(str(a.get("name") or ""))
@@ -730,13 +744,18 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
         bid = html.escape(str(a.get("bundleIdentifier") or ""))
         cat = html.escape(str(a.get("category") or "other"))
         dev = html.escape(str(a.get("developerName") or ""))
-        search_blob = html.escape(f"{a.get('name', '')} {a.get('subtitle', '')} {a.get('bundleIdentifier', '')} {a.get('developerName', '')} {cat}".lower())
+        search_blob = html.escape(f"{a.get('name', '')} {a.get('subtitle', '')} {a.get('bundleIdentifier', '')} {a.get('developerName', '')} {cat} {'tipa trollstore' if is_tipa else 'ipa sidestore'}".lower())
+        if is_tipa:
+            ts_install = html.escape(f"apple-magnifier://install?url={urllib.parse.quote(dl_raw, safe='')}")
+            actions_html = f'<div class="actions"><a class="dl ts" href="{ts_install}">TrollStore 安装</a><a class="dl" href="{dl}" target="_blank" rel="noopener">下载 TIPA</a></div>'
+        else:
+            actions_html = f'<div class="actions"><a class="dl" href="{dl}" target="_blank" rel="noopener">下载 IPA</a></div>'
         cards_html.append(f"""
         <article class="card" data-search="{search_blob}">
           <div class="card-top">
             <img src="{icon_rel}" alt="{name}" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>{name}</h3>
+              <h3>{name} {ext_badge}</h3>
               <p class="dev">{dev}</p>
             </div>
             <span class="badge">v{ver}</span>
@@ -744,7 +763,7 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
           <p class="sub">{sub}</p>
           <div class="card-foot">
             <span class="info">{date_str}{' · ' + size_mb if size_mb else ''}</span>
-            <a class="dl" href="{dl}" target="_blank" rel="noopener">下载 IPA</a>
+            {actions_html}
           </div>
           <div class="bid">{bid}</div>
         </article>""")
@@ -754,13 +773,13 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{html.escape(source['name'])}</title>
+  <title>{html.escape(sidestore_source['name'])}</title>
   <link rel="icon" href="icons/source-icon.png">
   <style>
     :root {{
       --bg: #0b1020; --surface: #131b31; --surface2: #1a2440;
       --border: #263252; --text: #eef2ff; --muted: #94a3b8;
-      --accent: #6366f1; --accent2: #0ea5e9;
+      --accent: #6366f1; --accent2: #0ea5e9; --amber: #f59e0b;
     }}
     * {{ box-sizing: border-box; }}
     body {{
@@ -772,7 +791,7 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
     header {{ text-align: center; margin-bottom: 28px; }}
     .logo {{ width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 12px 32px rgba(99,102,241,.35); }}
     h1 {{ margin: 14px 0 8px; font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: -.02em; }}
-    .lead {{ margin: 0 auto; max-width: 660px; color: var(--muted); font-size: .96rem; line-height: 1.55; }}
+    .lead {{ margin: 0 auto; max-width: 680px; color: var(--muted); font-size: .96rem; line-height: 1.55; }}
     .stats {{ margin-top: 12px; font-size: .82rem; color: #cbd5e1; opacity: .9; }}
     .btns {{ display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 22px 0 16px; }}
     .btn {{
@@ -783,13 +802,15 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
     }}
     .btn:hover {{ transform: translateY(-1px); border-color: var(--accent); }}
     .btn.primary {{ background: linear-gradient(135deg, var(--accent), var(--accent2)); border-color: transparent; color: #fff; }}
+    .btn.amber {{ border-color: rgba(245,158,11,.45); color: #fde68a; background: rgba(245,158,11,.12); }}
     .url-box {{
-      max-width: 720px; margin: 0 auto 24px; background: var(--surface);
-      border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px;
+      max-width: 760px; margin: 0 auto 10px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px;
       display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
     }}
-    .url-box code {{ flex: 1; min-width: 200px; font-size: .84rem; color: #c7d2fe; word-break: break-all; }}
-    .tip {{ max-width: 720px; margin: 0 auto 28px; color: var(--muted); font-size: .82rem; text-align: center; line-height: 1.5; }}
+    .url-label {{ font-size: .75rem; font-weight: 600; color: #94a3b8; white-space: nowrap; }}
+    .url-box code {{ flex: 1; min-width: 200px; font-size: .83rem; color: #c7d2fe; word-break: break-all; text-align: left; }}
+    .tip {{ max-width: 760px; margin: 14px auto 26px; color: var(--muted); font-size: .82rem; text-align: center; line-height: 1.55; }}
     .tip a {{ color: #93c5fd; }}
     .search-wrap {{ max-width: 460px; margin: 0 auto 22px; }}
     .search {{
@@ -797,7 +818,7 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
       background: var(--surface); color: var(--text); font-size: .92rem; outline: none;
     }}
     .search:focus {{ border-color: var(--accent); }}
-    .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }}
+    .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr)); gap: 14px; }}
     .card {{
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
       padding: 15px; display: flex; flex-direction: column; gap: 9px;
@@ -807,20 +828,27 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
     .card-top {{ display: flex; align-items: center; gap: 12px; }}
     .card-top img {{ border-radius: 13px; background: #0f172a; flex-shrink: 0; object-fit: cover; }}
     .card-meta {{ flex: 1; min-width: 0; }}
-    .card-meta h3 {{ margin: 0; font-size: .98rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
+    .card-meta h3 {{ margin: 0; font-size: .98rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; }}
     .dev {{ margin: 2px 0 0; font-size: .78rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
     .badge {{
       font-size: .75rem; font-weight: 600; color: #c7d2fe; background: rgba(99,102,241,.18);
       border: 1px solid rgba(99,102,241,.35); padding: 3px 8px; border-radius: 999px; white-space: nowrap;
     }}
+    .tipa-badge {{
+      font-size: .64rem; font-weight: 700; color: #fde68a; background: rgba(245,158,11,.18);
+      border: 1px solid rgba(245,158,11,.4); padding: 1px 5px; border-radius: 5px; flex-shrink: 0;
+    }}
     .sub {{ margin: 0; font-size: .83rem; color: #cbd5e1; line-height: 1.4; min-height: 2.3em; }}
-    .card-foot {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; }}
+    .card-foot {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; flex-wrap: wrap; }}
     .info {{ font-size: .76rem; color: var(--muted); }}
+    .actions {{ display: flex; gap: 6px; align-items: center; }}
     .dl {{
-      font-size: .78rem; font-weight: 600; color: #fff; text-decoration: none;
-      background: #1e293b; border: 1px solid #334155; padding: 5px 10px; border-radius: 8px;
+      font-size: .76rem; font-weight: 600; color: #fff; text-decoration: none;
+      background: #1e293b; border: 1px solid #334155; padding: 5px 9px; border-radius: 8px; white-space: nowrap;
     }}
     .dl:hover {{ background: var(--accent); border-color: var(--accent); }}
+    .dl.ts {{ background: rgba(245,158,11,.2); border-color: rgba(245,158,11,.5); color: #fde68a; }}
+    .dl.ts:hover {{ background: var(--amber); border-color: var(--amber); color: #0b1020; }}
     .bid {{ font-size: .7rem; color: #64748b; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
     footer {{ text-align: center; margin-top: 38px; color: #64748b; font-size: .8rem; }}
     footer a {{ color: #94a3b8; }}
@@ -830,45 +858,56 @@ def render_index_html(source: dict[str, Any], updated_iso: str, base_url: str, r
   <div class="wrap">
     <header>
       <img class="logo" src="icons/source-icon.png" alt="Source Icon">
-      <h1>{html.escape(source['name'])}</h1>
-      <p class="lead">{html.escape(source['description'])}</p>
-      <p class="stats">已收录 <strong>{len(apps)}</strong> 个应用 · 每 6 小时自动同步 · 最近更新：{html.escape(updated_display)}</p>
+      <h1>{html.escape(sidestore_source['name'])}</h1>
+      <p class="lead">{html.escape(sidestore_source['description'])}</p>
+      <p class="stats">SideStore 源：<strong>{sidestore_count}</strong> 个 IPA · TrollStore 源：<strong>{trollstore_count}</strong> 个（含 TIPA）· 每 6 小时自动同步 · 最近更新：{html.escape(updated_display)}</p>
       <div class="btns">
         <a class="btn primary" href="{html.escape(sidestore_link)}">添加到 SideStore</a>
         <a class="btn" href="{html.escape(altstore_link)}">添加到 AltStore</a>
         <a class="btn" href="{html.escape(feather_link)}">添加到 Feather</a>
-        <button class="btn" id="copyBtn" type="button">复制源链接</button>
+        <button class="btn" id="copyBtn" type="button">复制主源链接</button>
+        <button class="btn amber" id="copyTsBtn" type="button">复制 TrollStore 源</button>
       </div>
       <div class="url-box">
+        <span class="url-label">SideStore / IPA</span>
         <code id="srcUrl">{html.escape(source_url)}</code>
       </div>
+      <div class="url-box">
+        <span class="url-label">TrollStore / TIPA</span>
+        <code id="tsUrl">{html.escape(trollstore_url)}</code>
+      </div>
       <p class="tip">
-        LiveContainer + SideStore 用户：直接点击「添加到 SideStore」或复制上方 URL 添加到 SideStore / LiveContainer 源列表中即可自动更新。<br>
+        <strong>SideStore + LiveContainer</strong> 使用 <code>source.json</code>（纯 IPA，26 个）。<br>
+        <strong>TrollStore / TrollStore Lite / TrollApps</strong> 使用 <code>trollstore.json</code>（含 Reynard 等 TIPA），或在下方卡片直接点「TrollStore 安装」（需在 TrollStore 设置中开启 <em>URL Scheme Enabled</em>）。<br>
         备用 Raw 地址：<a href="{html.escape(raw_source_url)}" target="_blank" rel="noopener">{html.escape(raw_source_url)}</a>
       </p>
     </header>
     <div class="search-wrap">
-      <input class="search" id="search" type="search" placeholder="搜索应用名称、包名或分类…">
+      <input class="search" id="search" type="search" placeholder="搜索应用名称、包名、tipa 或分类…">
     </div>
     <section class="grid" id="grid">
       {"".join(cards_html)}
     </section>
     <footer>
-      所有 IPA 均直链原项目 Release / 官方源，本仓库不托管任何 IPA 文件。
+      所有 IPA / TIPA 均直链原项目 Release / 官方源，本仓库不托管任何安装包文件。
     </footer>
   </div>
   <script>
-    const url = document.getElementById('srcUrl').textContent.trim();
-    const copyBtn = document.getElementById('copyBtn');
-    copyBtn.addEventListener('click', async () => {{
-      try {{
-        await navigator.clipboard.writeText(url);
-        copyBtn.textContent = '已复制 ✓';
-        setTimeout(() => copyBtn.textContent = '复制源链接', 1600);
-      }} catch (e) {{
-        prompt('请手动复制源链接：', url);
-      }}
-    }});
+    function bindCopy(btnId, elId, defaultText) {{
+      const btn = document.getElementById(btnId);
+      const val = document.getElementById(elId).textContent.trim();
+      btn.addEventListener('click', async () => {{
+        try {{
+          await navigator.clipboard.writeText(val);
+          btn.textContent = '已复制 ✓';
+          setTimeout(() => btn.textContent = defaultText, 1600);
+        }} catch (e) {{
+          prompt('请手动复制源链接：', val);
+        }}
+      }});
+    }}
+    bindCopy('copyBtn', 'srcUrl', '复制主源链接');
+    bindCopy('copyTsBtn', 'tsUrl', '复制 TrollStore 源');
     const input = document.getElementById('search');
     const cards = Array.from(document.querySelectorAll('.card'));
     input.addEventListener('input', () => {{
@@ -901,30 +940,32 @@ def main() -> int:
         except Exception:
             cache = {}
 
-    prev_apps_by_bid: dict[str, dict[str, Any]] = {}
     prev_apps_by_name: dict[str, dict[str, Any]] = {}
-    if SOURCE_JSON_PATH.exists():
-        try:
-            prev_src = json.loads(SOURCE_JSON_PATH.read_text(encoding="utf-8"))
-            for a in prev_src.get("apps") or []:
-                if a.get("bundleIdentifier"):
-                    prev_apps_by_bid[a["bundleIdentifier"]] = a
-                if a.get("name"):
-                    prev_apps_by_name[a["name"]] = a
-        except Exception:
-            pass
+    for prev_path in (SOURCE_JSON_PATH, TROLLSTORE_JSON_PATH):
+        if prev_path.exists():
+            try:
+                prev_src = json.loads(prev_path.read_text(encoding="utf-8"))
+                for a in prev_src.get("apps") or []:
+                    if a.get("name") and a["name"] not in prev_apps_by_name:
+                        prev_apps_by_name[a["name"]] = a
+            except Exception:
+                pass
 
     generate_source_icon(ICONS_DIR / "source-icon.png")
 
-    result_apps: list[dict[str, Any]] = []
-    seen_bids: set[str] = set()
-    featured_bids: list[str] = []
+    sidestore_apps: list[dict[str, Any]] = []
+    trollstore_apps: list[dict[str, Any]] = []
+    seen_sidestore_bids: set[str] = set()
+    seen_trollstore_bids: set[str] = set()
+    sidestore_featured: list[str] = []
+    trollstore_featured: list[str] = []
     featured_ids = set(src_cfg.get("featuredIds") or [])
     errors: list[str] = []
 
     for app_cfg in cfg["apps"]:
         label = app_cfg["name"]
-        print(f"==> [{app_cfg['id']}] {label}")
+        targets = [str(t).lower() for t in (app_cfg.get("targets") or ["sidestore", "trollstore"])]
+        print(f"==> [{app_cfg['id']}] {label} (targets={','.join(targets)})")
         entry: dict[str, Any] | None = None
         try:
             if app_cfg["type"] == "github":
@@ -951,48 +992,81 @@ def main() -> int:
             print(f"  [SKIP] {label} has empty bundleIdentifier")
             errors.append(f"{label}: empty bundleIdentifier")
             continue
-        if bid in seen_bids:
-            print(f"  [WARN] duplicate bundleIdentifier {bid} for {label} — skipping duplicate")
-            errors.append(f"{label}: duplicate bundleIdentifier {bid}")
-            continue
 
-        seen_bids.add(bid)
-        result_apps.append(entry)
-        if app_cfg["id"] in featured_ids:
-            featured_bids.append(bid)
+        if "sidestore" in targets:
+            if bid in seen_sidestore_bids:
+                print(f"  [WARN] duplicate bundleIdentifier {bid} for {label} in sidestore — skipping")
+                errors.append(f"{label}: duplicate bundleIdentifier {bid} (sidestore)")
+            else:
+                seen_sidestore_bids.add(bid)
+                sidestore_apps.append(entry)
+                if app_cfg["id"] in featured_ids:
+                    sidestore_featured.append(bid)
+
+        if "trollstore" in targets:
+            if bid in seen_trollstore_bids:
+                print(f"  [WARN] duplicate bundleIdentifier {bid} for {label} in trollstore — skipping")
+                errors.append(f"{label}: duplicate bundleIdentifier {bid} (trollstore)")
+            else:
+                seen_trollstore_bids.add(bid)
+                trollstore_apps.append(entry)
+                if app_cfg["id"] in featured_ids:
+                    trollstore_featured.append(bid)
 
     updated_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    source_obj: dict[str, Any] = {
-        "name": src_cfg["name"],
-        "identifier": src_cfg["identifier"],
-        "subtitle": src_cfg["subtitle"],
-        "description": src_cfg["description"],
-        "iconURL": f"{base_url}/icons/source-icon.png",
-        "website": src_cfg["website"],
-        "tintColor": src_cfg.get("tintColor", "#4F46E5"),
-        "nsfw": bool(src_cfg.get("nsfw", False)),
-        "featuredApps": featured_bids,
-        "apps": result_apps,
-        "news": [
-            {
-                "title": f"自动同步完成 ({len(result_apps)} 个应用)",
-                "identifier": "auto-sync-status",
-                "caption": f"最后检查时间：{updated_iso[:10]} · 每 6 小时自动更新",
-                "date": updated_iso,
-                "tintColor": src_cfg.get("tintColor", "#4F46E5"),
-                "notify": False,
-            }
-        ],
-    }
 
-    rendered_json = json.dumps(source_obj, ensure_ascii=False, indent=2) + "\n"
-    SOURCE_JSON_PATH.write_text(rendered_json, encoding="utf-8")
-    ROOT_APPS_JSON_PATH.write_text(rendered_json, encoding="utf-8")
+    def build_source_obj(name: str, identifier: str, subtitle: str, apps_list: list[dict[str, Any]], featured_list: list[str]) -> dict[str, Any]:
+        return {
+            "name": name,
+            "identifier": identifier,
+            "subtitle": subtitle,
+            "description": src_cfg["description"],
+            "iconURL": f"{base_url}/icons/source-icon.png",
+            "website": src_cfg["website"],
+            "tintColor": src_cfg.get("tintColor", "#4F46E5"),
+            "nsfw": bool(src_cfg.get("nsfw", False)),
+            "featuredApps": featured_list,
+            "apps": apps_list,
+            "news": [
+                {
+                    "title": f"自动同步完成 ({len(apps_list)} 个应用)",
+                    "identifier": "auto-sync-status",
+                    "caption": f"最后检查时间：{updated_iso[:10]} · 每 6 小时自动更新",
+                    "date": updated_iso,
+                    "tintColor": src_cfg.get("tintColor", "#4F46E5"),
+                    "notify": False,
+                }
+            ],
+        }
+
+    sidestore_obj = build_source_obj(
+        src_cfg["name"],
+        src_cfg["identifier"],
+        src_cfg["subtitle"],
+        sidestore_apps,
+        sidestore_featured,
+    )
+    trollstore_obj = build_source_obj(
+        f"{src_cfg['name']} (TrollStore)",
+        f"{src_cfg['identifier']}.trollstore",
+        "All IPAs plus TrollStore / TrollStore Lite .tipa builds",
+        trollstore_apps,
+        trollstore_featured,
+    )
+
+    rendered_main = json.dumps(sidestore_obj, ensure_ascii=False, indent=2) + "\n"
+    rendered_ts = json.dumps(trollstore_obj, ensure_ascii=False, indent=2) + "\n"
+    SOURCE_JSON_PATH.write_text(rendered_main, encoding="utf-8")
+    ROOT_APPS_JSON_PATH.write_text(rendered_main, encoding="utf-8")
+    TROLLSTORE_JSON_PATH.write_text(rendered_ts, encoding="utf-8")
     CACHE_PATH.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    INDEX_HTML_PATH.write_text(render_index_html(source_obj, updated_iso, base_url, raw_source_url), encoding="utf-8")
+    INDEX_HTML_PATH.write_text(
+        render_index_html(sidestore_obj, trollstore_obj, updated_iso, base_url, raw_source_url),
+        encoding="utf-8",
+    )
 
     print("\n=== SUMMARY ===")
-    print(f"Total apps written: {len(result_apps)} / {len(cfg['apps'])}")
+    print(f"SideStore (source.json): {len(sidestore_apps)} apps | TrollStore (trollstore.json): {len(trollstore_apps)} apps | Total configured: {len(cfg['apps'])}")
     if errors:
         print(f"Warnings/errors ({len(errors)}):")
         for e in errors:

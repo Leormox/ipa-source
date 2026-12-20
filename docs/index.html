@@ -9,7 +9,7 @@
     :root {
       --bg: #0b1020; --surface: #131b31; --surface2: #1a2440;
       --border: #263252; --text: #eef2ff; --muted: #94a3b8;
-      --accent: #6366f1; --accent2: #0ea5e9;
+      --accent: #6366f1; --accent2: #0ea5e9; --amber: #f59e0b;
     }
     * { box-sizing: border-box; }
     body {
@@ -21,7 +21,7 @@
     header { text-align: center; margin-bottom: 28px; }
     .logo { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 12px 32px rgba(99,102,241,.35); }
     h1 { margin: 14px 0 8px; font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: -.02em; }
-    .lead { margin: 0 auto; max-width: 660px; color: var(--muted); font-size: .96rem; line-height: 1.55; }
+    .lead { margin: 0 auto; max-width: 680px; color: var(--muted); font-size: .96rem; line-height: 1.55; }
     .stats { margin-top: 12px; font-size: .82rem; color: #cbd5e1; opacity: .9; }
     .btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 22px 0 16px; }
     .btn {
@@ -32,13 +32,15 @@
     }
     .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
     .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); border-color: transparent; color: #fff; }
+    .btn.amber { border-color: rgba(245,158,11,.45); color: #fde68a; background: rgba(245,158,11,.12); }
     .url-box {
-      max-width: 720px; margin: 0 auto 24px; background: var(--surface);
-      border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px;
+      max-width: 760px; margin: 0 auto 10px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px;
       display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
     }
-    .url-box code { flex: 1; min-width: 200px; font-size: .84rem; color: #c7d2fe; word-break: break-all; }
-    .tip { max-width: 720px; margin: 0 auto 28px; color: var(--muted); font-size: .82rem; text-align: center; line-height: 1.5; }
+    .url-label { font-size: .75rem; font-weight: 600; color: #94a3b8; white-space: nowrap; }
+    .url-box code { flex: 1; min-width: 200px; font-size: .83rem; color: #c7d2fe; word-break: break-all; text-align: left; }
+    .tip { max-width: 760px; margin: 14px auto 26px; color: var(--muted); font-size: .82rem; text-align: center; line-height: 1.55; }
     .tip a { color: #93c5fd; }
     .search-wrap { max-width: 460px; margin: 0 auto 22px; }
     .search {
@@ -46,7 +48,7 @@
       background: var(--surface); color: var(--text); font-size: .92rem; outline: none;
     }
     .search:focus { border-color: var(--accent); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr)); gap: 14px; }
     .card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
       padding: 15px; display: flex; flex-direction: column; gap: 9px;
@@ -56,20 +58,27 @@
     .card-top { display: flex; align-items: center; gap: 12px; }
     .card-top img { border-radius: 13px; background: #0f172a; flex-shrink: 0; object-fit: cover; }
     .card-meta { flex: 1; min-width: 0; }
-    .card-meta h3 { margin: 0; font-size: .98rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .card-meta h3 { margin: 0; font-size: .98rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; }
     .dev { margin: 2px 0 0; font-size: .78rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .badge {
       font-size: .75rem; font-weight: 600; color: #c7d2fe; background: rgba(99,102,241,.18);
       border: 1px solid rgba(99,102,241,.35); padding: 3px 8px; border-radius: 999px; white-space: nowrap;
     }
+    .tipa-badge {
+      font-size: .64rem; font-weight: 700; color: #fde68a; background: rgba(245,158,11,.18);
+      border: 1px solid rgba(245,158,11,.4); padding: 1px 5px; border-radius: 5px; flex-shrink: 0;
+    }
     .sub { margin: 0; font-size: .83rem; color: #cbd5e1; line-height: 1.4; min-height: 2.3em; }
-    .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; }
+    .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; flex-wrap: wrap; }
     .info { font-size: .76rem; color: var(--muted); }
+    .actions { display: flex; gap: 6px; align-items: center; }
     .dl {
-      font-size: .78rem; font-weight: 600; color: #fff; text-decoration: none;
-      background: #1e293b; border: 1px solid #334155; padding: 5px 10px; border-radius: 8px;
+      font-size: .76rem; font-weight: 600; color: #fff; text-decoration: none;
+      background: #1e293b; border: 1px solid #334155; padding: 5px 9px; border-radius: 8px; white-space: nowrap;
     }
     .dl:hover { background: var(--accent); border-color: var(--accent); }
+    .dl.ts { background: rgba(245,158,11,.2); border-color: rgba(245,158,11,.5); color: #fde68a; }
+    .dl.ts:hover { background: var(--amber); border-color: var(--amber); color: #0b1020; }
     .bid { font-size: .7rem; color: #64748b; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     footer { text-align: center; margin-top: 38px; color: #64748b; font-size: .8rem; }
     footer a { color: #94a3b8; }
@@ -81,31 +90,38 @@
       <img class="logo" src="icons/source-icon.png" alt="Source Icon">
       <h1>Leormox IPA Source</h1>
       <p class="lead">自动聚合多个 GitHub 项目最新 Release 的 iOS IPA 软件源（每 6 小时自动检查更新，无需人工维护）。适配 SideStore / LiveContainer / AltStore / Feather。</p>
-      <p class="stats">已收录 <strong>26</strong> 个应用 · 每 6 小时自动同步 · 最近更新：2026-12-20 19:43:21 UTC</p>
+      <p class="stats">SideStore 源：<strong>26</strong> 个 IPA · TrollStore 源：<strong>27</strong> 个（含 TIPA）· 每 6 小时自动同步 · 最近更新：2026-12-20 20:12:36 UTC</p>
       <div class="btns">
         <a class="btn primary" href="sidestore://source?url=https%3A%2F%2Fleormox.github.io%2Fipa-source%2Fsource.json">添加到 SideStore</a>
         <a class="btn" href="altstore://source?url=https%3A%2F%2Fleormox.github.io%2Fipa-source%2Fsource.json">添加到 AltStore</a>
         <a class="btn" href="feather://source/https://leormox.github.io/ipa-source/source.json">添加到 Feather</a>
-        <button class="btn" id="copyBtn" type="button">复制源链接</button>
+        <button class="btn" id="copyBtn" type="button">复制主源链接</button>
+        <button class="btn amber" id="copyTsBtn" type="button">复制 TrollStore 源</button>
       </div>
       <div class="url-box">
+        <span class="url-label">SideStore / IPA</span>
         <code id="srcUrl">https://leormox.github.io/ipa-source/source.json</code>
       </div>
+      <div class="url-box">
+        <span class="url-label">TrollStore / TIPA</span>
+        <code id="tsUrl">https://leormox.github.io/ipa-source/trollstore.json</code>
+      </div>
       <p class="tip">
-        LiveContainer + SideStore 用户：直接点击「添加到 SideStore」或复制上方 URL 添加到 SideStore / LiveContainer 源列表中即可自动更新。<br>
+        <strong>SideStore + LiveContainer</strong> 使用 <code>source.json</code>（纯 IPA，26 个）。<br>
+        <strong>TrollStore / TrollStore Lite / TrollApps</strong> 使用 <code>trollstore.json</code>（含 Reynard 等 TIPA），或在下方卡片直接点「TrollStore 安装」（需在 TrollStore 设置中开启 <em>URL Scheme Enabled</em>）。<br>
         备用 Raw 地址：<a href="https://raw.githubusercontent.com/Leormox/ipa-source/main/docs/source.json" target="_blank" rel="noopener">https://raw.githubusercontent.com/Leormox/ipa-source/main/docs/source.json</a>
       </p>
     </header>
     <div class="search-wrap">
-      <input class="search" id="search" type="search" placeholder="搜索应用名称、包名或分类…">
+      <input class="search" id="search" type="search" placeholder="搜索应用名称、包名、tipa 或分类…">
     </div>
     <section class="grid" id="grid">
       
-        <article class="card" data-search="utm virtual machines for ios com.utmapp.utm utm team utilities">
+        <article class="card" data-search="utm virtual machines for ios com.utmapp.utm utm team utilities ipa sidestore">
           <div class="card-top">
             <img src="icons/utm.png" alt="UTM" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>UTM</h3>
+              <h3>UTM </h3>
               <p class="dev">UTM Team</p>
             </div>
             <span class="badge">v5.0.9</span>
@@ -113,15 +129,15 @@
           <p class="sub">Virtual machines for iOS</p>
           <div class="card-foot">
             <span class="info">2026-11-18 · 143.7 MB</span>
-            <a class="dl" href="https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.utmapp.UTM</div>
         </article>
-        <article class="card" data-search="aidoku manga reader for ios app.aidoku.aidoku aidoku entertainment">
+        <article class="card" data-search="aidoku manga reader for ios app.aidoku.aidoku aidoku entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/aidoku.png" alt="Aidoku" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Aidoku</h3>
+              <h3>Aidoku </h3>
               <p class="dev">Aidoku</p>
             </div>
             <span class="badge">v0.9.1</span>
@@ -129,15 +145,15 @@
           <p class="sub">Manga reader for iOS</p>
           <div class="card-foot">
             <span class="info">2026-11-30 · 14.3 MB</span>
-            <a class="dl" href="https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">app.aidoku.Aidoku</div>
         </article>
-        <article class="card" data-search="dolphinios gamecube &amp; wii emulator me.oatmealdome.dolphinios-njb-patreon-beta oatmealdome games">
+        <article class="card" data-search="dolphinios gamecube &amp; wii emulator me.oatmealdome.dolphinios-njb-patreon-beta oatmealdome games ipa sidestore">
           <div class="card-top">
             <img src="icons/dolphinios.png" alt="DolphiniOS" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>DolphiniOS</h3>
+              <h3>DolphiniOS </h3>
               <p class="dev">OatmealDome</p>
             </div>
             <span class="badge">v5.0.0b6</span>
@@ -145,15 +161,15 @@
           <p class="sub">GameCube &amp; Wii emulator</p>
           <div class="card-foot">
             <span class="info">2026-06-20 · 17.1 MB</span>
-            <a class="dl" href="https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">me.oatmealdome.DolphiniOS-njb-patreon-beta</div>
         </article>
-        <article class="card" data-search="manic emu all-in-one retro emulator (jit) com.aoshuang.manicemu manic emu games">
+        <article class="card" data-search="manic emu all-in-one retro emulator (jit) com.aoshuang.manicemu manic emu games ipa sidestore">
           <div class="card-top">
             <img src="icons/manic-emu.png" alt="Manic EMU" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Manic EMU</h3>
+              <h3>Manic EMU </h3>
               <p class="dev">Manic EMU</p>
             </div>
             <span class="badge">v2.1.0</span>
@@ -161,15 +177,15 @@
           <p class="sub">All-in-one retro emulator (JIT)</p>
           <div class="card-foot">
             <span class="info">2026-12-16 · 311.2 MB</span>
-            <a class="dl" href="https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.aoshuang.manicemu</div>
         </article>
-        <article class="card" data-search="stikdebug on-device jit enabler &amp; debugger com.stik.stikdebug stikdebug developer">
+        <article class="card" data-search="stikdebug on-device jit enabler &amp; debugger com.stik.stikdebug stikdebug developer ipa sidestore">
           <div class="card-top">
             <img src="icons/stikdebug.png" alt="StikDebug" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>StikDebug</h3>
+              <h3>StikDebug </h3>
               <p class="dev">StikDebug</p>
             </div>
             <span class="badge">v3.4.0</span>
@@ -177,15 +193,15 @@
           <p class="sub">On-device JIT enabler &amp; debugger</p>
           <div class="card-foot">
             <span class="info">2026-12-16 · 16.6 MB</span>
-            <a class="dl" href="https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.stik.stikdebug</div>
         </article>
-        <article class="card" data-search="infuse plus enhanced infuse video player com.firecore.infuse dayanch96 photo-video">
+        <article class="card" data-search="infuse plus enhanced infuse video player com.firecore.infuse dayanch96 photo-video ipa sidestore">
           <div class="card-top">
             <img src="icons/infuse-plus.png" alt="Infuse Plus" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Infuse Plus</h3>
+              <h3>Infuse Plus </h3>
               <p class="dev">dayanch96</p>
             </div>
             <span class="badge">v8.5.10</span>
@@ -193,15 +209,15 @@
           <p class="sub">Enhanced Infuse video player</p>
           <div class="card-foot">
             <span class="info">2026-12-20 · 93.0 MB</span>
-            <a class="dl" href="https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.firecore.infuse</div>
         </article>
-        <article class="card" data-search="ytkace open-source youtube enhancer com.google.ios.youtube itzzace photo-video">
+        <article class="card" data-search="ytkace open-source youtube enhancer com.google.ios.youtube itzzace photo-video ipa sidestore">
           <div class="card-top">
             <img src="icons/ytkace.png" alt="YTKACE" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>YTKACE</h3>
+              <h3>YTKACE </h3>
               <p class="dev">itzzace</p>
             </div>
             <span class="badge">v21.50.4</span>
@@ -209,15 +225,15 @@
           <p class="sub">Open-source YouTube enhancer</p>
           <div class="card-foot">
             <span class="info">2026-12-13 · 139.4 MB</span>
-            <a class="dl" href="https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.google.ios.youtube</div>
         </article>
-        <article class="card" data-search="ytmace open-source youtube music enhancer com.google.ios.youtubemusic itzzace entertainment">
+        <article class="card" data-search="ytmace open-source youtube music enhancer com.google.ios.youtubemusic itzzace entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/ytmace.png" alt="YTMACE" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>YTMACE</h3>
+              <h3>YTMACE </h3>
               <p class="dev">itzzace</p>
             </div>
             <span class="badge">v9.51.1</span>
@@ -225,15 +241,15 @@
           <p class="sub">Open-source YouTube Music enhancer</p>
           <div class="card-foot">
             <span class="info">2026-12-19 · 101.4 MB</span>
-            <a class="dl" href="https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.google.ios.youtubemusic</div>
         </article>
-        <article class="card" data-search="airbeep custom call recording beep com.linkpass888.airbeep linkpass888 utilities">
+        <article class="card" data-search="airbeep custom call recording beep com.linkpass888.airbeep linkpass888 utilities ipa sidestore">
           <div class="card-top">
             <img src="icons/airbeep.png" alt="AirBeep" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>AirBeep</h3>
+              <h3>AirBeep </h3>
               <p class="dev">LinkPass888</p>
             </div>
             <span class="badge">v3.0.8</span>
@@ -241,15 +257,15 @@
           <p class="sub">Custom call recording beep</p>
           <div class="card-foot">
             <span class="info">2026-12-15 · 0.2 MB</span>
-            <a class="dl" href="https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.linkpass888.airbeep</div>
         </article>
-        <article class="card" data-search="feather on-device ios app signer &amp; manager thewonderofyou.feather claration utilities">
+        <article class="card" data-search="feather on-device ios app signer &amp; manager thewonderofyou.feather claration utilities ipa sidestore">
           <div class="card-top">
             <img src="icons/feather.png" alt="Feather" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Feather</h3>
+              <h3>Feather </h3>
               <p class="dev">claration</p>
             </div>
             <span class="badge">v2.10.0</span>
@@ -257,15 +273,15 @@
           <p class="sub">On-device iOS app signer &amp; manager</p>
           <div class="card-foot">
             <span class="info">2026-12-09 · 13.5 MB</span>
-            <a class="dl" href="https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">thewonderofyou.Feather</div>
         </article>
-        <article class="card" data-search="neofreebird (x) modified x client (x icon build) com.atebits.tweetie2 neofreebird social">
+        <article class="card" data-search="neofreebird (x) modified x client (x icon build) com.atebits.tweetie2 neofreebird social ipa sidestore">
           <div class="card-top">
             <img src="icons/neofreebird-x.png" alt="NeoFreeBird (X)" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>NeoFreeBird (X)</h3>
+              <h3>NeoFreeBird (X) </h3>
               <p class="dev">NeoFreeBird</p>
             </div>
             <span class="badge">v12.53</span>
@@ -273,15 +289,15 @@
           <p class="sub">Modified X client (X icon build)</p>
           <div class="card-foot">
             <span class="info">2026-12-17 · 267.3 MB</span>
-            <a class="dl" href="https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.atebits.Tweetie2</div>
         </article>
-        <article class="card" data-search="piliplus third-party bilibili client com.example.piliplus bggrgjqaubcoe entertainment">
+        <article class="card" data-search="piliplus third-party bilibili client com.example.piliplus bggrgjqaubcoe entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/piliplus.png" alt="PiliPlus" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>PiliPlus</h3>
+              <h3>PiliPlus </h3>
               <p class="dev">bggRGjQaUbCoE</p>
             </div>
             <span class="badge">v2.2.1</span>
@@ -289,15 +305,15 @@
           <p class="sub">Third-party BiliBili client</p>
           <div class="card-foot">
             <span class="info">2026-11-14 · 23.9 MB</span>
-            <a class="dl" href="https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.example.piliplus</div>
         </article>
-        <article class="card" data-search="stashtube mobile client for stash io.github.twoplay.stashtube two-play photo-video">
+        <article class="card" data-search="stashtube mobile client for stash io.github.twoplay.stashtube two-play photo-video ipa sidestore">
           <div class="card-top">
             <img src="icons/stashtube.png" alt="StashTube" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>StashTube</h3>
+              <h3>StashTube </h3>
               <p class="dev">Two-Play</p>
             </div>
             <span class="badge">v1.0.0</span>
@@ -305,15 +321,15 @@
           <p class="sub">Mobile client for Stash</p>
           <div class="card-foot">
             <span class="info">2026-12-01 · 23.1 MB</span>
-            <a class="dl" href="https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">io.github.twoplay.stashtube</div>
         </article>
-        <article class="card" data-search="ehpanda unofficial e-hentai app for ios app.ehpanda ehpanda-team entertainment">
+        <article class="card" data-search="ehpanda unofficial e-hentai app for ios app.ehpanda ehpanda-team entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/ehpanda.png" alt="EhPanda" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>EhPanda</h3>
+              <h3>EhPanda </h3>
               <p class="dev">EhPanda-Team</p>
             </div>
             <span class="badge">v3.1.0</span>
@@ -321,15 +337,15 @@
           <p class="sub">Unofficial E-Hentai app for iOS</p>
           <div class="card-foot">
             <span class="info">2026-11-30 · 20.1 MB</span>
-            <a class="dl" href="https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-SideStore.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-SideStore.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">app.ehpanda</div>
         </article>
-        <article class="card" data-search="kikoflu kikoeru asmr player com.meteor.kikoeruflutter pa-jesusf entertainment">
+        <article class="card" data-search="kikoflu kikoeru asmr player com.meteor.kikoeruflutter pa-jesusf entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/kikoflu.png" alt="KikoFlu" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>KikoFlu</h3>
+              <h3>KikoFlu </h3>
               <p class="dev">pa-jesusf</p>
             </div>
             <span class="badge">v3.8.2</span>
@@ -337,15 +353,15 @@
           <p class="sub">Kikoeru ASMR player</p>
           <div class="card-foot">
             <span class="info">2026-08-30 · 12.8 MB</span>
-            <a class="dl" href="https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.2/KikoFlu-ios-unsigned_382.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.2/KikoFlu-ios-unsigned_382.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.meteor.kikoeruflutter</div>
         </article>
-        <article class="card" data-search="kazumi custom-rule anime streaming app com.example.kazumi predidit entertainment">
+        <article class="card" data-search="kazumi custom-rule anime streaming app com.example.kazumi predidit entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/kazumi.png" alt="Kazumi" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Kazumi</h3>
+              <h3>Kazumi </h3>
               <p class="dev">Predidit</p>
             </div>
             <span class="badge">v2.5.0</span>
@@ -353,15 +369,15 @@
           <p class="sub">Custom-rule anime streaming app</p>
           <div class="card-foot">
             <span class="info">2026-12-13 · 29.2 MB</span>
-            <a class="dl" href="https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.example.kazumi</div>
         </article>
-        <article class="card" data-search="apollo for reddit apollo with custom api support com.christianselig.apollo apollo-reborn social">
+        <article class="card" data-search="apollo for reddit apollo with custom api support com.christianselig.apollo apollo-reborn social ipa sidestore">
           <div class="card-top">
             <img src="icons/apollo.png" alt="Apollo for Reddit" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Apollo for Reddit</h3>
+              <h3>Apollo for Reddit </h3>
               <p class="dev">Apollo-Reborn</p>
             </div>
             <span class="badge">v4.2.1</span>
@@ -369,15 +385,15 @@
           <p class="sub">Apollo with custom API support</p>
           <div class="card-foot">
             <span class="info">2026-12-14 · 129.7 MB</span>
-            <a class="dl" href="https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.christianselig.Apollo</div>
         </article>
-        <article class="card" data-search="hot tub native video browser &amp; player com.c1d3r.hot-tub hot tub other">
+        <article class="card" data-search="hot tub native video browser &amp; player com.c1d3r.hot-tub hot tub other ipa sidestore">
           <div class="card-top">
             <img src="icons/hot-tub.png" alt="Hot Tub" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Hot Tub</h3>
+              <h3>Hot Tub </h3>
               <p class="dev">Hot Tub</p>
             </div>
             <span class="badge">v2.4.0</span>
@@ -385,15 +401,15 @@
           <p class="sub">Native video browser &amp; player</p>
           <div class="card-foot">
             <span class="info">2026-11-11 · 97.2 MB</span>
-            <a class="dl" href="https://cdn.hottubapp.io/releases/Hot%20Tub-2.4.0(60).ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://cdn.hottubapp.io/releases/Hot%20Tub-2.4.0(60).ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.c1d3r.Hot-Tub</div>
         </article>
-        <article class="card" data-search="ehviewer ehviewer for ios &amp; ipados stellatrix.ehviewer-apple felixchaos entertainment">
+        <article class="card" data-search="ehviewer ehviewer for ios &amp; ipados stellatrix.ehviewer-apple felixchaos entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/ehviewer.png" alt="EhViewer" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>EhViewer</h3>
+              <h3>EhViewer </h3>
               <p class="dev">felixchaos</p>
             </div>
             <span class="badge">v1.4.0</span>
@@ -401,15 +417,15 @@
           <p class="sub">EhViewer for iOS &amp; iPadOS</p>
           <div class="card-foot">
             <span class="info">2026-12-17 · 6.0 MB</span>
-            <a class="dl" href="https://github.com/felixchaos/EhViewer-Apple/releases/download/v1.4.0/EhViewer-1.4.0.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/felixchaos/EhViewer-Apple/releases/download/v1.4.0/EhViewer-1.4.0.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">Stellatrix.ehviewer-apple</div>
         </article>
-        <article class="card" data-search="voidlink game streaming client (moonlight fork) com.voidlink.tf.ios voidlink / ymzs games">
+        <article class="card" data-search="voidlink game streaming client (moonlight fork) com.voidlink.tf.ios voidlink / ymzs games ipa sidestore">
           <div class="card-top">
             <img src="icons/voidlink.png" alt="VoidLink" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>VoidLink</h3>
+              <h3>VoidLink </h3>
               <p class="dev">VoidLink / YMZS</p>
             </div>
             <span class="badge">v2026.12.19</span>
@@ -417,15 +433,15 @@
           <p class="sub">Game streaming client (Moonlight fork)</p>
           <div class="card-foot">
             <span class="info">2026-12-18 · 18.5 MB</span>
-            <a class="dl" href="https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.19-c5b18e1/VoidLink-2026.12.19-113.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.19-c5b18e1/VoidLink-2026.12.19-113.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.voidlink.tf.iOS</div>
         </article>
-        <article class="card" data-search="nuvio bring-your-own-sources media library com.nuvio.media nuviomedia photo-video">
+        <article class="card" data-search="nuvio bring-your-own-sources media library com.nuvio.media nuviomedia photo-video ipa sidestore">
           <div class="card-top">
             <img src="icons/nuvio.png" alt="Nuvio" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Nuvio</h3>
+              <h3>Nuvio </h3>
               <p class="dev">NuvioMedia</p>
             </div>
             <span class="badge">v1.1.0-beta.9</span>
@@ -433,15 +449,15 @@
           <p class="sub">Bring-your-own-sources media library</p>
           <div class="card-foot">
             <span class="info">2026-12-16 · 88.7 MB</span>
-            <a class="dl" href="https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.nuvio.media</div>
         </article>
-        <article class="card" data-search="ppsspp fast &amp; portable psp emulator org.ppsspp.ppsspp henrik rydgård games">
+        <article class="card" data-search="ppsspp fast &amp; portable psp emulator org.ppsspp.ppsspp henrik rydgård games ipa sidestore">
           <div class="card-top">
             <img src="icons/ppsspp.png" alt="PPSSPP" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>PPSSPP</h3>
+              <h3>PPSSPP </h3>
               <p class="dev">Henrik Rydgård</p>
             </div>
             <span class="badge">v20000.1.0</span>
@@ -449,15 +465,15 @@
           <p class="sub">Fast &amp; portable PSP emulator</p>
           <div class="card-foot">
             <span class="info">2026-12-16 · 19.6 MB</span>
-            <a class="dl" href="https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">org.ppsspp.ppsspp</div>
         </article>
-        <article class="card" data-search="ish alpine linux shell for ios app.ish.ish ish developer">
+        <article class="card" data-search="ish alpine linux shell for ios app.ish.ish ish developer ipa sidestore">
           <div class="card-top">
             <img src="icons/ish.png" alt="iSH" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>iSH</h3>
+              <h3>iSH </h3>
               <p class="dev">iSH</p>
             </div>
             <span class="badge">v1.3.3</span>
@@ -465,15 +481,15 @@
           <p class="sub">Alpine Linux shell for iOS</p>
           <div class="card-foot">
             <span class="info">2026-08-22 · 4.4 MB</span>
-            <a class="dl" href="https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">app.ish.iSH</div>
         </article>
-        <article class="card" data-search="itorrent native bittorrent client for ios com.xitrix.itorrent2 xitrix utilities">
+        <article class="card" data-search="itorrent native bittorrent client for ios com.xitrix.itorrent2 xitrix utilities ipa sidestore">
           <div class="card-top">
             <img src="icons/itorrent.png" alt="iTorrent" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>iTorrent</h3>
+              <h3>iTorrent </h3>
               <p class="dev">XITRIX</p>
             </div>
             <span class="badge">v2.3.0</span>
@@ -481,15 +497,15 @@
           <p class="sub">Native BitTorrent client for iOS</p>
           <div class="card-foot">
             <span class="info">2026-12-01 · 23.9 MB</span>
-            <a class="dl" href="https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.xitrix.iTorrent2</div>
         </article>
-        <article class="card" data-search="loveiwara cross-platform iwara client m.c.g.a.i-iwara foxsensei001 entertainment">
+        <article class="card" data-search="loveiwara cross-platform iwara client m.c.g.a.i-iwara foxsensei001 entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/loveiwara.png" alt="LoveIwara" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>LoveIwara</h3>
+              <h3>LoveIwara </h3>
               <p class="dev">FoxSensei001</p>
             </div>
             <span class="badge">v0.9.0</span>
@@ -497,15 +513,15 @@
           <p class="sub">Cross-platform Iwara client</p>
           <div class="card-foot">
             <span class="info">2026-12-10 · 45.8 MB</span>
-            <a class="dl" href="https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-ios.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-ios.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">m.c.g.a.i-iwara</div>
         </article>
-        <article class="card" data-search="han1meviewer hanime1 third-party ios client com.yenaly.han1meviewer.ios pgs666 entertainment">
+        <article class="card" data-search="han1meviewer hanime1 third-party ios client com.yenaly.han1meviewer.ios pgs666 entertainment ipa sidestore">
           <div class="card-top">
             <img src="icons/han1meviewer.png" alt="Han1meViewer" loading="lazy" width="56" height="56">
             <div class="card-meta">
-              <h3>Han1meViewer</h3>
+              <h3>Han1meViewer </h3>
               <p class="dev">pgs666</p>
             </div>
             <span class="badge">v0.5.0</span>
@@ -513,27 +529,47 @@
           <p class="sub">Hanime1 third-party iOS client</p>
           <div class="card-foot">
             <span class="info">2026-12-10 · 19.7 MB</span>
-            <a class="dl" href="https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.0/Han1meViewer-0.5.0-unsigned.ipa" target="_blank" rel="noopener">下载 IPA</a>
+            <div class="actions"><a class="dl" href="https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.0/Han1meViewer-0.5.0-unsigned.ipa" target="_blank" rel="noopener">下载 IPA</a></div>
           </div>
           <div class="bid">com.yenaly.han1meviewer.ios</div>
         </article>
+        <article class="card" data-search="reynard browser gecko-based browser with firefox add-ons (tipa) com.minh-ton.reynard minh-ton utilities tipa trollstore">
+          <div class="card-top">
+            <img src="icons/reynard-browser.png" alt="Reynard Browser" loading="lazy" width="56" height="56">
+            <div class="card-meta">
+              <h3>Reynard Browser <span class="tipa-badge">TIPA</span></h3>
+              <p class="dev">minh-ton</p>
+            </div>
+            <span class="badge">v0.25.1</span>
+          </div>
+          <p class="sub">Gecko-based browser with Firefox add-ons (TIPA)</p>
+          <div class="card-foot">
+            <span class="info">2026-12-15 · 106.1 MB</span>
+            <div class="actions"><a class="dl ts" href="apple-magnifier://install?url=https%3A%2F%2Fgithub.com%2Fminh-ton%2Freynard-browser%2Freleases%2Fdownload%2F0.25.1%2FReynard-TrollStore.tipa">TrollStore 安装</a><a class="dl" href="https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-TrollStore.tipa" target="_blank" rel="noopener">下载 TIPA</a></div>
+          </div>
+          <div class="bid">com.minh-ton.Reynard</div>
+        </article>
     </section>
     <footer>
-      所有 IPA 均直链原项目 Release / 官方源，本仓库不托管任何 IPA 文件。
+      所有 IPA / TIPA 均直链原项目 Release / 官方源，本仓库不托管任何安装包文件。
     </footer>
   </div>
   <script>
-    const url = document.getElementById('srcUrl').textContent.trim();
-    const copyBtn = document.getElementById('copyBtn');
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(url);
-        copyBtn.textContent = '已复制 ✓';
-        setTimeout(() => copyBtn.textContent = '复制源链接', 1600);
-      } catch (e) {
-        prompt('请手动复制源链接：', url);
-      }
-    });
+    function bindCopy(btnId, elId, defaultText) {
+      const btn = document.getElementById(btnId);
+      const val = document.getElementById(elId).textContent.trim();
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(val);
+          btn.textContent = '已复制 ✓';
+          setTimeout(() => btn.textContent = defaultText, 1600);
+        } catch (e) {
+          prompt('请手动复制源链接：', val);
+        }
+      });
+    }
+    bindCopy('copyBtn', 'srcUrl', '复制主源链接');
+    bindCopy('copyTsBtn', 'tsUrl', '复制 TrollStore 源');
     const input = document.getElementById('search');
     const cards = Array.from(document.querySelectorAll('.card'));
     input.addEventListener('input', () => {
