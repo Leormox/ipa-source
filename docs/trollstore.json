@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-20T21:38:20Z",
+          "date": "2026-12-20T22:34:37Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -1020,6 +1020,62 @@
       "screenshotURLs": []
     },
     {
+      "name": "Fladder",
+      "bundleIdentifier": "nl.jknaapen.fladder",
+      "developerName": "DonutWare",
+      "subtitle": "Cross-platform Jellyfin frontend",
+      "localizedDescription": "基于 Flutter 开发的跨平台 Jellyfin 影音客户端（跟踪正式版）。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/fladder.png",
+      "tintColor": "#00A4DC",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.12.1",
+          "date": "2026-11-20T18:51:46Z",
+          "localizedDescription": "## 📋 What's Changed\n\n>INFO\n0.12.1 is a hot-fix for Linux users, specifically those using Nvidia gpus. Flutter contained a bug causing the screen to render at 1/4 of the actual window size. Other platforms remain the same as 0.12.0\n\nThis was supposed to be a small release that improves performance for low-end devices I swear.\n\n## Performance Improvements\nFladder now checks the device available RAM and adjusts accordingly disabling things that might overfill the memory, all of this can be tweaked later on by the user in Settings -> Fladder.\nThere where also a lot of small performance improvements throughout the app no matter the device or settings.\n<img width=\"1017\" height=\"78\" alt=\"image\" src=\"https://github.com/user-attachments/assets/04030c2b-b5c2-47ba-82ba-9f47998f5e56\" />\n\n## Improved library filters\n - Library filters can now be added to the home-screen and/or side \n - Filter settings sync to your Jellyfin account so they are shared between devices\n - Small bugfixes to how the filters work\n\n## Dashboard screen\nAdd the option to re-order or disable items on the dashboard screens.\nThese settings are saved to the Jellyfin profile\n<img width=\"1010\" height=\"310\" alt=\"image\" src=\"htt...",
+          "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+          "size": 36768050,
+          "buildVersion": "884",
+          "minOSVersion": "15.0",
+          "sha256": "16b138f43fd0b690c58e5a855d3e07027975e9e8b8ba50f9632cced99faa8ffa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "screenshotURLs": []
+    },
+    {
+      "name": "NekoFin",
+      "bundleIdentifier": "com.lonzzi.nekofin",
+      "developerName": "lonzzi",
+      "subtitle": "Jellyfin & Emby player with danmaku",
+      "localizedDescription": "支持 Jellyfin / Emby 的现代化媒体播放器，内置 MPV 与弹幕功能（含 Beta 预发布版）。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/nekofin.png",
+      "tintColor": "#EC4899",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-16T14:18:07Z",
+          "localizedDescription": "<!-- nekofin:changelog:start -->\n## 中文\n\n下载 Android arm64 APK 或未签名 iOS IPA；IPA 需使用侧载工具签名安装。文件校验值见 SHA256SUMS。\n\n### 修复\n\n- 发布日志改用免费 Dots 模型，并与应用编译并行生成。 ([e00375a](https://github.com/lonzzi/nekofin/commit/e00375ae27fa992a499a2221a0d29ad7f6325d2f))\n- Dots 无法生成发布说明时自动切换到 OpenRouter 免费模型。 ([c75156b](https://github.com/lonzzi/nekofin/commit/c75156b434236d26ce6a3c6a090d02e6abdb2ebd))\n- 统一剧集详情逻辑并优化首页轮播图过渡动画，提升浏览流畅度。 ([03adbe5](https://github.com/lonzzi/nekofin/commit/03adbe536366dbc366fa033302ada0a0f73462e0))\n\n### 其他改进\n\n- 重构搜索结果页面，移除失败时的重试按钮，改为统一展示提示文本。 ([d9b37cf](https://github.com/lonzzi/nekofin/commit/d9b37cf8b8afc44812e60a4eaccd83556fb40ca7))\n\n## English\n\nDownload the Android arm64 APK or unsigned iOS IPA. The IPA requires sideload signing. File checksums are listed in SHA256SUMS.\n\n### Fixes\n\n- Generate release notes with free Dots alongside app builds. ([e00375a](https://github.com/lonzzi/nekofin/commit/e00375ae27fa992a499a2221a0d29ad7f6325d2f))\n- Fall back to OpenRouter's free router when Dots cannot generate release notes. ([c75156b](https://github.com/lonzzi/nekofin/commit/c75156b434236d26ce6a3c6a090d02e6abdb2ebd))\n- unify series details and smooth carousel transitions ([03adbe5](htt...",
+          "downloadURL": "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.12/nekofin-v0.1.0-beta.12-ios-unsigned.ipa",
+          "size": 44195382,
+          "buildVersion": "1.0.13",
+          "minOSVersion": "16.4",
+          "sha256": "32f8da7b3f3f781408ce615be4bbff256c80207281450facc14657de278393da"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "This app needs access to the internet to play media."
+        }
+      },
+      "screenshotURLs": []
+    },
+    {
       "name": "Reynard Browser",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
@@ -1056,10 +1112,10 @@
   ],
   "news": [
     {
-      "title": "自动同步完成 (31 个应用)",
+      "title": "自动同步完成 (33 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-20 · 每 6 小时自动更新",
-      "date": "2026-12-20T21:38:35Z",
+      "date": "2026-12-20T22:34:49Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

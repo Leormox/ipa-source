@@ -831,5 +831,53 @@
         "size": 12384856
       }
     }
+  },
+  "fladder": {
+    "downloadURL": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa",
+    "assetSize": 36768050,
+    "assetUpdated": "2026-11-20T17:37:47Z",
+    "actualSize": 36768050,
+    "sha256": "16b138f43fd0b690c58e5a855d3e07027975e9e8b8ba50f9632cced99faa8ffa",
+    "tag": "v0.12.1",
+    "bundleIdentifier": "nl.jknaapen.fladder",
+    "version": "0.12.1",
+    "buildVersion": "884",
+    "minOSVersion": "15.0",
+    "privacy": {},
+    "displayName": "Fladder",
+    "history": {
+      "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-iOS-0.12.1.ipa": {
+        "version": "0.12.1",
+        "buildVersion": "884",
+        "minOSVersion": "15.0",
+        "sha256": "16b138f43fd0b690c58e5a855d3e07027975e9e8b8ba50f9632cced99faa8ffa",
+        "size": 36768050
+      }
+    }
+  },
+  "nekofin": {
+    "downloadURL": "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.12/nekofin-v0.1.0-beta.12-ios-unsigned.ipa",
+    "assetSize": 44195382,
+    "assetUpdated": "2026-11-16T14:18:05Z",
+    "actualSize": 44195382,
+    "sha256": "32f8da7b3f3f781408ce615be4bbff256c80207281450facc14657de278393da",
+    "tag": "v0.1.0-beta.12",
+    "bundleIdentifier": "com.lonzzi.nekofin",
+    "version": "0.1.0",
+    "buildVersion": "1.0.13",
+    "minOSVersion": "16.4",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "This app needs access to the internet to play media."
+    },
+    "displayName": "nekofin",
+    "history": {
+      "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.12/nekofin-v0.1.0-beta.12-ios-unsigned.ipa": {
+        "version": "0.1.0",
+        "buildVersion": "1.0.13",
+        "minOSVersion": "16.4",
+        "sha256": "32f8da7b3f3f781408ce615be4bbff256c80207281450facc14657de278393da",
+        "size": 44195382
+      }
+    }
   }
 }

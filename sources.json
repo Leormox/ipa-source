@@ -408,6 +408,31 @@
       "description": "专为 LANraragi 自建漫画库打造的原生 iOS 阅读客户端。"
     },
     {
+      "id": "fladder",
+      "name": "Fladder",
+      "type": "github",
+      "repo": "DonutWare/Fladder",
+      "asset_regex": "^Fladder-iOS-.*\\.ipa$",
+      "developer": "DonutWare",
+      "subtitle": "Cross-platform Jellyfin frontend",
+      "category": "photo-video",
+      "tintColor": "#00A4DC",
+      "description": "基于 Flutter 开发的跨平台 Jellyfin 影音客户端（跟踪正式版）。"
+    },
+    {
+      "id": "nekofin",
+      "name": "NekoFin",
+      "type": "github",
+      "repo": "lonzzi/nekofin",
+      "include_prereleases": true,
+      "asset_regex": "^nekofin-.*-ios-unsigned\\.ipa$",
+      "developer": "lonzzi",
+      "subtitle": "Jellyfin & Emby player with danmaku",
+      "category": "photo-video",
+      "tintColor": "#EC4899",
+      "description": "支持 Jellyfin / Emby 的现代化媒体播放器，内置 MPV 与弹幕功能（含 Beta 预发布版）。"
+    },
+    {
       "id": "reynard-browser",
       "name": "Reynard Browser",
       "type": "github",
