@@ -1,0 +1,700 @@
+{
+  "utm": {
+    "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+    "assetSize": 150730029,
+    "assetUpdated": "2026-11-18T10:09:42Z",
+    "actualSize": 150730029,
+    "sha256": "81a01267b5785e10e868e6ad8a471efa66e267fb8f189fd971c6511a48bcc0c5",
+    "tag": "v5.0.9-2",
+    "bundleIdentifier": "com.utmapp.UTM",
+    "version": "5.0.9",
+    "buildVersion": "132",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+      "NSLocationAlwaysUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+      "NSLocationWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+      "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+    },
+    "displayName": "UTM",
+    "history": {
+      "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa": {
+        "version": "5.0.9",
+        "buildVersion": "132",
+        "minOSVersion": "15.0",
+        "sha256": "81a01267b5785e10e868e6ad8a471efa66e267fb8f189fd971c6511a48bcc0c5",
+        "size": 150730029
+      }
+    }
+  },
+  "aidoku": {
+    "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+    "assetSize": 15039389,
+    "assetUpdated": "2026-11-30T19:53:45Z",
+    "actualSize": 15039389,
+    "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+    "tag": "v0.9.1",
+    "bundleIdentifier": "app.aidoku.Aidoku",
+    "version": "0.9.1",
+    "buildVersion": "2",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "Aidoku needs FaceID permissions for user-defined settings",
+      "NSLocalNetworkUsageDescription": "Aidoku needs permission to connect to local Komga and Kavita servers",
+      "NSPhotoLibraryUsageDescription": "Aidoku needs permission to save pages in your photo library"
+    },
+    "displayName": "Aidoku",
+    "history": {
+      "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa": {
+        "version": "0.9.1",
+        "buildVersion": "2",
+        "minOSVersion": "15.0",
+        "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+        "size": 15039389
+      }
+    }
+  },
+  "dolphinios": {
+    "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+    "assetSize": 17963367,
+    "assetUpdated": "2026-06-20T07:09:18Z",
+    "actualSize": 17963367,
+    "sha256": "8460c194f0b24ab3a15594e800e1533cb14e90e0aa51527b3609c7ac0f9745c2",
+    "tag": "v5.0.0b6",
+    "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+    "version": "5.0.0b6",
+    "buildVersion": "26",
+    "minOSVersion": "14.0",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "DolphiniOS uses the local network to find and communicate with AltServer."
+    },
+    "displayName": "DolphiniOS",
+    "history": {
+      "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa": {
+        "version": "5.0.0b6",
+        "buildVersion": "26",
+        "minOSVersion": "14.0",
+        "sha256": "8460c194f0b24ab3a15594e800e1533cb14e90e0aa51527b3609c7ac0f9745c2",
+        "size": 17963367
+      }
+    }
+  },
+  "manic-emu": {
+    "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+    "assetSize": 326348407,
+    "assetUpdated": "2026-12-16T00:37:52Z",
+    "actualSize": 326348407,
+    "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
+    "tag": "v2.1.0",
+    "bundleIdentifier": "com.aoshuang.manicemu",
+    "version": "2.1.0",
+    "buildVersion": "9",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
+      "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
+      "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
+      "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
+      "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+      "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
+    },
+    "displayName": "Manic EMU",
+    "history": {
+      "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa": {
+        "version": "2.1.0",
+        "buildVersion": "9",
+        "minOSVersion": "15.0",
+        "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
+        "size": 326348407
+      }
+    }
+  },
+  "stikdebug": {
+    "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+    "assetSize": 17399661,
+    "assetUpdated": "2026-12-16T06:09:21Z",
+    "actualSize": 17399661,
+    "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+    "tag": "3.4.0",
+    "bundleIdentifier": "com.stik.stikdebug",
+    "version": "3.4.0",
+    "buildVersion": "1",
+    "minOSVersion": "17.4",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the targets you add to the Device Library.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection.",
+      "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
+    },
+    "displayName": "StikDebug",
+    "history": {
+      "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa": {
+        "version": "3.4.0",
+        "buildVersion": "1",
+        "minOSVersion": "17.4",
+        "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+        "size": 17399661
+      }
+    }
+  },
+  "infuse-plus": {
+    "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
+    "actualSize": 97568863,
+    "sha256": "b3edefd90128819e79390c3d13e45dae81ac87e43da21e7316c9142796b0b0a8",
+    "bundleIdentifier": "com.firecore.infuse",
+    "version": "8.5.10",
+    "buildVersion": "8.5.5815",
+    "minOSVersion": "18.0",
+    "privacy": {
+      "NSBluetoothAlwaysUsageDescription": "Used to discover nearby Cast devices",
+      "NSCameraUsageDescription": "Used for scanning QR codes",
+      "NSBluetoothPeripheralUsageDescription": "Used for streaming media to external devices",
+      "NSPhotoLibraryAddUsageDescription": "Used for saving QR code",
+      "NSLocalNetworkUsageDescription": "Used to discover network shares and Google Cast devices in your local network",
+      "NSAppleMusicUsageDescription": "Please allow access in order to show iTunes videos.",
+      "NSMicrophoneUsageDescription": "Used for pairing with external devices",
+      "NSFaceIDUsageDescription": "Used for unlocking your device when restrictions are enabled"
+    }
+  },
+  "ytkace": {
+    "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
+    "assetSize": 146182910,
+    "assetUpdated": "2026-12-13T21:15:42Z",
+    "actualSize": 146182910,
+    "sha256": "6f12f3fe82c502b6b31543a9ab62ecf1de3fdb6d5a92f224a0d9b4ba3631345b",
+    "tag": "v1.2.2",
+    "bundleIdentifier": "com.google.ios.youtube",
+    "version": "21.50.4",
+    "buildVersion": "21.50.4",
+    "minOSVersion": "17.0",
+    "privacy": {
+      "NSCameraUsageDescription": "This lets you create videos using the app.",
+      "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
+      "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+      "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+      "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
+      "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+      "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+      "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
+      "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created."
+    },
+    "displayName": "YouTube",
+    "history": {
+      "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa": {
+        "version": "21.50.4",
+        "buildVersion": "21.50.4",
+        "minOSVersion": "17.0",
+        "sha256": "6f12f3fe82c502b6b31543a9ab62ecf1de3fdb6d5a92f224a0d9b4ba3631345b",
+        "size": 146182910
+      }
+    }
+  },
+  "ytmace": {
+    "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
+    "assetSize": 106334662,
+    "assetUpdated": "2026-12-19T21:58:13Z",
+    "actualSize": 106334662,
+    "sha256": "11a4015520e70e0f253b915c64715722bcae2e28d9290d6850eb98ec99f868ba",
+    "tag": "v0.2.0",
+    "bundleIdentifier": "com.google.ios.youtubemusic",
+    "version": "9.51.1",
+    "buildVersion": "9.51.1",
+    "minOSVersion": "17.0",
+    "privacy": {
+      "NSBluetoothAlwaysUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+      "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
+      "NSBluetoothPeripheralUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+      "NSPhotoLibraryAddUsageDescription": "To save images, allow YouTube Music to access your photo library.",
+      "NSLocalNetworkUsageDescription": "Access to your network allows YouTube Music to discover and connect to devices such as your TV.",
+      "NSMicrophoneUsageDescription": "This lets you include audio with your videos.",
+      "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
+      "NSPhotoLibraryUsageDescription": "To choose a profile picture, allow YouTube Music to access your photos."
+    },
+    "displayName": "YouTube Music",
+    "history": {
+      "https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa": {
+        "version": "9.51.1",
+        "buildVersion": "9.51.1",
+        "minOSVersion": "17.0",
+        "sha256": "11a4015520e70e0f253b915c64715722bcae2e28d9290d6850eb98ec99f868ba",
+        "size": 106334662
+      }
+    }
+  },
+  "airbeep": {
+    "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+    "assetSize": 255858,
+    "assetUpdated": "2026-12-15T01:38:34Z",
+    "actualSize": 255858,
+    "sha256": "ab8a05deeabc2eed132055608f3a54a0a43f1e1615df68d15aac7c5a58e4bed8",
+    "tag": "v3.0.8",
+    "bundleIdentifier": "com.linkpass888.airbeep",
+    "version": "3.0.8",
+    "buildVersion": "27",
+    "minOSVersion": "26.0",
+    "privacy": {},
+    "displayName": "AirBeep",
+    "history": {
+      "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa": {
+        "version": "3.0.8",
+        "buildVersion": "27",
+        "minOSVersion": "26.0",
+        "sha256": "ab8a05deeabc2eed132055608f3a54a0a43f1e1615df68d15aac7c5a58e4bed8",
+        "size": 255858
+      }
+    }
+  },
+  "feather": {
+    "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+    "assetSize": 14207944,
+    "assetUpdated": "2026-12-09T05:18:26Z",
+    "actualSize": 14207944,
+    "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+    "tag": "v2.10.1",
+    "bundleIdentifier": "thewonderofyou.Feather",
+    "version": "2.10.0",
+    "buildVersion": "2.10.0",
+    "minOSVersion": "16.0",
+    "privacy": {},
+    "displayName": "Feather",
+    "history": {
+      "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa": {
+        "version": "2.10.0",
+        "buildVersion": "2.10.0",
+        "minOSVersion": "16.0",
+        "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+        "size": 14207944
+      }
+    }
+  },
+  "neofreebird-x": {
+    "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+    "assetSize": 280271774,
+    "assetUpdated": "2026-12-17T18:41:06Z",
+    "actualSize": 280271774,
+    "sha256": "7c2bd178149422c348939fe43404ea9d0a6f5a60c807a79ee8a1457eeabbba5d",
+    "tag": "v7.5.0",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "version": "12.53",
+    "buildVersion": "29",
+    "minOSVersion": "15.4",
+    "privacy": {
+      "NSCameraUsageDescription": "Capture and post photos and videos from X.",
+      "NSUserTrackingUsageDescription": "This helps X show you more relevant ads.",
+      "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
+      "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
+      "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+      "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
+      "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
+      "NSCalendarsUsageDescription": "Add events to your calendar from X.",
+      "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
+      "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
+      "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
+      "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
+      "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
+      "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll."
+    },
+    "displayName": "X",
+    "history": {
+      "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa": {
+        "version": "12.53",
+        "buildVersion": "29",
+        "minOSVersion": "15.4",
+        "sha256": "7c2bd178149422c348939fe43404ea9d0a6f5a60c807a79ee8a1457eeabbba5d",
+        "size": 280271774
+      }
+    }
+  },
+  "piliplus": {
+    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+    "assetSize": 25053075,
+    "assetUpdated": "2026-11-14T08:14:54Z",
+    "actualSize": 25053075,
+    "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
+    "tag": "2.2.1",
+    "bundleIdentifier": "com.example.piliplus",
+    "version": "2.2.1",
+    "buildVersion": "5655",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+      "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+      "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+      "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+    },
+    "displayName": "PiliPlus",
+    "history": {
+      "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa": {
+        "version": "2.2.1",
+        "buildVersion": "5655",
+        "minOSVersion": "15.0",
+        "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
+        "size": 25053075
+      }
+    }
+  },
+  "stashtube": {
+    "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa",
+    "assetSize": 24173297,
+    "assetUpdated": "2026-12-01T22:30:12Z",
+    "actualSize": 24173297,
+    "sha256": "82ebf7481cff7bfc43b8f3b0fdb3a6109968bfd55381ae53eea6676f07448dd7",
+    "tag": "v1.0.0-beta.11",
+    "bundleIdentifier": "io.github.twoplay.stashtube",
+    "version": "1.0.0",
+    "buildVersion": "12",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "Unlock Stash with Face ID.",
+      "NSLocalNetworkUsageDescription": "Stash connects to your media server and finds Chromecast devices on the local network.",
+      "NSPhotoLibraryAddUsageDescription": "Save a frame of a video to your photos.",
+      "NSPhotoLibraryUsageDescription": "Choose photos to use as covers and images in Stash."
+    },
+    "displayName": "StashTube",
+    "history": {
+      "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa": {
+        "version": "1.0.0",
+        "buildVersion": "12",
+        "minOSVersion": "15.0",
+        "sha256": "82ebf7481cff7bfc43b8f3b0fdb3a6109968bfd55381ae53eea6676f07448dd7",
+        "size": 24173297
+      }
+    }
+  },
+  "ehpanda": {
+    "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-SideStore.ipa",
+    "assetSize": 21045443,
+    "assetUpdated": "2026-11-30T09:08:56Z",
+    "actualSize": 21045443,
+    "sha256": "3f3553211d6717a6a7ecfe090c0f8a30135991a6d2be42572aa76cd1615f8096",
+    "tag": "3.1.0",
+    "bundleIdentifier": "app.ehpanda",
+    "version": "3.1.0",
+    "buildVersion": "170",
+    "minOSVersion": "27.0",
+    "privacy": {
+      "NSPhotoLibraryAddUsageDescription": "We need this permission to save images to your photo library."
+    },
+    "displayName": "EhPanda",
+    "history": {
+      "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-SideStore.ipa": {
+        "version": "3.1.0",
+        "buildVersion": "170",
+        "minOSVersion": "27.0",
+        "sha256": "3f3553211d6717a6a7ecfe090c0f8a30135991a6d2be42572aa76cd1615f8096",
+        "size": 21045443
+      }
+    }
+  },
+  "kikoflu": {
+    "downloadURL": "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.2/KikoFlu-ios-unsigned_382.ipa",
+    "assetSize": 13375072,
+    "assetUpdated": "2026-08-30T08:44:22Z",
+    "actualSize": 13375072,
+    "sha256": "cfb9341d1931efd8a09ecb6d031ee2bb6aa9f52a362a9180900e842625ef9d55",
+    "tag": "v3.8.2",
+    "bundleIdentifier": "com.meteor.kikoeruflutter",
+    "version": "3.8.2",
+    "buildVersion": "3.8.2",
+    "minOSVersion": "13.0",
+    "privacy": {
+      "NSMicrophoneUsageDescription": "This app needs access to microphone for audio recording features.",
+      "NSPhotoLibraryAddUsageDescription": "需要访问相册权限以保存图片",
+      "NSPhotoLibraryUsageDescription": "需要访问相册权限以保存图片"
+    },
+    "displayName": "KikoFlu",
+    "history": {
+      "https://github.com/pa-jesusf/KikoFlu/releases/download/v3.8.2/KikoFlu-ios-unsigned_382.ipa": {
+        "version": "3.8.2",
+        "buildVersion": "3.8.2",
+        "minOSVersion": "13.0",
+        "sha256": "cfb9341d1931efd8a09ecb6d031ee2bb6aa9f52a362a9180900e842625ef9d55",
+        "size": 13375072
+      }
+    }
+  },
+  "kazumi": {
+    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+    "assetSize": 30666036,
+    "assetUpdated": "2026-12-13T11:51:23Z",
+    "actualSize": 30666036,
+    "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
+    "tag": "2.5.0",
+    "bundleIdentifier": "com.example.kazumi",
+    "version": "2.5.0",
+    "buildVersion": "20500",
+    "minOSVersion": "15.0",
+    "privacy": {},
+    "displayName": "Kazumi",
+    "history": {
+      "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa": {
+        "version": "2.5.0",
+        "buildVersion": "20500",
+        "minOSVersion": "15.0",
+        "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
+        "size": 30666036
+      }
+    }
+  },
+  "apollo": {
+    "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa",
+    "assetSize": 136008597,
+    "assetUpdated": "2026-12-14T01:10:47Z",
+    "actualSize": 136008597,
+    "sha256": "f445b773a2341e0b3c36de5498e83f73373bde0dc8c68135fb0893dd3ad88c8e",
+    "tag": "v1.15.11_4.2.1",
+    "bundleIdentifier": "com.christianselig.Apollo",
+    "version": "4.2.1",
+    "buildVersion": "306",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSCameraUsageDescription": "Used to take photos to upload for sharing.",
+      "NSFaceIDUsageDescription": "Unlock Apollo when re-opening in order to prevent unauthorized access.",
+      "NSLocationWhenInUseUsageDescription": "Checked once to calculate sunset/sunrise times for the location.",
+      "NSMotionUsageDescription": "Detect rotations in Media Viewer and offer corresponding options.",
+      "NSPhotoLibraryAddUsageDescription": "Save media to photo library.",
+      "NSPhotoLibraryUsageDescription": "Used to save media or to select images to upload for sharing."
+    },
+    "displayName": "Apollo",
+    "history": {
+      "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa": {
+        "version": "4.2.1",
+        "buildVersion": "306",
+        "minOSVersion": "15.0",
+        "sha256": "f445b773a2341e0b3c36de5498e83f73373bde0dc8c68135fb0893dd3ad88c8e",
+        "size": 136008597
+      }
+    }
+  },
+  "hot-tub": {
+    "downloadURL": "https://cdn.hottubapp.io/releases/Hot%20Tub-2.4.0(60).ipa",
+    "actualSize": 101922650,
+    "sha256": "f7ac387174651497f84d689a077ab4a572a1ff464f842c7466ffeab9d1a55134",
+    "bundleIdentifier": "com.c1d3r.Hot-Tub",
+    "version": "2.4.0",
+    "buildVersion": "60",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSCameraUsageDescription": "This app needs access to your camera to capture photos and videos for your vault.",
+      "NSFaceIDUsageDescription": "FaceID is used to prevent unauthorized access to the app.",
+      "NSLocalNetworkUsageDescription": "Hot Tub uses your local network to find Hot Tub Relay and Hot Tub Diagnostics on your computer.",
+      "NSMicrophoneUsageDescription": "This app needs access to your microphone to record audio with videos for your vault.",
+      "NSMotionUsageDescription": "This app uses motion sensors to enhance visual effects and detect shake gestures for the debug menu.",
+      "NSPhotoLibraryAddUsageDescription": "Hot Tub saves media you choose to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Hot Tub needs access to your photo library to scan for sensitive content. Scanning is done only on your device; nothing is uploaded."
+    }
+  },
+  "ehviewer": {
+    "downloadURL": "https://github.com/felixchaos/EhViewer-Apple/releases/download/v1.4.0/EhViewer-1.4.0.ipa",
+    "assetSize": 6321267,
+    "assetUpdated": "2026-12-17T14:51:42Z",
+    "actualSize": 6321267,
+    "sha256": "6e482d255cfd8f83eeaa897042659d1eacbf60a43a729c5175114938575745e0",
+    "tag": "v1.4.0",
+    "bundleIdentifier": "Stellatrix.ehviewer-apple",
+    "version": "1.4.0",
+    "buildVersion": "2026121701",
+    "minOSVersion": "17.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "使用 Face ID 解锁应用",
+      "NSPhotoLibraryAddUsageDescription": "保存阅读器里的图片到相册"
+    },
+    "displayName": "ehviewer apple",
+    "history": {
+      "https://github.com/felixchaos/EhViewer-Apple/releases/download/v1.4.0/EhViewer-1.4.0.ipa": {
+        "version": "1.4.0",
+        "buildVersion": "2026121701",
+        "minOSVersion": "17.0",
+        "sha256": "6e482d255cfd8f83eeaa897042659d1eacbf60a43a729c5175114938575745e0",
+        "size": 6321267
+      }
+    }
+  },
+  "voidlink": {
+    "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.19-c5b18e1/VoidLink-2026.12.19-113.ipa",
+    "assetSize": 19429001,
+    "assetUpdated": "2026-12-18T21:39:50Z",
+    "actualSize": 19429001,
+    "sha256": "4040d87ac2d1c5336b3032223337201271e9308da72961481c0e35ddeb938e56",
+    "tag": "2026.12.19-c5b18e1",
+    "bundleIdentifier": "com.voidlink.tf.iOS",
+    "version": "2026.12.19",
+    "buildVersion": "113",
+    "minOSVersion": "14.0",
+    "privacy": {
+      "NSBluetoothAlwaysUsageDescription": "Bluetooth access allows Moonlight to connect to Citrix X1 mice.",
+      "NSBluetoothPeripheralUsageDescription": "Bluetooth access allows Moonlight to connect to Citrix X1 mice.",
+      "NSCameraUsageDescription": "Scan QR codes to import EasyTier network configurations.",
+      "NSLocalNetworkUsageDescription": "VoidLink uses the local network to connect to your gaming PC for streaming.",
+      "NSMicrophoneUsageDescription": "麦克风访问权限允许VoidLink 实现麦克风重定向。麦克风重定向仅支持Sunshine基地版。\n\nVoidLink uses microphone to stream your voice to PC host. Microphone redirection works with Sunshine-Foundation (a fork of Sunshine) only.",
+      "NSMotionUsageDescription": "VoidLink uses the device Gyro and Acceleration data to emulate motion controls when streaming."
+    },
+    "displayName": "VoidLink",
+    "history": {
+      "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.19-c5b18e1/VoidLink-2026.12.19-113.ipa": {
+        "version": "2026.12.19",
+        "buildVersion": "113",
+        "minOSVersion": "14.0",
+        "sha256": "4040d87ac2d1c5336b3032223337201271e9308da72961481c0e35ddeb938e56",
+        "size": 19429001
+      }
+    }
+  },
+  "nuvio": {
+    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
+    "assetSize": 92996675,
+    "assetUpdated": "2026-12-16T02:46:33Z",
+    "actualSize": 92996675,
+    "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b",
+    "tag": "1.1.0-beta.9",
+    "bundleIdentifier": "com.nuvio.media",
+    "version": "1.1.0-beta.9",
+    "buildVersion": "167",
+    "minOSVersion": "16.1",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
+    },
+    "displayName": "Nuvio",
+    "history": {
+      "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa": {
+        "version": "1.1.0-beta.9",
+        "buildVersion": "167",
+        "minOSVersion": "16.1",
+        "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b",
+        "size": 92996675
+      }
+    }
+  },
+  "ppsspp": {
+    "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+    "assetSize": 20507061,
+    "assetUpdated": "2026-12-16T21:12:14Z",
+    "actualSize": 20507061,
+    "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
+    "tag": "v2.0.1",
+    "bundleIdentifier": "org.ppsspp.ppsspp",
+    "version": "20000.1.0",
+    "buildVersion": "20000.1.0",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "Access to your photos is needed to allow setting a background image.",
+      "NSMicrophoneUsageDescription": "Your microphone may be used to emulate Go!Cam/Talkman, a microphone accessory",
+      "NSLocationWhenInUseUsageDescription": "Your location may be used to emulate Go!Explore, a GPS accessory",
+      "NSCameraUsageDescription": "Your camera may be used to emulate Go!Cam, a camera accessory",
+      "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support."
+    },
+    "displayName": "PPSSPP",
+    "history": {
+      "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa": {
+        "version": "20000.1.0",
+        "buildVersion": "20000.1.0",
+        "minOSVersion": "15.0",
+        "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
+        "size": 20507061
+      }
+    }
+  },
+  "ish": {
+    "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+    "assetSize": 4602446,
+    "assetUpdated": "2026-08-22T06:20:16Z",
+    "actualSize": 4602446,
+    "sha256": "f2d389ca859d380e2f53259a245340e22c64dba68db73f5977f75a3464e1ee3d",
+    "tag": "builds/813",
+    "bundleIdentifier": "app.ish.iSH",
+    "version": "1.3.3",
+    "buildVersion": "813",
+    "minOSVersion": "11.0",
+    "privacy": {
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+      "NSLocationWhenInUseUsageDescription": "Programs running in iSH will be allowed to see your location.",
+      "NSLocationAlwaysUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+      "NSLocalNetworkUsageDescription": "This is required for connecting to localhost and using the ping command."
+    },
+    "displayName": "iSH",
+    "history": {
+      "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa": {
+        "version": "1.3.3",
+        "buildVersion": "813",
+        "minOSVersion": "11.0",
+        "sha256": "f2d389ca859d380e2f53259a245340e22c64dba68db73f5977f75a3464e1ee3d",
+        "size": 4602446
+      }
+    }
+  },
+  "itorrent": {
+    "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+    "assetSize": 25073464,
+    "assetUpdated": "2026-12-01T13:25:01Z",
+    "actualSize": 25073464,
+    "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+    "tag": "v2.3.0-1",
+    "bundleIdentifier": "com.xitrix.iTorrent2",
+    "version": "2.3.0",
+    "buildVersion": "1",
+    "minOSVersion": "16.0",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "iTorrent uses the local network to discover playback devices and cast video on your network."
+    },
+    "displayName": "iTorrent",
+    "history": {
+      "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa": {
+        "version": "2.3.0",
+        "buildVersion": "1",
+        "minOSVersion": "16.0",
+        "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+        "size": 25073464
+      }
+    }
+  },
+  "loveiwara": {
+    "downloadURL": "https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-ios.ipa",
+    "assetSize": 47998828,
+    "assetUpdated": "2026-12-10T13:02:00Z",
+    "actualSize": 47998828,
+    "sha256": "02b83aba605844532f4d14f5b999e4e81e7b1d80bf612fa4ff820886d38416d9",
+    "tag": "0.9.0",
+    "bundleIdentifier": "m.c.g.a.i-iwara",
+    "version": "0.9.0",
+    "buildVersion": "6",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "Face ID is used to unlock Love Iwara when app lock is enabled.",
+      "NSLocalNetworkUsageDescription": "App需要访问本地网络，用于投屏到电视和连接局域网 NAS",
+      "NSLocationWhenInUseUsageDescription": "App需要访问位置来获取WiFi信息"
+    },
+    "displayName": "Love Iwara",
+    "history": {
+      "https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-0.9.0-ios.ipa": {
+        "version": "0.9.0",
+        "buildVersion": "6",
+        "minOSVersion": "15.0",
+        "sha256": "02b83aba605844532f4d14f5b999e4e81e7b1d80bf612fa4ff820886d38416d9",
+        "size": 47998828
+      }
+    }
+  },
+  "han1meviewer": {
+    "downloadURL": "https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.0/Han1meViewer-0.5.0-unsigned.ipa",
+    "assetSize": 20622381,
+    "assetUpdated": "2026-12-10T18:27:06Z",
+    "actualSize": 20622381,
+    "sha256": "c7ac83dfd9f870a31b9770029c575a71fd0656ac39370088c56612f8b806b222",
+    "tag": "v0.5.0",
+    "bundleIdentifier": "com.yenaly.han1meviewer.ios",
+    "version": "0.5.0",
+    "buildVersion": "10",
+    "minOSVersion": "16.0",
+    "privacy": {},
+    "displayName": "Han1meViewer",
+    "history": {
+      "https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.0/Han1meViewer-0.5.0-unsigned.ipa": {
+        "version": "0.5.0",
+        "buildVersion": "10",
+        "minOSVersion": "16.0",
+        "sha256": "c7ac83dfd9f870a31b9770029c575a71fd0656ac39370088c56612f8b806b222",
+        "size": 20622381
+      }
+    }
+  }
+}
