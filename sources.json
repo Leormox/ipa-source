@@ -371,6 +371,43 @@
       "description": "使用 Flutter 开发的跨平台 E-Hentai / ExHentai 漫画阅读客户端。"
     },
     {
+      "id": "venera-prime",
+      "name": "Venera Prime",
+      "type": "github",
+      "repo": "venera-app/venera-prime",
+      "asset_regex": "^venera-prime-ios-.*\\.ipa$",
+      "developer": "venera-app",
+      "subtitle": "Cross-platform comic reader (Prime)",
+      "category": "entertainment",
+      "tintColor": "#6366F1",
+      "description": "Venera Prime 跨平台漫画阅读器，支持本地漫画与自定义源。"
+    },
+    {
+      "id": "armsx2",
+      "name": "ARMSX2",
+      "type": "github",
+      "repo": "ARMSX2/ARMSX2",
+      "include_prereleases": true,
+      "asset_regex": "iOS-arm64\\.ipa$",
+      "developer": "ARMSX2",
+      "subtitle": "PlayStation 2 emulator (Nightly)",
+      "category": "games",
+      "tintColor": "#2563EB",
+      "description": "基于 PCSX2 的 ARM64 PlayStation 2 模拟器官方 iOS Nightly 构建（建议配合 JIT 使用）。"
+    },
+    {
+      "id": "lanreader",
+      "name": "LANreader",
+      "type": "github",
+      "repo": "Doraemoe/LANreader",
+      "asset_regex": "^LANreader\\.ipa$",
+      "developer": "Doraemoe",
+      "subtitle": "iOS manga reader for LANraragi",
+      "category": "entertainment",
+      "tintColor": "#14B8A6",
+      "description": "专为 LANraragi 自建漫画库打造的原生 iOS 阅读客户端。"
+    },
+    {
       "id": "reynard-browser",
       "name": "Reynard Browser",
       "type": "github",

@@ -753,5 +753,83 @@
         "size": 13027008
       }
     }
+  },
+  "venera-prime": {
+    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
+    "assetSize": 16769594,
+    "assetUpdated": "2026-12-13T05:14:40Z",
+    "actualSize": 16769594,
+    "sha256": "6bf34b4b4d7c3eec36dc1964d4648684595e05768ab7016369eadbb0c2f04130",
+    "tag": "v2.8.5",
+    "bundleIdentifier": "com.github.wgh136.venera.prime",
+    "version": "2.8.5",
+    "buildVersion": "285",
+    "minOSVersion": "14.0",
+    "privacy": {
+      "NSCameraUsageDescription": "Scan WebDAV configuration QR codes",
+      "NSFaceIDUsageDescription": "Ensure that the operation is being performed by the user themselves.",
+      "NSPhotoLibraryUsageDescription": "Choose images"
+    },
+    "displayName": "Venera Prime",
+    "history": {
+      "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa": {
+        "version": "2.8.5",
+        "buildVersion": "285",
+        "minOSVersion": "14.0",
+        "sha256": "6bf34b4b4d7c3eec36dc1964d4648684595e05768ab7016369eadbb0c2f04130",
+        "size": 16769594
+      }
+    }
+  },
+  "armsx2": {
+    "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
+    "assetSize": 43185569,
+    "assetUpdated": "2026-12-20T11:08:52Z",
+    "actualSize": 43185569,
+    "sha256": "81ef4afd57a918a859366c8243adf291963b83b5c4edb2b247221f5a173704a3",
+    "tag": "nightly-20261220",
+    "bundleIdentifier": "com.armsx2.ios.nightly",
+    "version": "2.7.0-nightly.20261220.1041",
+    "buildVersion": "261",
+    "minOSVersion": "17.4",
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "ARMSX2 uses local network access for PS2 online play through DEV9 sockets.",
+      "NSMotionUsageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled."
+    },
+    "displayName": "ARMSX2 Nightly",
+    "history": {
+      "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa": {
+        "version": "2.7.0-nightly.20261220.1041",
+        "buildVersion": "261",
+        "minOSVersion": "17.4",
+        "sha256": "81ef4afd57a918a859366c8243adf291963b83b5c4edb2b247221f5a173704a3",
+        "size": 43185569
+      }
+    }
+  },
+  "lanreader": {
+    "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.9-310/LANreader.ipa",
+    "assetSize": 12384856,
+    "assetUpdated": "2026-12-03T22:58:46Z",
+    "actualSize": 12384856,
+    "sha256": "a1c0c32532110a965e6393aa52eb7078db6f915d112b2b3cfa4984e0857616cb",
+    "tag": "3.11.9-310",
+    "bundleIdentifier": "com.jif.LANreader.3",
+    "version": "3.11.9",
+    "buildVersion": "310",
+    "minOSVersion": "17.2",
+    "privacy": {
+      "NSFaceIDUsageDescription": "We need to unlock your App"
+    },
+    "displayName": "LANreader",
+    "history": {
+      "https://github.com/Doraemoe/LANreader/releases/download/3.11.9-310/LANreader.ipa": {
+        "version": "3.11.9",
+        "buildVersion": "310",
+        "minOSVersion": "17.2",
+        "sha256": "a1c0c32532110a965e6393aa52eb7078db6f915d112b2b3cfa4984e0857616cb",
+        "size": 12384856
+      }
+    }
   }
 }
