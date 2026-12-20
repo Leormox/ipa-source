@@ -747,7 +747,7 @@ def render_index_html(
         search_blob = html.escape(f"{a.get('name', '')} {a.get('subtitle', '')} {a.get('bundleIdentifier', '')} {a.get('developerName', '')} {cat} {'tipa trollstore trollstore lite' if is_tipa else 'ipa sidestore trollstore lite'}".lower())
         ts_install = html.escape(f"apple-magnifier://install?url={urllib.parse.quote(dl_raw, safe='')}")
         dl_label = "下载 TIPA" if is_tipa else "下载 IPA"
-        actions_html = f'<div class="actions"><a class="dl ts" href="{ts_install}">TrollStore Lite 安装</a><a class="dl" href="{dl}" target="_blank" rel="noopener">{dl_label}</a></div>'
+        actions_html = f'<div class="actions"><a class="dl ts" href="{ts_install}">TrollStore 安装</a><a class="dl" href="{dl}" target="_blank" rel="noopener">{dl_label}</a></div>'
         cards_html.append(f"""
         <article class="card" data-search="{search_blob}">
           <div class="card-top">
@@ -876,7 +876,7 @@ def render_index_html(
       </div>
       <p class="tip">
         <strong>SideStore + LiveContainer</strong> 使用 <code>source.json</code>（纯 IPA，{sidestore_count} 个）。<br>
-        <strong>TrollStore / TrollStore Lite / TrollApps</strong> 使用 <code>trollstore.json</code>（含 Reynard 等 TIPA），或在下方任意应用卡片直接点「TrollStore Lite 安装」跳转安装（需在 TrollStore Lite 设置中开启 <em>URL Scheme Enabled</em>）。<br>
+        <strong>TrollStore / TrollStore Lite / TrollApps</strong> 使用 <code>trollstore.json</code>（含 Reynard 等 TIPA），或在下方任意应用卡片直接点「TrollStore 安装」跳转安装（兼容 TrollStore / TrollStore Lite，需在设置中开启 <em>URL Scheme Enabled</em>）。<br>
         备用 Raw 地址：<a href="{html.escape(raw_source_url)}" target="_blank" rel="noopener">{html.escape(raw_source_url)}</a>
       </p>
     </header>
