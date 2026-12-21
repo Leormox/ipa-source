@@ -414,15 +414,15 @@
     }
   },
   "kazumi": {
-    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-    "assetSize": 30666036,
-    "assetUpdated": "2026-12-13T11:51:23Z",
-    "actualSize": 30666036,
-    "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
-    "tag": "2.5.0",
+    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+    "assetSize": 31561544,
+    "assetUpdated": "2026-12-21T12:38:57Z",
+    "actualSize": 31561544,
+    "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
+    "tag": "2.5.1",
     "bundleIdentifier": "com.example.kazumi",
-    "version": "2.5.0",
-    "buildVersion": "20500",
+    "version": "2.5.1",
+    "buildVersion": "20501",
     "minOSVersion": "15.0",
     "privacy": {},
     "displayName": "Kazumi",
@@ -433,6 +433,13 @@
         "minOSVersion": "15.0",
         "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255",
         "size": 30666036
+      },
+      "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa": {
+        "version": "2.5.1",
+        "buildVersion": "20501",
+        "minOSVersion": "15.0",
+        "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
+        "size": 31561544
       }
     }
   },
@@ -541,15 +548,15 @@
     }
   },
   "nuvio": {
-    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
-    "assetSize": 92996675,
-    "assetUpdated": "2026-12-16T02:46:33Z",
-    "actualSize": 92996675,
-    "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b",
-    "tag": "1.1.0-beta.9",
+    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
+    "assetSize": 93103064,
+    "assetUpdated": "2026-12-21T08:30:58Z",
+    "actualSize": 93103064,
+    "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c",
+    "tag": "1.1.0-beta.10",
     "bundleIdentifier": "com.nuvio.media",
-    "version": "1.1.0-beta.9",
-    "buildVersion": "167",
+    "version": "1.1.0-beta.10",
+    "buildVersion": "168",
     "minOSVersion": "16.1",
     "privacy": {
       "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
@@ -562,6 +569,13 @@
         "minOSVersion": "16.1",
         "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b",
         "size": 92996675
+      },
+      "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa": {
+        "version": "1.1.0-beta.10",
+        "buildVersion": "168",
+        "minOSVersion": "16.1",
+        "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c",
+        "size": 93103064
       }
     }
   },
