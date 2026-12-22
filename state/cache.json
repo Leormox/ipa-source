@@ -157,12 +157,12 @@
     }
   },
   "ytkace": {
-    "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
-    "assetSize": 146933347,
-    "assetUpdated": "2026-12-21T20:15:03Z",
-    "actualSize": 146933347,
-    "sha256": "064272d041311f8c13a121dd0aeb674176642dc7207cbe826044bded28018375",
-    "tag": "v1.3.0",
+    "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+    "assetSize": 146940564,
+    "assetUpdated": "2026-12-22T18:51:26Z",
+    "actualSize": 146940564,
+    "sha256": "a8a282cec9a94c4c74ee213891549af2dde6fc5a9217078923124715ac16cf06",
+    "tag": "v1.3.1",
     "bundleIdentifier": "com.google.ios.youtube",
     "version": "21.51.1",
     "buildVersion": "21.51.1",
@@ -193,6 +193,13 @@
         "minOSVersion": "17.0",
         "sha256": "064272d041311f8c13a121dd0aeb674176642dc7207cbe826044bded28018375",
         "size": 146933347
+      },
+      "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa": {
+        "version": "21.51.1",
+        "buildVersion": "21.51.1",
+        "minOSVersion": "17.0",
+        "sha256": "a8a282cec9a94c4c74ee213891549af2dde6fc5a9217078923124715ac16cf06",
+        "size": 146940564
       }
     }
   },
@@ -587,22 +594,22 @@
     }
   },
   "ppsspp": {
-    "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-    "assetSize": 20507061,
-    "assetUpdated": "2026-12-16T21:12:14Z",
-    "actualSize": 20507061,
-    "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
-    "tag": "v2.0.1",
+    "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+    "assetSize": 20556282,
+    "assetUpdated": "2026-12-22T18:26:10Z",
+    "actualSize": 20556282,
+    "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+    "tag": "v2.0.2",
     "bundleIdentifier": "org.ppsspp.ppsspp",
-    "version": "20000.1.0",
-    "buildVersion": "20000.1.0",
+    "version": "20000.2.0",
+    "buildVersion": "20000.2.0",
     "minOSVersion": "15.0",
     "privacy": {
+      "NSCameraUsageDescription": "Your camera may be used to emulate Go!Cam, a camera accessory",
       "NSPhotoLibraryUsageDescription": "Access to your photos is needed to allow setting a background image.",
       "NSMicrophoneUsageDescription": "Your microphone may be used to emulate Go!Cam/Talkman, a microphone accessory",
-      "NSLocationWhenInUseUsageDescription": "Your location may be used to emulate Go!Explore, a GPS accessory",
-      "NSCameraUsageDescription": "Your camera may be used to emulate Go!Cam, a camera accessory",
-      "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support."
+      "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support.",
+      "NSLocationWhenInUseUsageDescription": "Your location may be used to emulate Go!Explore, a GPS accessory"
     },
     "displayName": "PPSSPP",
     "history": {
@@ -612,6 +619,13 @@
         "minOSVersion": "15.0",
         "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
         "size": 20507061
+      },
+      "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa": {
+        "version": "20000.2.0",
+        "buildVersion": "20000.2.0",
+        "minOSVersion": "15.0",
+        "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+        "size": 20556282
       }
     }
   },
