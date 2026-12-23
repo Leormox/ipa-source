@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-22T22:36:29Z",
+          "date": "2026-12-23T03:53:21Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -1126,6 +1126,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.26.0",
+          "date": "2026-12-23T00:21:01Z",
+          "localizedDescription": "## Changes\n\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\n\n### New Features\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\n\n### Bug Fixes & Improvements\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\n- Swiping between pages and pulling to refresh are now easier.\n- Fixed an issue where pressing Enter or Backspace on a physical keyboard would sometimes register twice on some text editors.\n- Fixed an issue where saved passwords would sometimes not show up in autofill suggestions for email fields on login forms.\n- Fixed an issue where webpages would not fill the window when moved to a screen with a different scale (by @hcbarry).\n\n### Engine\nUpdated Gecko to [162.0.2](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_2_RELEASE) (released Dec 21, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-TrollStore.tipa",
+          "size": 111444893,
+          "buildVersion": "a61e151",
+          "minOSVersion": "13.0",
+          "sha256": "ea7825dca6a2c1ffd2d653663f115aff924cf0fe29796949ae75909d7d00acb7"
+        },
+        {
           "version": "0.25.1",
           "date": "2026-12-15T15:21:21Z",
           "localizedDescription": "## Changes\n\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\n\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\n\n### Bug Fixes\n\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
@@ -1139,12 +1149,12 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSPhotoLibraryAddUsageDescription": "Photo library access lets this browser save images and other media you download from websites to Photos.",
           "NSLocationWhenInUseUsageDescription": "Location access lets websites in this browser provide location-based content such as maps, directions, and nearby places.",
           "NSMicrophoneUsageDescription": "Microphone access lets websites in this browser capture your voice for calls and audio recordings.",
+          "NSPhotoLibraryUsageDescription": "Photo library access lets this browser upload photos and videos from your library and save images and other media you download from websites to Photos.",
           "NSBluetoothAlwaysUsageDescription": "Bluetooth access lets websites in this browser connect to nearby Bluetooth devices.",
           "NSCameraUsageDescription": "Camera access lets websites in this browser scan QR codes, capture photos, and start video calls.",
-          "NSPhotoLibraryUsageDescription": "Photo library access lets this browser upload photos and videos from your library and save images and other media you download from websites to Photos."
+          "NSPhotoLibraryAddUsageDescription": "Photo library access lets this browser save images and other media you download from websites to Photos."
         }
       },
       "screenshotURLs": []
@@ -1154,8 +1164,8 @@
     {
       "title": "自动同步完成 (33 个应用)",
       "identifier": "auto-sync-status",
-      "caption": "最后检查时间：2026-12-22 · 每 6 小时自动更新",
-      "date": "2026-12-22T22:36:46Z",
+      "caption": "最后检查时间：2026-12-23 · 每 6 小时自动更新",
+      "date": "2026-12-23T03:53:31Z",
       "tintColor": "#4F46E5",
       "notify": false
     }
