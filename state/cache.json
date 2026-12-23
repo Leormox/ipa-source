@@ -204,12 +204,12 @@
     }
   },
   "ytmace": {
-    "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
-    "assetSize": 106334662,
-    "assetUpdated": "2026-12-19T21:58:13Z",
-    "actualSize": 106334662,
-    "sha256": "11a4015520e70e0f253b915c64715722bcae2e28d9290d6850eb98ec99f868ba",
-    "tag": "v0.2.0",
+    "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+    "assetSize": 106355420,
+    "assetUpdated": "2026-12-23T18:08:03Z",
+    "actualSize": 106355420,
+    "sha256": "3ded07db115afbccb39f2d5c83d698131fa85b21b722197f55b4dbd48b37a36f",
+    "tag": "v0.2.1",
     "bundleIdentifier": "com.google.ios.youtubemusic",
     "version": "9.51.1",
     "buildVersion": "9.51.1",
@@ -232,6 +232,13 @@
         "minOSVersion": "17.0",
         "sha256": "11a4015520e70e0f253b915c64715722bcae2e28d9290d6850eb98ec99f868ba",
         "size": 106334662
+      },
+      "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa": {
+        "version": "9.51.1",
+        "buildVersion": "9.51.1",
+        "minOSVersion": "17.0",
+        "sha256": "3ded07db115afbccb39f2d5c83d698131fa85b21b722197f55b4dbd48b37a36f",
+        "size": 106355420
       }
     }
   },
@@ -733,22 +740,22 @@
     }
   },
   "reynard-browser": {
-    "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-TrollStore.tipa",
-    "assetSize": 111444893,
-    "assetUpdated": "2026-12-22T20:21:23Z",
-    "actualSize": 111444893,
-    "sha256": "ea7825dca6a2c1ffd2d653663f115aff924cf0fe29796949ae75909d7d00acb7",
-    "tag": "0.26.0",
+    "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-TrollStore.tipa",
+    "assetSize": 111520956,
+    "assetUpdated": "2026-12-23T20:04:03Z",
+    "actualSize": 111520956,
+    "sha256": "e0cc40bb53c9a7a5ccafa077f2df5a0f7fc8a0717134eab2ad507bcd7845f5ac",
+    "tag": "0.26.1",
     "bundleIdentifier": "com.minh-ton.Reynard",
-    "version": "0.26.0",
-    "buildVersion": "a61e151",
+    "version": "0.26.1",
+    "buildVersion": "53bdb20",
     "minOSVersion": "13.0",
     "privacy": {
+      "NSCameraUsageDescription": "Camera access lets websites in this browser scan QR codes, capture photos, and start video calls.",
+      "NSPhotoLibraryUsageDescription": "Photo library access lets this browser upload photos and videos from your library and save images and other media you download from websites to Photos.",
       "NSLocationWhenInUseUsageDescription": "Location access lets websites in this browser provide location-based content such as maps, directions, and nearby places.",
       "NSMicrophoneUsageDescription": "Microphone access lets websites in this browser capture your voice for calls and audio recordings.",
-      "NSPhotoLibraryUsageDescription": "Photo library access lets this browser upload photos and videos from your library and save images and other media you download from websites to Photos.",
       "NSBluetoothAlwaysUsageDescription": "Bluetooth access lets websites in this browser connect to nearby Bluetooth devices.",
-      "NSCameraUsageDescription": "Camera access lets websites in this browser scan QR codes, capture photos, and start video calls.",
       "NSPhotoLibraryAddUsageDescription": "Photo library access lets this browser save images and other media you download from websites to Photos."
     },
     "displayName": "Reynard",
@@ -766,6 +773,13 @@
         "minOSVersion": "13.0",
         "sha256": "ea7825dca6a2c1ffd2d653663f115aff924cf0fe29796949ae75909d7d00acb7",
         "size": 111444893
+      },
+      "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-TrollStore.tipa": {
+        "version": "0.26.1",
+        "buildVersion": "53bdb20",
+        "minOSVersion": "13.0",
+        "sha256": "e0cc40bb53c9a7a5ccafa077f2df5a0f7fc8a0717134eab2ad507bcd7845f5ac",
+        "size": 111520956
       }
     }
   },
