@@ -539,15 +539,15 @@
     }
   },
   "voidlink": {
-    "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.19-c5b18e1/VoidLink-2026.12.19-113.ipa",
-    "assetSize": 19429001,
-    "assetUpdated": "2026-12-18T21:39:50Z",
-    "actualSize": 19429001,
-    "sha256": "4040d87ac2d1c5336b3032223337201271e9308da72961481c0e35ddeb938e56",
-    "tag": "2026.12.19-c5b18e1",
+    "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.24-782642d/VoidLink-2026.12.24-118.ipa",
+    "assetSize": 19496566,
+    "assetUpdated": "2026-12-23T22:51:01Z",
+    "actualSize": 19496566,
+    "sha256": "6612426a39cd86a9f9528148df837e4e5dff22634e673b9d126f4f6635e5edf5",
+    "tag": "2026.12.24-782642d",
     "bundleIdentifier": "com.voidlink.tf.iOS",
-    "version": "2026.12.19",
-    "buildVersion": "113",
+    "version": "2026.12.24",
+    "buildVersion": "118",
     "minOSVersion": "14.0",
     "privacy": {
       "NSBluetoothAlwaysUsageDescription": "Bluetooth access allows Moonlight to connect to Citrix X1 mice.",
@@ -565,6 +565,13 @@
         "minOSVersion": "14.0",
         "sha256": "4040d87ac2d1c5336b3032223337201271e9308da72961481c0e35ddeb938e56",
         "size": 19429001
+      },
+      "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.24-782642d/VoidLink-2026.12.24-118.ipa": {
+        "version": "2026.12.24",
+        "buildVersion": "118",
+        "minOSVersion": "14.0",
+        "sha256": "6612426a39cd86a9f9528148df837e4e5dff22634e673b9d126f4f6635e5edf5",
+        "size": 19496566
       }
     }
   },
@@ -864,15 +871,15 @@
     }
   },
   "lanreader": {
-    "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.9-310/LANreader.ipa",
-    "assetSize": 12384856,
-    "assetUpdated": "2026-12-03T22:58:46Z",
-    "actualSize": 12384856,
-    "sha256": "a1c0c32532110a965e6393aa52eb7078db6f915d112b2b3cfa4984e0857616cb",
-    "tag": "3.11.9-310",
+    "downloadURL": "https://github.com/Doraemoe/LANreader/releases/download/3.11.10-326/LANreader.ipa",
+    "assetSize": 12434523,
+    "assetUpdated": "2026-12-24T02:26:48Z",
+    "actualSize": 12434523,
+    "sha256": "94c6d080e5d74fd731f6826376d24c3bfd356345d01217f9182e10100ae7e0bf",
+    "tag": "3.11.10-326",
     "bundleIdentifier": "com.jif.LANreader.3",
-    "version": "3.11.9",
-    "buildVersion": "310",
+    "version": "3.11.10",
+    "buildVersion": "326",
     "minOSVersion": "17.2",
     "privacy": {
       "NSFaceIDUsageDescription": "We need to unlock your App"
@@ -885,6 +892,13 @@
         "minOSVersion": "17.2",
         "sha256": "a1c0c32532110a965e6393aa52eb7078db6f915d112b2b3cfa4984e0857616cb",
         "size": 12384856
+      },
+      "https://github.com/Doraemoe/LANreader/releases/download/3.11.10-326/LANreader.ipa": {
+        "version": "3.11.10",
+        "buildVersion": "326",
+        "minOSVersion": "17.2",
+        "sha256": "94c6d080e5d74fd731f6826376d24c3bfd356345d01217f9182e10100ae7e0bf",
+        "size": 12434523
       }
     }
   },
