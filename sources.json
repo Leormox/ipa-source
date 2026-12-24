@@ -433,6 +433,46 @@
       "description": "支持 Jellyfin / Emby 的现代化媒体播放器，内置 MPV 与弹幕功能（含 Beta 预发布版）。"
     },
     {
+      "id": "avplay",
+      "name": "AvPlay",
+      "type": "altstore_json",
+      "url": "https://raw.githubusercontent.com/laincat/AltStore/main/apps-video.json",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/laincat/AltStore/main/apps.json"
+      ],
+      "match_bundle_id": "com.javdb.avplay2",
+      "developer": "anonymousjav",
+      "subtitle": "Video player for iOS (via javrocket.top)",
+      "category": "photo-video",
+      "tintColor": "#F97316",
+      "icon_url": "https://javrocket.top/art/app_icon.png",
+      "description": "AvPlay 视频播放器（因原 GitHub 仓库被封禁，当前自动同步 Laincat 索引源中的 javrocket.top 官方发行包）。"
+    },
+    {
+      "id": "javdb",
+      "name": "JavDB",
+      "type": "github",
+      "repo": "bdvajstudio/javdb",
+      "asset_regex": "\\.ipa$",
+      "developer": "bdvajstudio",
+      "subtitle": "JavDB official iOS client",
+      "category": "entertainment",
+      "tintColor": "#2563EB",
+      "description": "JavDB 官方 iOS 客户端（GitHub Releases 自签包）。"
+    },
+    {
+      "id": "hentai-park",
+      "name": "Hentai-Park",
+      "type": "github",
+      "repo": "twobirdsfly/Hentai-Park",
+      "asset_regex": "unsigned\\.ipa$",
+      "developer": "twobirdsfly",
+      "subtitle": "Cross-platform gallery & media aggregator",
+      "category": "entertainment",
+      "tintColor": "#DB2777",
+      "description": "跨平台内容聚合客户端（图集/阅读/播放/订阅/离线下载，iOS 版当前为原型阶段，跟踪正式版）。"
+    },
+    {
       "id": "reynard-browser",
       "name": "Reynard Browser",
       "type": "github",

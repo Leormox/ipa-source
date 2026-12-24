@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-24T03:57:10Z",
+          "date": "2026-12-24T12:03:38Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -439,6 +439,16 @@
       "versions": [
         {
           "version": "1.0.0",
+          "date": "2026-12-24T09:55:28Z",
+          "localizedDescription": "## What's Changed\n* TestFlight: revoke the development certificates the runs leave by @Two-Play in https://github.com/Two-Play/StashTube/pull/71\n* Add Longest and Shortest sort options to video lists by @nd4y in https://github.com/Two-Play/StashTube/pull/73\n* Fewer queries at app start: lazy tabs, one feed for the shorts shelf by @Two-Play in https://github.com/Two-Play/StashTube/pull/72\n* Library: pick the view from the title menu by @Two-Play in https://github.com/Two-Play/StashTube/pull/75\n* Tool: run on an iPhone from Linux through a macOS VM by @Two-Play in https://github.com/Two-Play/StashTube/pull/76\n* Keep the last resume position when the player's providers are disposed by @Two-Play in https://github.com/Two-Play/StashTube/pull/81\n* iOS: commit the missing pods in Podfile.lock by @Two-Play in https://github.com/Two-Play/StashTube/pull/77\n* A11y: label the search button on the performers and studios pages by @Two-Play in https://github.com/Two-Play/StashTube/pull/78\n* Docs: restore the backlog, bring docs up to date, retake screenshots by @Two-Play in https://github.com/Two-Play/StashTube/pull/80\n* Write symbols in string literals as Unicode escapes by @Two-Play in https://...",
+          "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.12/stashtube-v1.0.0-beta.12-13.ipa",
+          "size": 24474710,
+          "buildVersion": "13",
+          "minOSVersion": "15.0",
+          "sha256": "f97fc0de1d57d97d2cf3d6721b50c8441dd022cea770d067c3aae3acecf04d17"
+        },
+        {
+          "version": "1.0.0",
           "date": "2026-12-01T22:30:17Z",
           "localizedDescription": "## What's Changed\n* CI: upload test coverage to Codacy by @Two-Play in https://github.com/Two-Play/StashTube/pull/67\n* Website with landing page and docs, linked from the app by @Two-Play in https://github.com/Two-Play/StashTube/pull/69\n* Manage the library and the server from the app (Epic 18) by @Two-Play in https://github.com/Two-Play/StashTube/pull/68\n* Release 1.0.0-beta.11 by @Two-Play in https://github.com/Two-Play/StashTube/pull/70\n\n\n**Full Changelog**: https://github.com/Two-Play/StashTube/compare/v1.0.0-beta.10...v1.0.0-beta.11",
           "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa",
@@ -451,10 +461,11 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSFaceIDUsageDescription": "Unlock Stash with Face ID.",
-          "NSLocalNetworkUsageDescription": "Stash connects to your media server and finds Chromecast devices on the local network.",
+          "NSCameraUsageDescription": "Scan the QR code of a server to add it.",
+          "NSFaceIDUsageDescription": "Unlock StashTube with Face ID.",
+          "NSLocalNetworkUsageDescription": "StashTube connects to your Stash server and finds Chromecast devices on the local network.",
           "NSPhotoLibraryAddUsageDescription": "Save a frame of a video to your photos.",
-          "NSPhotoLibraryUsageDescription": "Choose photos to use as covers and images in Stash."
+          "NSPhotoLibraryUsageDescription": "Choose photos to use as covers and images on your Stash server."
         }
       },
       "screenshotURLs": []
@@ -1136,6 +1147,97 @@
       "screenshotURLs": []
     },
     {
+      "name": "AvPlay",
+      "bundleIdentifier": "com.javdb.avplay2",
+      "developerName": "anonymousjav",
+      "subtitle": "Video player for iOS (via javrocket.top)",
+      "localizedDescription": "AvPlay 视频播放器（因原 GitHub 仓库被封禁，当前自动同步 Laincat 索引源中的 javrocket.top 官方发行包）。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/avplay.png",
+      "tintColor": "#F97316",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "2.3.4",
+          "date": "2026-12-19T00:00:00Z",
+          "localizedDescription": "上游未填写本版更新说明，可到项目发布页查看。",
+          "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
+          "size": 23481705,
+          "buildVersion": "2030401",
+          "minOSVersion": "15.3",
+          "sha256": "6382726a0aac68724bec46ed1ed83950dea54b44a204a15e7057c57c6697b1e5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将您选择的图片保存到照片图库。"
+        }
+      },
+      "screenshotURLs": []
+    },
+    {
+      "name": "JavDB",
+      "bundleIdentifier": "com.javdb6.com",
+      "developerName": "bdvajstudio",
+      "subtitle": "JavDB official iOS client",
+      "localizedDescription": "JavDB 官方 iOS 客户端（GitHub Releases 自签包）。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/javdb.png",
+      "tintColor": "#2563EB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.9.46",
+          "date": "2026-12-22T11:09:02Z",
+          "localizedDescription": "1. 圖片線路切換與加載失敗提示：網絡設置新增「圖片線路」切換選項（支持國際 CDN）\n2. 影評分享卡片支持使用原標題\n3. 「最近瀏覽」、「想看／看過」、收藏的演員／片商／系列／導演／番號、關注標籤、離線下載全面支持多選與批量刪除\n4. 影片详情頁磁力列表新增「全部／磁力／ED2K」類型篩選與排序菜單（記住排序偏好）\n5. 其他優化和BUG修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+          "size": 14724142,
+          "buildVersion": "1.9.46",
+          "minOSVersion": "15.0",
+          "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        }
+      },
+      "screenshotURLs": []
+    },
+    {
+      "name": "Hentai-Park",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "Cross-platform gallery & media aggregator",
+      "localizedDescription": "跨平台内容聚合客户端（图集/阅读/播放/订阅/离线下载，iOS 版当前为原型阶段，跟踪正式版）。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/hentai-park.png",
+      "tintColor": "#DB2777",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.18.1",
+          "date": "2026-12-22T18:20:19Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 安装站点时可按名称或分类筛选，只勾选想安装的站点。站点管理也支持筛选和批量操作。\n- 内置翻译在 Google 翻译限流或连接失败时会将相应文字发给微软翻译。自定义翻译服务不受影响。\n\n### 改进\n\n- 作品详情按组展示同系列和相关推荐，支持调整每行预览图数量。Android 可长按标题查看和复制完整原文。\n- 主页书架更适合横屏浏览。没有封面的小说会显示带书名的书封，音声改用紧凑信息卡。\n- 设置按阅读、播放、收藏与下载等用途分组，常用选项可在设置和对应功能页调整。\n- Android 短视频可从标题和按钮区域上下滑动切换，重试失败条目时保留已加载的视频。\n\n### 修复\n\n- 修复 Android 条漫滚动到章节末尾时可能闪退的问题。\n- 改善 Android 在不支持多配置的 WebView 上加载站点的兼容性，站点会话仍保持隔离。\n- 修复旧版 WebView 中浏览列表和站点测速可能无法正常发起请求的问题。\n\n### 插件更新\n\n- 每日大赛 0.0.14 支持查看详情标签、评论和回复。黑料网 0.0.14、51吃瓜网 0.0.14 改进标签去重与链接识别。\n- Hanime1 0.0.14 适配新版列表、分页、播放列表和清晰度选项。\n- 肉视频 0.0.4、肉视频短剧 0.0.4 适配新版页面，短剧会检查分集编号是否重复或缺失。\n- Pixiv 0.0.16 改善漫画筛选下推荐作品过少的问题。\n- Rule34Video 0.0.13 新增最新和热门分区。\n- myfans.jp 0.0.14 修复请求未带上已有登录状态的问题。\n\n## English\n\n### New\n\n- Filter sites by name or category and choose which ones to install. Site management also supports filters and bulk actions.\n- If Google Translate rate-limits a request or the connection fails, the built-in translator sends the affected text to Microsoft Translator. Custom translation services are unaffected.\n\n### Improvements\n\n- Work details group series entries and recommendations. You can adjust the number of previews per row and long-press a title on Android to view an...",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
+          "size": 20988932,
+          "buildVersion": "99",
+          "minOSVersion": "15.0",
+          "sha256": "3f523058d36058c36a3e17c1b565dc99116881f36d7f057a1d3655a1a1e11545"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
+          "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
+        }
+      },
+      "screenshotURLs": []
+    },
+    {
       "name": "Reynard Browser",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
@@ -1192,10 +1294,10 @@
   ],
   "news": [
     {
-      "title": "自动同步完成 (33 个应用)",
+      "title": "自动同步完成 (36 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-24 · 每 6 小时自动更新",
-      "date": "2026-12-24T03:57:22Z",
+      "date": "2026-12-24T12:03:50Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

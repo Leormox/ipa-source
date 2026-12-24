@@ -355,21 +355,22 @@
     }
   },
   "stashtube": {
-    "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa",
-    "assetSize": 24173297,
-    "assetUpdated": "2026-12-01T22:30:12Z",
-    "actualSize": 24173297,
-    "sha256": "82ebf7481cff7bfc43b8f3b0fdb3a6109968bfd55381ae53eea6676f07448dd7",
-    "tag": "v1.0.0-beta.11",
+    "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.12/stashtube-v1.0.0-beta.12-13.ipa",
+    "assetSize": 24474710,
+    "assetUpdated": "2026-12-24T09:55:06Z",
+    "actualSize": 24474710,
+    "sha256": "f97fc0de1d57d97d2cf3d6721b50c8441dd022cea770d067c3aae3acecf04d17",
+    "tag": "v1.0.0-beta.12",
     "bundleIdentifier": "io.github.twoplay.stashtube",
     "version": "1.0.0",
-    "buildVersion": "12",
+    "buildVersion": "13",
     "minOSVersion": "15.0",
     "privacy": {
-      "NSFaceIDUsageDescription": "Unlock Stash with Face ID.",
-      "NSLocalNetworkUsageDescription": "Stash connects to your media server and finds Chromecast devices on the local network.",
+      "NSCameraUsageDescription": "Scan the QR code of a server to add it.",
+      "NSFaceIDUsageDescription": "Unlock StashTube with Face ID.",
+      "NSLocalNetworkUsageDescription": "StashTube connects to your Stash server and finds Chromecast devices on the local network.",
       "NSPhotoLibraryAddUsageDescription": "Save a frame of a video to your photos.",
-      "NSPhotoLibraryUsageDescription": "Choose photos to use as covers and images in Stash."
+      "NSPhotoLibraryUsageDescription": "Choose photos to use as covers and images on your Stash server."
     },
     "displayName": "StashTube",
     "history": {
@@ -379,6 +380,13 @@
         "minOSVersion": "15.0",
         "sha256": "82ebf7481cff7bfc43b8f3b0fdb3a6109968bfd55381ae53eea6676f07448dd7",
         "size": 24173297
+      },
+      "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.12/stashtube-v1.0.0-beta.12-13.ipa": {
+        "version": "1.0.0",
+        "buildVersion": "13",
+        "minOSVersion": "15.0",
+        "sha256": "f97fc0de1d57d97d2cf3d6721b50c8441dd022cea770d067c3aae3acecf04d17",
+        "size": 24474710
       }
     }
   },
@@ -947,6 +955,72 @@
         "minOSVersion": "16.4",
         "sha256": "32f8da7b3f3f781408ce615be4bbff256c80207281450facc14657de278393da",
         "size": 44195382
+      }
+    }
+  },
+  "avplay": {
+    "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa",
+    "actualSize": 23481705,
+    "sha256": "6382726a0aac68724bec46ed1ed83950dea54b44a204a15e7057c57c6697b1e5",
+    "bundleIdentifier": "com.javdb.avplay2",
+    "version": "2.3.4",
+    "buildVersion": "2030401",
+    "minOSVersion": "15.3",
+    "privacy": {
+      "NSPhotoLibraryAddUsageDescription": "用于将您选择的图片保存到照片图库。"
+    }
+  },
+  "javdb": {
+    "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+    "assetSize": 14724142,
+    "assetUpdated": "2026-12-22T11:08:49Z",
+    "actualSize": 14724142,
+    "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20",
+    "tag": "v1.9.46",
+    "bundleIdentifier": "com.javdb6.com",
+    "version": "1.9.46",
+    "buildVersion": "1.9.46",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    },
+    "displayName": "JavDB",
+    "history": {
+      "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa": {
+        "version": "1.9.46",
+        "buildVersion": "1.9.46",
+        "minOSVersion": "15.0",
+        "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20",
+        "size": 14724142
+      }
+    }
+  },
+  "hentai-park": {
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
+    "assetSize": 20988932,
+    "assetUpdated": "2026-12-22T18:19:29Z",
+    "actualSize": 20988932,
+    "sha256": "3f523058d36058c36a3e17c1b565dc99116881f36d7f057a1d3655a1a1e11545",
+    "tag": "v0.18.1",
+    "bundleIdentifier": "com.hentaipark.hentaiPark",
+    "version": "0.18.1",
+    "buildVersion": "99",
+    "minOSVersion": "15.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
+      "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
+    },
+    "displayName": "HentaiPark",
+    "history": {
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa": {
+        "version": "0.18.1",
+        "buildVersion": "99",
+        "minOSVersion": "15.0",
+        "sha256": "3f523058d36058c36a3e17c1b565dc99116881f36d7f057a1d3655a1a1e11545",
+        "size": 20988932
       }
     }
   }
