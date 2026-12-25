@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-24T22:17:52Z",
+          "date": "2026-12-25T00:23:40Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -735,6 +735,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2026.12.25",
+          "date": "2026-12-24T22:38:46Z",
+          "localizedDescription": "## What's Changed\n\n本次同步共 8 个新提交：\n\n- ui fix for duo (1e40b560)\n- fix statsOverlay defects (aa30ed13)\n- tipDialogCoordinator takes over gamepadFeedbackOverlay tip (beedc5b9)\n- improve streamview lift for IME softkeyboard (b2ecca8b)\n- mousepad widget (host navigation component) quick customization (07b1086b)\n- update ui string (3ec0507c)\n- fix easytier host detection (d06d90c8)\n- layout profile compatibility fix (0210b0c4)\n\n---\n\n| | |\n|---|---|\n| 版本 | `2026.12.25` (build `119`) |\n| Bundle ID | `com.voidlink.tf.iOS` |\n| SHA256 | `6a0c4a9395b6130e08aa6746eea56115b7e65f6795c2cf4536e7988023bbf786` |\n\n> IPA 未签名，使用 SideStore / AltStore 等工具以你自己的证书签名安装。\n> SideStore 软件源：`https://raw.githubusercontent.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/altstore/apps.json`",
+          "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.25-53068c9/VoidLink-2026.12.25-119.ipa",
+          "size": 19514992,
+          "buildVersion": "119",
+          "minOSVersion": "14.0",
+          "sha256": "6a0c4a9395b6130e08aa6746eea56115b7e65f6795c2cf4536e7988023bbf786"
+        },
+        {
           "version": "2026.12.24",
           "date": "2026-12-23T22:51:02Z",
           "localizedDescription": "## Rebuild\n\n手动触发或失败重试的构建，没有新的上游提交。\n\n---\n\n| | |\n|---|---|\n| 版本 | `2026.12.24` (build `118`) |\n| Bundle ID | `com.voidlink.tf.iOS` |\n| SHA256 | `6612426a39cd86a9f9528148df837e4e5dff22634e673b9d126f4f6635e5edf5` |\n\n> IPA 未签名，使用 SideStore / AltStore 等工具以你自己的证书签名安装。\n> SideStore 软件源：`https://raw.githubusercontent.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/altstore/apps.json`",
@@ -1258,6 +1268,35 @@
       "screenshotURLs": []
     },
     {
+      "name": "Dusklight",
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "developerName": "TwilitRealm",
+      "subtitle": "Twilight Princess native iOS port",
+      "localizedDescription": "基于《塞尔达传说：黄昏公主》反编译项目的原生 iOS 移植版（需自备正版游戏镜像）。",
+      "iconURL": "https://leormox.github.io/ipa-source/icons/dusklight.png",
+      "tintColor": "#1E3A8A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2026-12-18T00:11:13Z",
+          "localizedDescription": "**Player-facing**:\n\n* **Added**: Infinite Epona stamina cheat. ([PR](https://github.com/TwilitRealm/dusklight/pull/2644))\n* **Added**: Setting to disable hit stun freeze frames ([PR](https://github.com/TwilitRealm/dusklight/pull/2697))\n* **Added**: Setting to disable culling objects by distance ([Commit](https://github.com/TwilitRealm/dusklight/commit/cc279a3f3098c91caedced0031e3462bdfa2373b))\n* **Fixed**: Crash when entering Malo Mart after completing the side-quest ([PR](https://github.com/TwilitRealm/dusklight/pull/2867))\n* **Fixed**: Crash for people in certain time zones. ([PR](https://github.com/TwilitRealm/dusklight/pull/2868), [Aurora PR](https://github.com/encounter/aurora/pull/292))\n\n**Developers/mod API**:\n\n* **Fixed**: `audio_res` music sample wave replacements not working. ([PR](https://github.com/TwilitRealm/dusklight/pull/2671))\n* **Changed**: We now compile against C++23. ([PR](https://github.com/TwilitRealm/dusklight/pull/2705))\n* **Fixed**: Compile warning from lacking `delete` overload for placement new ([PR](https://github.com/TwilitRealm/dusklight/pull/2724))\n* **Fixed**: Random spelling fix ([PR](https://github.com/TwilitRealm/dusklight/pull/2764))\n* **Fixed**...",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "size": 37094188,
+          "buildVersion": "2.0.4.0",
+          "minOSVersion": "14.0",
+          "sha256": "35a44ef8011d514febb2ffac661971458e736c9dea70d6277c6378a999288cc9"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Dusklight allows network-enabled mods to connect to devices on your local network."
+        }
+      },
+      "screenshotURLs": []
+    },
+    {
       "name": "Reynard Browser",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
@@ -1314,10 +1353,10 @@
   ],
   "news": [
     {
-      "title": "自动同步完成 (36 个应用)",
+      "title": "自动同步完成 (37 个应用)",
       "identifier": "auto-sync-status",
-      "caption": "最后检查时间：2026-12-24 · 每 6 小时自动更新",
-      "date": "2026-12-24T22:18:08Z",
+      "caption": "最后检查时间：2026-12-25 · 每 6 小时自动更新",
+      "date": "2026-12-25T00:23:53Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

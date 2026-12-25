@@ -473,6 +473,18 @@
       "description": "跨平台内容聚合客户端（图集/阅读/播放/订阅/离线下载，iOS 版当前为原型阶段，跟踪正式版）。"
     },
     {
+      "id": "dusklight",
+      "name": "Dusklight",
+      "type": "github",
+      "repo": "TwilitRealm/dusklight",
+      "asset_regex": "^Dusklight-.*-ios-arm64\\.ipa$",
+      "developer": "TwilitRealm",
+      "subtitle": "Twilight Princess native iOS port",
+      "category": "games",
+      "tintColor": "#1E3A8A",
+      "description": "基于《塞尔达传说：黄昏公主》反编译项目的原生 iOS 移植版（需自备正版游戏镜像）。"
+    },
+    {
       "id": "reynard-browser",
       "name": "Reynard Browser",
       "type": "github",
