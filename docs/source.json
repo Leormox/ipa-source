@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-26T12:03:27Z",
+          "date": "2026-12-26T21:11:10Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -1051,6 +1051,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.8.6",
+          "date": "2026-12-26T15:13:10Z",
+          "localizedDescription": "# Venera Prime 2.8.6\n\n## 本次更新\n\n- **页面销毁后状态更新与章节拖选修复 #81**（@suppermanzero；实现贡献：@JieZhiF）：在漫画详情页及 `LoadingState` 页面销毁后再收到异步回调时拦截 `setState`，避免触发 `Null check operator used on a null value` 闪退；同时修复章节下载页长按拖选到列表边缘时自动滚动的回归问题。\n- **按源独立下载调度、懒预取与单条重试 #80**（@suppermanzero；实现贡献：@JieZhiF）：下载队列改为跨源并发、同源串行，单个慢源或出错任务不再阻塞其他源的下载队列；支持章节图集懒预取、失败任务单项重试及在已有本地漫画上追加下载新章节，并在下载页持久化队列与错误状态。\n- **WebDAV 安全同步与防重复上传 #80**（@suppermanzero；实现贡献：@JieZhiF）：自动同步检测到远端备份版本更新时拦截直接覆盖，提示先下载或手动强制上传，取消或失败时回滚状态；同时修复高频重复触发 WebDAV 上传的问题——新增自动上传 5 秒冷却与尾部防抖（手动上传立即执行）、在备份恢复期间拦截所有自动上传入口、移除漫画源纯 UI 态与无更新检查的误触发、消除历史封面回退刷新后的二次重复拉取，并将批量历史刷新、追更标记已读、批量更新漫画/源、清理无效收藏、收藏面板勾选及源可用性检测统一纳入批处理合并。\n- **手动备份完整恢复、弹窗安全区与删除偏好记忆 #80**（@suppermanzero；实现贡献：@JieZhiF）：手动导入备份时可恢复非同步设置项（保留本地应用锁设置独立，并做类型校验与过期搜索记录清理）；为 Toast 与弹窗补齐系统安全区留白；记住本地漫画删除对话框中的选项偏好。\n- **双文件异步日志轮转与存储迁移优化 #80**（@suppermanzero；实现贡献：@JieZhiF）：将普通日志与错误日志拆分为双文件异步轮转；优化本地存储迁移流程，支持恢复默认路径、及时释放 SAF isolate 并将本地目录扫描与 I/O 移出主线程。\n- **Android SAF 下载模式与调试面板统计**（实现贡献：@JieZhiF）：在网络与存储设置中拆分网络并发（1–6）与 SAF 存储选项，新增 SAF 批量拷贝模式与可调 SAF 线程数（默认 CPU 半核并显示核心数），在调试面板 Result 下方同步展示并发参数与核心信息。\n- **默认收藏夹、追更展示与最新章节 `NEW!` 徽标**：\n  - 自动准备内置「默认收藏」与「追更」收藏夹（保留既有用户配置、WebDAV 同步兼容迁移旧 `quickFavorite`；手动关闭或删除追更夹后重启不再自动重建）。\n  - 详情页收...",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.6/venera-prime-ios-2.8.6%2B286.ipa",
+          "size": 16869870,
+          "buildVersion": "286",
+          "minOSVersion": "14.0",
+          "sha256": "78007f24c39e0d57260a3f7f066fd10d4d60f4722eb6ec94de30781c16efa93a"
+        },
+        {
           "version": "2.8.5",
           "date": "2026-12-13T05:14:44Z",
           "localizedDescription": "# Venera Prime 2.8.5\n\n## 本次更新\n\n- **批量检测漫画源 #77**（@meaninglesslyy）：在漫画源管理页选择「检测全部漫画源」，勾选要检查的源。应用会逐个尝试读取样例章节和图片，可在当前源完成后停止。检测可能消耗阅读额度。\n- **自选聚合搜索源 #76**（@suppermanzero）：聚合搜索可以单独保存常用源，支持全选和取消全选。普通搜索的选择不受影响。\n- **按漫画跳过首尾页 #75**（@Placidh）：在阅读设置中打开「本漫画跳过首尾页」，分别填写开头和结尾的页数。瀑布流也会应用此设置。短章节若会被全部跳过，仍会完整显示。两项都设为 0 即可恢复。\n- **章节拖选 #71**（@JieZhiF）：在漫画详情页的下载选章窗口，长按后拖动即可连续选择章节，拖到列表边缘会自动滚动。\n- **多选批量下载 #56**（@Cid0110）：在历史记录中多选漫画后可批量下载。历史记录和本地收藏夹都会先去重，再将任务批量加入队列。\n- **收藏夹标题 #68**（@suppermanzero）：总览页的文件夹名称最多显示两行，卡片高度会随文字缩放调整。\n- **刷新本地库 #73**（@JieZhiF）：合并重复的目录扫描，异步读取文件，减少大型漫画库刷新时的界面卡顿。\n- **Android 自定义目录丢失 #69**（@JieZhiF）：原 SAF 目录被外部删除后，重新选择存储路径时可确认跳过迁移。清理已放弃的下载时也会处理旧目录缺失的情况。切换路径无法找回已删除的文件。\n- **单图刷新 #49**（@sakana155）：修正单图查看时刷新未生效的问题。手机上偶发纯黑图片的原始场景尚未复现，请在再次遇到时尝试刷新并反馈结果。\n\n## 请更新后验证并反馈\n\n请相关问题的提出者安装 2.8.5，按原步骤复查。若已解决，请在原 issue 确认并关闭仍开放的条目。若问题仍在，请补充版本、系统与设备、漫画源、操作步骤和必要的日志或录屏。已关闭的条目也可留言或重新打开。\n\n请遮盖账号、密码、令牌和 WebDAV 私有地址。关联 issue 不会自动关闭问题，也不代表所有设备、漫画源和服务端均已验证。\n\n## 历史待确认问题\n\n| 相关 issue | 提出者 | 请复查的行为 |\n| --- | --- | --- |\n| #61 | @libai4hao | Windows 重启恢复下载后，打开「清理已放弃的下载」，检查仍在下载的目录是否已从清理候选中排除。 |\n\n## 验证范围\n\n使用 Flutter 3.41.4 在 Linux 上执行自动化测试，合计 415 项通过、2 项跳过（补齐发布说明后重跑发布检查通过）。静态分析无错误或警告，保留一处既有代码风格提示。本次未在真机上验证覆盖升级、Android...",
@@ -1278,6 +1288,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.18.3",
+          "date": "2026-12-26T19:10:25Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 站点频道可直接列出分类，或从作品列表打开分类目录。查找分类和搜索作品各有入口，返回目录时保留查找词和勾选。\n- Web 端可以在下载前逐集选择视频线路和清晰度。部分集数失败时，可只重试失败的集数。\n- Web 端导入游戏存档前会显示存档归属、条目数和覆盖范围，可先导出当前存档再确认。\n\n### 改进\n\n- 收藏、历史和下载的批量操作会随筛选结果更新，选择时可查看已选数量和可用操作。\n- 聚合搜索显示实际参与的站点。切换列表和网格时保留已加载的作品和浏览位置。\n- 音声筛选分为站点条件和当前结果，调整本地筛选无需重新加载。更多作品标题、正文和标签支持翻译。\n- Android 播放器拖动时可预览进度。Web 端可在阅读页收藏作品、查看下载状态和保存媒体。\n- Windows 缺少 WebView2 时会显示安装提示和官方下载入口。\n\n### 修复\n\n- 修复筛选后仍能批量操作隐藏项目、无痕模式下仍能手动修改已读状态的问题。Web 端删除历史前会核对记录是否已变化。\n- 修复 Android 自定义翻译服务设置无法保存，以及部分设备无法打开网页播放器或在线游戏的问题。\n- 修复 Web 端保存一组设置时误提交其他草稿的问题。编辑酒馆消息遇到版本冲突时可先查看新版。\n\n### 插件更新\n\n- 推特（X）0.0.29 适配新版推荐、搜索、详情和评论。\n- 每日大赛 0.0.16 支持分类目录和长按详情标签订阅。\n- Hentai ASMR 0.0.6、EroASMR 0.0.5、黑料网 0.0.16、51吃瓜网 0.0.16、PixiBB 0.0.11、秀人网 0.0.11 支持分类目录。\n- PornPics 0.0.13、CosplayTele 0.0.8、NudeCosplay 0.0.8、E-Hentai 0.0.28、禁漫天堂 0.0.24、nhentai 0.0.15 支持分类目录。\n- 绅士漫画 0.0.10、哔咔漫画 0.0.18、Hanime1 0.0.15、Rule34Video 0.0.14、MissAV 0.0.17、JableTV 0.0.12 支持分类目录。\n- 123AV 0.0.17、SupJav 0.0.14、Pornhub 0.0.17、XVideos 0.0.14、91视频 0.0.18、SpankBang 0.0.16 支持分类目录。\n- Eporner 0.0.13、Thumbzilla 0.0.13、iXXX 0.0.22、TubeSafari 0.0.12、肉视频 0.0.5、Fyptt 0.0.9 支持分类目录。\n- RedGifs 0.0.8、黄豆短剧 0.0.14、91短剧 0.0.14、黄果短剧 0.0.17、肉视频短剧 0.0.5、XloveCam 0.0.10 支持分类目录...",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
+          "size": 21463912,
+          "buildVersion": "101",
+          "minOSVersion": "15.0",
+          "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379"
+        },
+        {
           "version": "0.18.2",
           "date": "2026-12-24T18:46:48Z",
           "localizedDescription": "## 中文\n\n### 新功能\n\n- 五端统一新版排行榜，支持区分市场与站点榜单、按作品、女优、分类或卖家类型浏览，支持行内筛选项、显隐已屏蔽内容及按分区配置详情和搜索站点。\n- Windows 新增音声后台播放迷你控制栏和收藏更新列表，可在书库查看新章节并直接打开或加入下载队列；Android、Apple、Windows、Linux 和 Web 进一步统一站内与聚合搜索联想，尊重无痕模式与排除站点设置。\n- Linux 新增离线安装内置标签词包、列表与网格目录切换，以及指定章节和读到此处标记已读的入口。\n\n### 改进\n\n- 优化长章节下载、封面缓存、标签词包查找、屏蔽规则匹配和流式备份的速度与内存占用，减少后台备份与高频刷新的卡顿。\n- 改善多端大字号、窄屏与主题对比度体验：Android 统一阅读器纸张与状态栏明暗对比并完整显示长标题和酒馆多会话信息；Windows 优化短窗与窄窗书架、下载行和操作栏布局；Linux 改善深浅主题对比度与全屏自动隐藏控制栏；Web 优化漫画翻页条、酒馆短屏布局、选文浮栏和字幕时间轴可读性。\n- Web 漫画导出改为逐页流式生成，导出前可预览页数与体积上限并支持调整每卷页数，超限时可直接重选分卷重试。\n- Apple 优化多窗口书库刷新、同站下载额度复用、省流模式封面缓存与音声目录字幕索引。\n\n### 修复\n\n- 修复 Android 漫画末页返回详情时阅读位置回退、进度保存失败无提示、移出最近任务后失败下载持续占用唤醒锁，以及音声暂停后仍轮询的问题。\n- 修复 Windows 历史记录打开本地漫画和酒馆会话失败、切换标签时后台播放自动切集抢占当前页面、文章内视频无法播放或续播、酒馆离页丢草稿，以及窗口关闭准备失败导致标签页空白的问题。\n- 修复 Linux 从首页进入详情缺失章节与下载入口、反复进出长会话导致内存持续增长、横封导致宽屏书架退化为单列、撤销操作误报成功，以及网页视频线路无法打开和快照绕过屏蔽规则的问题。\n- 修复 Web 竖屏虚拟手柄遮挡游戏画面与离屏仍持续刷新、日漫模式页码反排、工具栏收起后压住下一章按钮、播放进度触发整库重复拉取，以及直播录制清单体积膨胀与无详情短视频无法播放的问题。\n- 修复删除下载任务最后一个未完成章节后状态仍停留在失败或暂停，以及按章删除后已下载体积累计不准确的问题。\n\n## English\n\n### New\n\n- Unified rankings across all five platforms with separate market and site boards, work, actress, genre and seller views, inline filter options, a toggle for blocked items, and per-categor...",
@@ -1342,7 +1362,7 @@
       "title": "自动同步完成 (36 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-26 · 每 6 小时自动更新",
-      "date": "2026-12-26T12:03:40Z",
+      "date": "2026-12-26T21:11:24Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

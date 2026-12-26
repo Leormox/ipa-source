@@ -861,15 +861,15 @@
     }
   },
   "venera-prime": {
-    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.5/venera-prime-ios-2.8.5%2B285.ipa",
-    "assetSize": 16769594,
-    "assetUpdated": "2026-12-13T05:14:40Z",
-    "actualSize": 16769594,
-    "sha256": "6bf34b4b4d7c3eec36dc1964d4648684595e05768ab7016369eadbb0c2f04130",
-    "tag": "v2.8.5",
+    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.6/venera-prime-ios-2.8.6%2B286.ipa",
+    "assetSize": 16869870,
+    "assetUpdated": "2026-12-26T15:12:54Z",
+    "actualSize": 16869870,
+    "sha256": "78007f24c39e0d57260a3f7f066fd10d4d60f4722eb6ec94de30781c16efa93a",
+    "tag": "v2.8.6",
     "bundleIdentifier": "com.github.wgh136.venera.prime",
-    "version": "2.8.5",
-    "buildVersion": "285",
+    "version": "2.8.6",
+    "buildVersion": "286",
     "minOSVersion": "14.0",
     "privacy": {
       "NSCameraUsageDescription": "Scan WebDAV configuration QR codes",
@@ -884,6 +884,13 @@
         "minOSVersion": "14.0",
         "sha256": "6bf34b4b4d7c3eec36dc1964d4648684595e05768ab7016369eadbb0c2f04130",
         "size": 16769594
+      },
+      "https://github.com/venera-app/venera-prime/releases/download/v2.8.6/venera-prime-ios-2.8.6%2B286.ipa": {
+        "version": "2.8.6",
+        "buildVersion": "286",
+        "minOSVersion": "14.0",
+        "sha256": "78007f24c39e0d57260a3f7f066fd10d4d60f4722eb6ec94de30781c16efa93a",
+        "size": 16869870
       }
     }
   },
@@ -1041,15 +1048,15 @@
     }
   },
   "hentai-park": {
-    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
-    "assetSize": 21253773,
-    "assetUpdated": "2026-12-24T18:46:29Z",
-    "actualSize": 21253773,
-    "sha256": "caac04fc3da7a7b928bf6a3a898dc2c6a785478c924ac845e3a2f8e742c9ec97",
-    "tag": "v0.18.2",
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
+    "assetSize": 21463912,
+    "assetUpdated": "2026-12-26T19:10:06Z",
+    "actualSize": 21463912,
+    "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379",
+    "tag": "v0.18.3",
     "bundleIdentifier": "com.hentaipark.hentaiPark",
-    "version": "0.18.2",
-    "buildVersion": "100",
+    "version": "0.18.3",
+    "buildVersion": "101",
     "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
@@ -1070,6 +1077,13 @@
         "minOSVersion": "15.0",
         "sha256": "caac04fc3da7a7b928bf6a3a898dc2c6a785478c924ac845e3a2f8e742c9ec97",
         "size": 21253773
+      },
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa": {
+        "version": "0.18.3",
+        "buildVersion": "101",
+        "minOSVersion": "15.0",
+        "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379",
+        "size": 21463912
       }
     }
   },
