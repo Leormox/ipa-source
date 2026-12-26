@@ -327,15 +327,15 @@
     }
   },
   "piliplus": {
-    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-    "assetSize": 25053075,
-    "assetUpdated": "2026-11-14T08:14:54Z",
-    "actualSize": 25053075,
-    "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
-    "tag": "2.2.1",
+    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+    "assetSize": 25152372,
+    "assetUpdated": "2026-12-26T10:47:21Z",
+    "actualSize": 25152372,
+    "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5",
+    "tag": "2.2.2-pre",
     "bundleIdentifier": "com.example.piliplus",
-    "version": "2.2.1",
-    "buildVersion": "5655",
+    "version": "2.2.2",
+    "buildVersion": "5717",
     "minOSVersion": "15.0",
     "privacy": {
       "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
@@ -351,6 +351,13 @@
         "minOSVersion": "15.0",
         "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
         "size": 25053075
+      },
+      "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa": {
+        "version": "2.2.2",
+        "buildVersion": "5717",
+        "minOSVersion": "15.0",
+        "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5",
+        "size": 25152372
       }
     }
   },
@@ -820,16 +827,16 @@
     }
   },
   "jhentai": {
-    "downloadURL": "https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18/JHenTai_8.0.18%2B344.ipa",
-    "assetSize": 13027008,
-    "assetUpdated": "2026-10-31T06:05:36Z",
-    "actualSize": 13027008,
-    "sha256": "9da792f811e7a201adc96d281b5610915c1c9e28adc47d13a9bfef46cc4cc181",
-    "tag": "v8.0.18",
+    "downloadURL": "https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18%2B348/JHenTai_8.0.18%2B348.ipa",
+    "assetSize": 12906377,
+    "assetUpdated": "2026-12-26T05:09:29Z",
+    "actualSize": 12906377,
+    "sha256": "f81edb738ce5c5a162b416a0e20dccbc6b2e10dbe80d7337451a3607dbe66f87",
+    "tag": "v8.0.18+348",
     "bundleIdentifier": "top.jtmonster.jhentai",
     "version": "8.0.18",
-    "buildVersion": "344",
-    "minOSVersion": "13.0",
+    "buildVersion": "348",
+    "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Auth identity",
       "NSPhotoLibraryAddUsageDescription": "Pick up image to search",
@@ -843,6 +850,13 @@
         "minOSVersion": "13.0",
         "sha256": "9da792f811e7a201adc96d281b5610915c1c9e28adc47d13a9bfef46cc4cc181",
         "size": 13027008
+      },
+      "https://github.com/jiangtian616/JHenTai/releases/download/v8.0.18%2B348/JHenTai_8.0.18%2B348.ipa": {
+        "version": "8.0.18",
+        "buildVersion": "348",
+        "minOSVersion": "15.0",
+        "sha256": "f81edb738ce5c5a162b416a0e20dccbc6b2e10dbe80d7337451a3607dbe66f87",
+        "size": 12906377
       }
     }
   },
@@ -955,15 +969,15 @@
     }
   },
   "nekofin": {
-    "downloadURL": "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.12/nekofin-v0.1.0-beta.12-ios-unsigned.ipa",
-    "assetSize": 44195382,
-    "assetUpdated": "2026-11-16T14:18:05Z",
-    "actualSize": 44195382,
-    "sha256": "32f8da7b3f3f781408ce615be4bbff256c80207281450facc14657de278393da",
-    "tag": "v0.1.0-beta.12",
+    "downloadURL": "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.13/nekofin-v0.1.0-beta.13-ios-unsigned.ipa",
+    "assetSize": 44230496,
+    "assetUpdated": "2026-12-26T04:10:14Z",
+    "actualSize": 44230496,
+    "sha256": "750e6be63dc4eb21e9732952db64a293bc8885a06a6f98705588c68f4d8c30a0",
+    "tag": "v0.1.0-beta.13",
     "bundleIdentifier": "com.lonzzi.nekofin",
     "version": "0.1.0",
-    "buildVersion": "1.0.13",
+    "buildVersion": "1.0.14",
     "minOSVersion": "16.4",
     "privacy": {
       "NSLocalNetworkUsageDescription": "This app needs access to the internet to play media."
@@ -976,6 +990,13 @@
         "minOSVersion": "16.4",
         "sha256": "32f8da7b3f3f781408ce615be4bbff256c80207281450facc14657de278393da",
         "size": 44195382
+      },
+      "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.13/nekofin-v0.1.0-beta.13-ios-unsigned.ipa": {
+        "version": "0.1.0",
+        "buildVersion": "1.0.14",
+        "minOSVersion": "16.4",
+        "sha256": "750e6be63dc4eb21e9732952db64a293bc8885a06a6f98705588c68f4d8c30a0",
+        "size": 44230496
       }
     }
   },
