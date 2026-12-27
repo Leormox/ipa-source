@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-27T12:17:00Z",
+          "date": "2026-12-27T21:39:27Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -405,6 +405,16 @@
       "tintColor": "#FB7299",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-27T13:25:45Z",
+          "localizedDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
+          "buildVersion": "5726",
+          "minOSVersion": "15.0",
+          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c"
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-26T10:43:06Z",
@@ -1071,6 +1081,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.8.7",
+          "date": "2026-12-27T12:38:25Z",
+          "localizedDescription": "# Venera Prime 2.8.7\n\n## 本次更新\n\n- **SAF 取消清理、失败明细、worker 释放与冷启动自动续传开关 #90**（@suppermanzero；实现贡献：@JieZhiF）：\n  - 在 `safDownloadMode = staging` 下对已有本地漫画重新下载或追加时，启动原生批量拷贝前即登记新增 SAF 目标路径，取消时一并清理新增页与空新建章节目录，并保留原有文件；同时优化 Android SAF 取消清理路径。\n  - 补齐元数据加载（`comicInfo`）、封面下载（`cover`）与收尾校验（`finalize`）路径的失败明细记录，以及对应阶段重试成功后的自动清理。\n  - `_deleteDirectoriesInIsolate` 改为仅在涉及 `android://` 路径时初始化 `SAFTaskWorker`，并在 `try / finally` 中调用 `dispose()`。\n  - 在网络设置中新增「启动后自动继续未完成的下载」开关（默认关闭，维持原手动继续行为；开启后重启应用时自动恢复队列中未完成的下载任务）。\n- **#90 补充静态审阅问题修复 #90**（@suppermanzero；实现贡献：@JieZhiF）：\n  - 阅读页加载期间对 `_imageViewController` 增加空值保护，避免单击、复制或保存触发空指针异常。\n  - `retryAllErroredDownloads` 改为先清理错误标记再统一调用 `scheduleDownloads()`，不再逐任务调用 `startTaskManually`，遵守最大同时下载数限制。\n  - `switchToExistingLibrary` 先扫描目标目录再原子替换失效相对路径记录；扫描失败或目录消失时保留旧数据。\n  - `openFavPanel` 不再把整个侧栏生命周期包在 `DataSync.runBatched` 中，减少 WebDAV 自动同步延迟窗口。\n  - 「调试 → 清理中转缓存」前检查是否存在未完成下载任务，提示「请先完成或取消未完成的下载任务。」而非仅判断运行中任务。\n  - 将「没有图片」「未知错误」「打开文件夹失败」等提示文案接入 `.tl` 翻译，并修复 `lib/pages/settings/about.dart` 中 `sort_child_properties_last` lint 提示。\n- **冷启动漫画源异步初始化与无感首屏修复 #91**（@suppermanzero；实现贡献：@JieZhiF）：\n  - `ComicSourceManager` 暴露初始化就绪／进行中／错误状态，通过 `ensureComicSourcesInitialized()` 统一门控，移...",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.7/venera-prime-ios-2.8.7%2B287.ipa",
+          "size": 16919990,
+          "buildVersion": "287",
+          "minOSVersion": "14.0",
+          "sha256": "04f4334c9632071d344d57a156e1f0c93e0fbda1d1e5ce878685a67655ebef9e"
+        },
+        {
           "version": "2.8.6",
           "date": "2026-12-26T15:13:10Z",
           "localizedDescription": "# Venera Prime 2.8.6\n\n## 本次更新\n\n- **页面销毁后状态更新与章节拖选修复 #81**（@suppermanzero；实现贡献：@JieZhiF）：在漫画详情页及 `LoadingState` 页面销毁后再收到异步回调时拦截 `setState`，避免触发 `Null check operator used on a null value` 闪退；同时修复章节下载页长按拖选到列表边缘时自动滚动的回归问题。\n- **按源独立下载调度、懒预取与单条重试 #80**（@suppermanzero；实现贡献：@JieZhiF）：下载队列改为跨源并发、同源串行，单个慢源或出错任务不再阻塞其他源的下载队列；支持章节图集懒预取、失败任务单项重试及在已有本地漫画上追加下载新章节，并在下载页持久化队列与错误状态。\n- **WebDAV 安全同步与防重复上传 #80**（@suppermanzero；实现贡献：@JieZhiF）：自动同步检测到远端备份版本更新时拦截直接覆盖，提示先下载或手动强制上传，取消或失败时回滚状态；同时修复高频重复触发 WebDAV 上传的问题——新增自动上传 5 秒冷却与尾部防抖（手动上传立即执行）、在备份恢复期间拦截所有自动上传入口、移除漫画源纯 UI 态与无更新检查的误触发、消除历史封面回退刷新后的二次重复拉取，并将批量历史刷新、追更标记已读、批量更新漫画/源、清理无效收藏、收藏面板勾选及源可用性检测统一纳入批处理合并。\n- **手动备份完整恢复、弹窗安全区与删除偏好记忆 #80**（@suppermanzero；实现贡献：@JieZhiF）：手动导入备份时可恢复非同步设置项（保留本地应用锁设置独立，并做类型校验与过期搜索记录清理）；为 Toast 与弹窗补齐系统安全区留白；记住本地漫画删除对话框中的选项偏好。\n- **双文件异步日志轮转与存储迁移优化 #80**（@suppermanzero；实现贡献：@JieZhiF）：将普通日志与错误日志拆分为双文件异步轮转；优化本地存储迁移流程，支持恢复默认路径、及时释放 SAF isolate 并将本地目录扫描与 I/O 移出主线程。\n- **Android SAF 下载模式与调试面板统计**（实现贡献：@JieZhiF）：在网络与存储设置中拆分网络并发（1–6）与 SAF 存储选项，新增 SAF 批量拷贝模式与可调 SAF 线程数（默认 CPU 半核并显示核心数），在调试面板 Result 下方同步展示并发参数与核心信息。\n- **默认收藏夹、追更展示与最新章节 `NEW!` 徽标**：\n  - 自动准备内置「默认收藏」与「追更」收藏夹（保留既有用户配置、WebDAV 同步兼容迁移旧 `quickFavorite`；手动关闭或删除追更夹后重启不再自动重建）。\n  - 详情页收...",
@@ -1308,6 +1328,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.18.6",
+          "date": "2026-12-27T19:14:19Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 聚合搜索可按站点语言自动补充译词，同时保留原词。此选项默认关闭，无痕模式下暂停自动翻译。\n- 发现页可开启“优先最新”。有最新列表的站点会优先展示新作品，其他站点保留原来的入口。\n- 支持原站收藏的站点可在书架切换查看本地收藏和原站收藏。部分点播视频可显示原站弹幕。\n- 网络设置新增自定义 DoH。Windows 需重启应用后生效，Web 管理员可通过 WEB_DOH_URL 配置。\n\n### 改进\n\n- 聚合搜索优先显示精确匹配的作品，再显示标题或标签包含关键词的作品。已隐藏的结果不参与排序。\n- Android 首页预览会沿用对应频道保存的筛选条件，支持记住日期范围和部分目录多选项。\n- Apple 端可从直播详情封面直接播放。Android 横屏打开部分旧版网页游戏时，画面会按屏幕大小缩放。\n- Android 和 Apple 端导入 Cookie 后会显示导入状态，格式错误和保存失败分别提示。\n\n### 修复\n\n- 修复了 iPhone 和 iPad 在全屏、画中画与页面内播放之间切换时可能丢失画面的问题。\n- 修复了 Android 小说阅读时段落间距过大和复制时换行异常的问题。翻译失败时会区分限额和保存错误。\n- 视频下载续传时，同一线路仅更新播放列表签名或过期时间后，仍可复用校验通过的分片。\n\n### 插件更新\n\n- 每日大赛 0.0.18 适配新版发布页的轮换线路。MissAV 0.0.19 改进登录状态识别。\n- Hanime1 0.0.16 改进标签、日期和时长筛选。Iwara 0.0.9 更新列表、分级筛选和预览图。\n- 91短剧 0.0.15、黄豆短剧 0.0.15 和黄果短剧 0.0.18 改进了线路切换。\n- CamwhoresBay 亚洲录播 0.0.7、Eporner 0.0.14、Pornhub 0.0.19、Rule34Video 0.0.15、XVideos 0.0.15 和 PornPics 0.0.15 增加了榜单或排序选项。\n- EroASMR 0.0.6 新增百强榜，色文网 0.0.14 和 Gamcore 0.0.5 增加了排序选项，itch.io 0.0.6 新增 HTML5 游戏目录。\n\n## English\n\n### New\n\n- Aggregate search can add translated terms for each site's language while keeping your original query. This option is off by default and pauses in incognito mode.\n- Turn on Prefer latest in Discover to see new releases first...",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+          "size": 21905095,
+          "buildVersion": "104",
+          "minOSVersion": "15.0",
+          "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953"
+        },
+        {
           "version": "0.18.5",
           "date": "2026-12-27T10:14:04Z",
           "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 小说阅读器新增双栏分页，左右两页连续排版，调整窗口大小后会重新分页并保留阅读位置。\n- Android 12 及以上版本可在外观设置中选择跟随系统强调色。Android 11 及以上版本可用生物识别或设备凭据解锁应用。\n- Web 端可按 Ctrl+K、⌘K 或斜杠键聚焦搜索框。\n- Android、Apple、Windows 和 Linux 可在网络设置中手动填写 HTTP 代理，留空则跟随系统。Windows 和 Linux 需要重启应用才能生效。\n\n### 改进\n\n- Android 应用内更新支持断点续传，网络中断后会自动重试。下载失败时会提示检查网络、存储空间或安装包。\n- 再次打开书库或发现页时，已缓存的封面更容易复用。浏览发现页时，后续内容会接着已加载的位置显示。\n- iPhone 各标签页分别保留导航路径，iPad 和 macOS 宽屏支持分栏设置。macOS 新增独立设置窗口和搜索、刷新快捷键。\n- Windows 可用标签页切换工作区。Linux 改进了侧栏导航、主题跟随和下载列表。手机和桌面 Web 现在共用一套主题配色。\n- Android 手机上多选收藏或下载后，批量操作会显示在屏幕底部。\n\n### 修复\n\n- 修复了 Web 与原生端互相恢复备份时，音视频播放进度和小说阅读位置可能出错的问题。已导入的错误进度不会自动更正。\n- 迁移收藏时会区分卷号和小数章节号，找不到唯一匹配的章节时保留原收藏。\n- 修复了 Windows 小说双栏自动翻页速度不准确、提前标记已读的问题。\n- Web 酒馆重新生成回答时，连接中断会保留原回答和已收到的片段。保存失败后可以重试。\n- 修复了 Android 平板切换设置时可能丢失草稿、Apple 端历史记录删除确认范围不准确的问题。\n- 删除下载时如果应用意外退出，下次启动会继续处理未完成的删除任务。Windows 和 Linux 可单独重试失败的任务。\n\n### 插件更新\n\n- 绅士漫画 0.0.11 修复了部分漫画只能阅读前三页的问题。\n\n- 红迪 0.0.18 支持粘贴 /r/社区名/ 订阅社区，与完整链接共用同一条订阅。\n- SpankBang 0.0.17 和 Hentai ASMR 0.0.7 默认展示热门内容。FC2 0.0.15 移除了原站已取消的类型筛选。\n- Gamcore 0.0.4 和每日大赛 0.0.17 改进了站内搜索。RisuRealm 0.0.8 能识别没有匹配结果的搜索页。谷歌智能镜头 0.0.15 会跳过已失效的出处链接。\n- PixiBB 0.0.13 在个别作品加载失败时仍可显示同页其他作品。PornPics 0.0.14 和 Lush Stories 0.0.11 改进了页面加载。\n- 91视频 0.0.1...",
@@ -1346,16 +1376,6 @@
           "buildVersion": "100",
           "minOSVersion": "15.0",
           "sha256": "caac04fc3da7a7b928bf6a3a898dc2c6a785478c924ac845e3a2f8e742c9ec97"
-        },
-        {
-          "version": "0.18.1",
-          "date": "2026-12-22T18:20:19Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- 安装站点时可按名称或分类筛选，只勾选想安装的站点。站点管理也支持筛选和批量操作。\n- 内置翻译在 Google 翻译限流或连接失败时会将相应文字发给微软翻译。自定义翻译服务不受影响。\n\n### 改进\n\n- 作品详情按组展示同系列和相关推荐，支持调整每行预览图数量。Android 可长按标题查看和复制完整原文。\n- 主页书架更适合横屏浏览。没有封面的小说会显示带书名的书封，音声改用紧凑信息卡。\n- 设置按阅读、播放、收藏与下载等用途分组，常用选项可在设置和对应功能页调整。\n- Android 短视频可从标题和按钮区域上下滑动切换，重试失败条目时保留已加载的视频。\n\n### 修复\n\n- 修复 Android 条漫滚动到章节末尾时可能闪退的问题。\n- 改善 Android 在不支持多配置的 WebView 上加载站点的兼容性，站点会话仍保持隔离。\n- 修复旧版 WebView 中浏览列表和站点测速可能无法正常发起请求的问题。\n\n### 插件更新\n\n- 每日大赛 0.0.14 支持查看详情标签、评论和回复。黑料网 0.0.14、51吃瓜网 0.0.14 改进标签去重与链接识别。\n- Hanime1 0.0.14 适配新版列表、分页、播放列表和清晰度选项。\n- 肉视频 0.0.4、肉视频短剧 0.0.4 适配新版页面，短剧会检查分集编号是否重复或缺失。\n- Pixiv 0.0.16 改善漫画筛选下推荐作品过少的问题。\n- Rule34Video 0.0.13 新增最新和热门分区。\n- myfans.jp 0.0.14 修复请求未带上已有登录状态的问题。\n\n## English\n\n### New\n\n- Filter sites by name or category and choose which ones to install. Site management also supports filters and bulk actions.\n- If Google Translate rate-limits a request or the connection fails, the built-in translator sends the affected text to Microsoft Translator. Custom translation services are unaffected.\n\n### Improvements\n\n- Work details group series entries and recommendations. You can adjust the number of previews per row and long-press a title on Android to view an...",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
-          "size": 20988932,
-          "buildVersion": "99",
-          "minOSVersion": "15.0",
-          "sha256": "3f523058d36058c36a3e17c1b565dc99116881f36d7f057a1d3655a1a1e11545"
         }
       ],
       "appPermissions": {
@@ -1502,7 +1522,7 @@
       "title": "自动同步完成 (37 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-27 · 每 6 小时自动更新",
-      "date": "2026-12-27T12:17:19Z",
+      "date": "2026-12-27T21:39:39Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

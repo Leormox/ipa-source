@@ -327,15 +327,15 @@
     }
   },
   "piliplus": {
-    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-    "assetSize": 25152372,
-    "assetUpdated": "2026-12-26T10:47:21Z",
-    "actualSize": 25152372,
-    "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5",
-    "tag": "2.2.2-pre",
+    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+    "assetSize": 25155285,
+    "assetUpdated": "2026-12-27T13:32:27Z",
+    "actualSize": 25155285,
+    "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c",
+    "tag": "2.2.2-pre2",
     "bundleIdentifier": "com.example.piliplus",
     "version": "2.2.2",
-    "buildVersion": "5717",
+    "buildVersion": "5726",
     "minOSVersion": "15.0",
     "privacy": {
       "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
@@ -358,6 +358,13 @@
         "minOSVersion": "15.0",
         "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5",
         "size": 25152372
+      },
+      "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa": {
+        "version": "2.2.2",
+        "buildVersion": "5726",
+        "minOSVersion": "15.0",
+        "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c",
+        "size": 25155285
       }
     }
   },
@@ -875,15 +882,15 @@
     }
   },
   "venera-prime": {
-    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.6/venera-prime-ios-2.8.6%2B286.ipa",
-    "assetSize": 16869870,
-    "assetUpdated": "2026-12-26T15:12:54Z",
-    "actualSize": 16869870,
-    "sha256": "78007f24c39e0d57260a3f7f066fd10d4d60f4722eb6ec94de30781c16efa93a",
-    "tag": "v2.8.6",
+    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.7/venera-prime-ios-2.8.7%2B287.ipa",
+    "assetSize": 16919990,
+    "assetUpdated": "2026-12-27T12:38:17Z",
+    "actualSize": 16919990,
+    "sha256": "04f4334c9632071d344d57a156e1f0c93e0fbda1d1e5ce878685a67655ebef9e",
+    "tag": "v2.8.7",
     "bundleIdentifier": "com.github.wgh136.venera.prime",
-    "version": "2.8.6",
-    "buildVersion": "286",
+    "version": "2.8.7",
+    "buildVersion": "287",
     "minOSVersion": "14.0",
     "privacy": {
       "NSCameraUsageDescription": "Scan WebDAV configuration QR codes",
@@ -905,6 +912,13 @@
         "minOSVersion": "14.0",
         "sha256": "78007f24c39e0d57260a3f7f066fd10d4d60f4722eb6ec94de30781c16efa93a",
         "size": 16869870
+      },
+      "https://github.com/venera-app/venera-prime/releases/download/v2.8.7/venera-prime-ios-2.8.7%2B287.ipa": {
+        "version": "2.8.7",
+        "buildVersion": "287",
+        "minOSVersion": "14.0",
+        "sha256": "04f4334c9632071d344d57a156e1f0c93e0fbda1d1e5ce878685a67655ebef9e",
+        "size": 16919990
       }
     }
   },
@@ -1062,15 +1076,15 @@
     }
   },
   "hentai-park": {
-    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
-    "assetSize": 21642850,
-    "assetUpdated": "2026-12-27T10:13:45Z",
-    "actualSize": 21642850,
-    "sha256": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925",
-    "tag": "v0.18.5",
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+    "assetSize": 21905095,
+    "assetUpdated": "2026-12-27T19:13:51Z",
+    "actualSize": 21905095,
+    "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953",
+    "tag": "v0.18.6",
     "bundleIdentifier": "com.hentaipark.hentaiPark",
-    "version": "0.18.5",
-    "buildVersion": "103",
+    "version": "0.18.6",
+    "buildVersion": "104",
     "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
@@ -1112,6 +1126,13 @@
         "minOSVersion": "15.0",
         "sha256": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925",
         "size": 21642850
+      },
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa": {
+        "version": "0.18.6",
+        "buildVersion": "104",
+        "minOSVersion": "15.0",
+        "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953",
+        "size": 21905095
       }
     }
   },
