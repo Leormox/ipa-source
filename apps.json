@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-26T21:11:10Z",
+          "date": "2026-12-27T03:12:48Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -745,6 +745,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2026.12.27",
+          "date": "2026-12-26T21:29:48Z",
+          "localizedDescription": "## Rebuild\n\n手动触发或失败重试的构建，没有新的上游提交。\n\n---\n\n| | |\n|---|---|\n| 版本 | `2026.12.27` (build `121`) |\n| Bundle ID | `com.voidlink.tf.iOS` |\n| SHA256 | `ba179ef5ac4f0694fc76ce9a3b4296f63c0596d48f03cdad1da56ab86423b2f0` |\n\n> IPA 未签名，使用 SideStore / AltStore 等工具以你自己的证书签名安装。\n> SideStore 软件源：`https://raw.githubusercontent.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/altstore/apps.json`",
+          "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.27-4df3cc1/VoidLink-2026.12.27-121.ipa",
+          "size": 19514994,
+          "buildVersion": "121",
+          "minOSVersion": "14.0",
+          "sha256": "ba179ef5ac4f0694fc76ce9a3b4296f63c0596d48f03cdad1da56ab86423b2f0"
+        },
+        {
           "version": "2026.12.25",
           "date": "2026-12-24T22:38:46Z",
           "localizedDescription": "## What's Changed\n\n本次同步共 8 个新提交：\n\n- ui fix for duo (1e40b560)\n- fix statsOverlay defects (aa30ed13)\n- tipDialogCoordinator takes over gamepadFeedbackOverlay tip (beedc5b9)\n- improve streamview lift for IME softkeyboard (b2ecca8b)\n- mousepad widget (host navigation component) quick customization (07b1086b)\n- update ui string (3ec0507c)\n- fix easytier host detection (d06d90c8)\n- layout profile compatibility fix (0210b0c4)\n\n---\n\n| | |\n|---|---|\n| 版本 | `2026.12.25` (build `119`) |\n| Bundle ID | `com.voidlink.tf.iOS` |\n| SHA256 | `6a0c4a9395b6130e08aa6746eea56115b7e65f6795c2cf4536e7988023bbf786` |\n\n> IPA 未签名，使用 SideStore / AltStore 等工具以你自己的证书签名安装。\n> SideStore 软件源：`https://raw.githubusercontent.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/altstore/apps.json`",
@@ -798,6 +808,16 @@
       "tintColor": "#7C3AED",
       "category": "photo-video",
       "versions": [
+        {
+          "version": "1.1.0-beta.12",
+          "date": "2026-12-26T22:55:02Z",
+          "localizedDescription": "> [!IMPORTANT]\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\n\n- d78165bae fix(autosync): align sparse subtitles to exact cue starts @tapframe  \n- 3e0e30186 fix(ios): use the shared cue search and rename the Usenet test @tapframe  \n- [Fix #3192: Keep the audio track when an ASS subtitle rebuilds the player (#3193)](https://github.com/NuvioMedia/NuvioMobile/pull/3193) @DAnaeto  \n- bb4099922 fix(addons): merge local edits with the latest server list @tapframe  \n- [fix(player): do not read any video file served at a playlist address whole (#3180)](https://github.com/NuvioMedia/NuvioMobile/pull/3180) @skoruppa  \n- [fix(profiles): say why the PIN could not be checked in the profile switcher (#3173)](https://github.com/NuvioMedia/NuvioMobile/pull/3173) @vinayworks666  \n- [Fix #3162: Look up skip times again after a failed request (#3171)](https://github.com/NuvioMedia/NuvioMobile/pull/3171) @DAnaeto  \n- [Keep the resume position when the source changes before playback starts (#3151)](https://github.com/NuvioMedia/NuvioMobile/pull/3151) @DAnaeto  \n- [St...",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
+          "size": 93687418,
+          "buildVersion": "170",
+          "minOSVersion": "16.1",
+          "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047"
+        },
         {
           "version": "1.1.0-beta.11",
           "date": "2026-12-25T05:16:45Z",
@@ -1288,6 +1308,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.18.4",
+          "date": "2026-12-26T21:14:34Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 站点列表和搜索结果会显示当前页码。点按页码即可跳到指定页，加载下一页时仍能看到正在浏览的页码。\n- 站点自动验证时会显示当前步骤，方便区分人机验证、站点确认和重新加载。\n\n### 改进\n\n- 从作品列表打开详情或返回列表时，已加载的封面可以直接复用。清理缓存空间时会优先保留近期看过的封面。\n- 向后跳页时可从已加载的位置继续，减少重复等待。Android 和 Web 还可以直接定位到已加载的页面。\n\n### 修复\n\n- 修复 Android 站点列表、书库和历史记录有时无法完全回到顶部的问题。\n\n### 插件更新\n\n- PixiBB 0.0.12 加快了推荐列表的首次加载和翻页速度。\n\n## English\n\n### New\n\n- Android now shows the current page in site listings and search results. Tap the page number to jump to another page. The number stays visible while the next page loads.\n- Automatic site verification now shows which step is in progress, including human verification, site confirmation and reloading content.\n\n### Improvements\n\n- Lists and detail pages reuse loaded covers when you open a work or return to the list. Recently viewed covers get priority when the cache fills up.\n- Forward jumps can resume from the last loaded page. Android and Web can also jump directly to pages already on screen or in the loaded list.\n\n### Fixes\n\n- Fixed an issue on Android where scrolling back to the top could stop short in site listings, the library and history.\n\n### Plugin updates\n\n- PixiBB 0.0.12 speeds up the first page of recommendations and subsequent pages.",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
+          "size": 21482863,
+          "buildVersion": "102",
+          "minOSVersion": "15.0",
+          "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4"
+        },
+        {
           "version": "0.18.3",
           "date": "2026-12-26T19:10:25Z",
           "localizedDescription": "## 中文\n\n### 新功能\n\n- 站点频道可直接列出分类，或从作品列表打开分类目录。查找分类和搜索作品各有入口，返回目录时保留查找词和勾选。\n- Web 端可以在下载前逐集选择视频线路和清晰度。部分集数失败时，可只重试失败的集数。\n- Web 端导入游戏存档前会显示存档归属、条目数和覆盖范围，可先导出当前存档再确认。\n\n### 改进\n\n- 收藏、历史和下载的批量操作会随筛选结果更新，选择时可查看已选数量和可用操作。\n- 聚合搜索显示实际参与的站点。切换列表和网格时保留已加载的作品和浏览位置。\n- 音声筛选分为站点条件和当前结果，调整本地筛选无需重新加载。更多作品标题、正文和标签支持翻译。\n- Android 播放器拖动时可预览进度。Web 端可在阅读页收藏作品、查看下载状态和保存媒体。\n- Windows 缺少 WebView2 时会显示安装提示和官方下载入口。\n\n### 修复\n\n- 修复筛选后仍能批量操作隐藏项目、无痕模式下仍能手动修改已读状态的问题。Web 端删除历史前会核对记录是否已变化。\n- 修复 Android 自定义翻译服务设置无法保存，以及部分设备无法打开网页播放器或在线游戏的问题。\n- 修复 Web 端保存一组设置时误提交其他草稿的问题。编辑酒馆消息遇到版本冲突时可先查看新版。\n\n### 插件更新\n\n- 推特（X）0.0.29 适配新版推荐、搜索、详情和评论。\n- 每日大赛 0.0.16 支持分类目录和长按详情标签订阅。\n- Hentai ASMR 0.0.6、EroASMR 0.0.5、黑料网 0.0.16、51吃瓜网 0.0.16、PixiBB 0.0.11、秀人网 0.0.11 支持分类目录。\n- PornPics 0.0.13、CosplayTele 0.0.8、NudeCosplay 0.0.8、E-Hentai 0.0.28、禁漫天堂 0.0.24、nhentai 0.0.15 支持分类目录。\n- 绅士漫画 0.0.10、哔咔漫画 0.0.18、Hanime1 0.0.15、Rule34Video 0.0.14、MissAV 0.0.17、JableTV 0.0.12 支持分类目录。\n- 123AV 0.0.17、SupJav 0.0.14、Pornhub 0.0.17、XVideos 0.0.14、91视频 0.0.18、SpankBang 0.0.16 支持分类目录。\n- Eporner 0.0.13、Thumbzilla 0.0.13、iXXX 0.0.22、TubeSafari 0.0.12、肉视频 0.0.5、Fyptt 0.0.9 支持分类目录。\n- RedGifs 0.0.8、黄豆短剧 0.0.14、91短剧 0.0.14、黄果短剧 0.0.17、肉视频短剧 0.0.5、XloveCam 0.0.10 支持分类目录...",
@@ -1361,8 +1391,8 @@
     {
       "title": "自动同步完成 (36 个应用)",
       "identifier": "auto-sync-status",
-      "caption": "最后检查时间：2026-12-26 · 每 6 小时自动更新",
-      "date": "2026-12-26T21:11:24Z",
+      "caption": "最后检查时间：2026-12-27 · 每 6 小时自动更新",
+      "date": "2026-12-27T03:13:08Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

@@ -561,15 +561,15 @@
     }
   },
   "voidlink": {
-    "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.25-53068c9/VoidLink-2026.12.25-119.ipa",
-    "assetSize": 19514992,
-    "assetUpdated": "2026-12-24T22:38:45Z",
-    "actualSize": 19514992,
-    "sha256": "6a0c4a9395b6130e08aa6746eea56115b7e65f6795c2cf4536e7988023bbf786",
-    "tag": "2026.12.25-53068c9",
+    "downloadURL": "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.27-4df3cc1/VoidLink-2026.12.27-121.ipa",
+    "assetSize": 19514994,
+    "assetUpdated": "2026-12-26T21:29:47Z",
+    "actualSize": 19514994,
+    "sha256": "ba179ef5ac4f0694fc76ce9a3b4296f63c0596d48f03cdad1da56ab86423b2f0",
+    "tag": "2026.12.27-4df3cc1",
     "bundleIdentifier": "com.voidlink.tf.iOS",
-    "version": "2026.12.25",
-    "buildVersion": "119",
+    "version": "2026.12.27",
+    "buildVersion": "121",
     "minOSVersion": "14.0",
     "privacy": {
       "NSBluetoothAlwaysUsageDescription": "Bluetooth access allows Moonlight to connect to Citrix X1 mice.",
@@ -601,19 +601,26 @@
         "minOSVersion": "14.0",
         "sha256": "6a0c4a9395b6130e08aa6746eea56115b7e65f6795c2cf4536e7988023bbf786",
         "size": 19514992
+      },
+      "https://github.com/YimingZhanshen/VoidLink_YMZS_Auto_Build/releases/download/2026.12.27-4df3cc1/VoidLink-2026.12.27-121.ipa": {
+        "version": "2026.12.27",
+        "buildVersion": "121",
+        "minOSVersion": "14.0",
+        "sha256": "ba179ef5ac4f0694fc76ce9a3b4296f63c0596d48f03cdad1da56ab86423b2f0",
+        "size": 19514994
       }
     }
   },
   "nuvio": {
-    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-full-release.ipa",
-    "assetSize": 93425280,
-    "assetUpdated": "2026-12-25T04:41:21Z",
-    "actualSize": 93425280,
-    "sha256": "dfa61cb41d74484b98ff40434bec12c112448c6356b3c9b7ace37a52626fc02b",
-    "tag": "1.1.0-beta.11",
+    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
+    "assetSize": 93687418,
+    "assetUpdated": "2026-12-26T17:30:13Z",
+    "actualSize": 93687418,
+    "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
+    "tag": "1.1.0-beta.12",
     "bundleIdentifier": "com.nuvio.media",
-    "version": "1.1.0-beta.11",
-    "buildVersion": "169",
+    "version": "1.1.0-beta.12",
+    "buildVersion": "170",
     "minOSVersion": "16.1",
     "privacy": {
       "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
@@ -640,6 +647,13 @@
         "minOSVersion": "16.1",
         "sha256": "dfa61cb41d74484b98ff40434bec12c112448c6356b3c9b7ace37a52626fc02b",
         "size": 93425280
+      },
+      "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa": {
+        "version": "1.1.0-beta.12",
+        "buildVersion": "170",
+        "minOSVersion": "16.1",
+        "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
+        "size": 93687418
       }
     }
   },
@@ -1048,15 +1062,15 @@
     }
   },
   "hentai-park": {
-    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
-    "assetSize": 21463912,
-    "assetUpdated": "2026-12-26T19:10:06Z",
-    "actualSize": 21463912,
-    "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379",
-    "tag": "v0.18.3",
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
+    "assetSize": 21482863,
+    "assetUpdated": "2026-12-26T21:14:18Z",
+    "actualSize": 21482863,
+    "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4",
+    "tag": "v0.18.4",
     "bundleIdentifier": "com.hentaipark.hentaiPark",
-    "version": "0.18.3",
-    "buildVersion": "101",
+    "version": "0.18.4",
+    "buildVersion": "102",
     "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
@@ -1084,6 +1098,13 @@
         "minOSVersion": "15.0",
         "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379",
         "size": 21463912
+      },
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa": {
+        "version": "0.18.4",
+        "buildVersion": "102",
+        "minOSVersion": "15.0",
+        "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4",
+        "size": 21482863
       }
     }
   },
