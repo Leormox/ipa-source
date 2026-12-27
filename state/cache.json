@@ -1062,15 +1062,15 @@
     }
   },
   "hentai-park": {
-    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-    "assetSize": 21482863,
-    "assetUpdated": "2026-12-26T21:14:18Z",
-    "actualSize": 21482863,
-    "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4",
-    "tag": "v0.18.4",
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
+    "assetSize": 21642850,
+    "assetUpdated": "2026-12-27T10:13:45Z",
+    "actualSize": 21642850,
+    "sha256": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925",
+    "tag": "v0.18.5",
     "bundleIdentifier": "com.hentaipark.hentaiPark",
-    "version": "0.18.4",
-    "buildVersion": "102",
+    "version": "0.18.5",
+    "buildVersion": "103",
     "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
@@ -1105,6 +1105,13 @@
         "minOSVersion": "15.0",
         "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4",
         "size": 21482863
+      },
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa": {
+        "version": "0.18.5",
+        "buildVersion": "103",
+        "minOSVersion": "15.0",
+        "sha256": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925",
+        "size": 21642850
       }
     }
   },
