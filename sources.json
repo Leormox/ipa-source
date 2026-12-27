@@ -485,16 +485,19 @@
       "description": "基于《塞尔达传说：黄昏公主》反编译项目的原生 iOS 移植版（需自备正版游戏镜像）。"
     },
     {
-      "id": "bhtiktok-plus",
-      "name": "BHTikTok Plus",
-      "type": "github",
-      "repo": "dayanch96/BHTikTok-Plus",
-      "asset_regex": "^BHTikTokPlus_.*\\.ipa$",
-      "developer": "dayanch96",
-      "subtitle": "Enhanced TikTok client (archived)",
+      "id": "tiktok-plus",
+      "name": "TikTok++ (RXTikTok)",
+      "type": "altstore_json",
+      "url": "https://raw.githubusercontent.com/WuXu1/WuXu1.github.io/main/wuxu-complete.json",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/WuXu1/WuXu1.github.io/main/wuxu-complete-plus.json"
+      ],
+      "match_bundle_id": "com.zhiliaoapp.musically",
+      "developer": "RXTikTok / WuXu1",
+      "subtitle": "TikTok enhanced (RXTikTok, no ads & downloads)",
       "category": "social",
       "tintColor": "#111827",
-      "description": "TikTok 增强客户端（去广告、无水印下载、地区切换等）。注意：原仓库已于 2024-07 归档，最终版本基于 TikTok 31.5.0。"
+      "description": "持续更新的 TikTok 增强版（BHTikTok++ 继任者 RXTikTok，来自 WuXu1 源，支持去广告、无水印下载、地区切换等）。"
     },
     {
       "id": "reynard-browser",

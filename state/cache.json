@@ -1133,39 +1133,28 @@
       }
     }
   },
-  "bhtiktok-plus": {
-    "downloadURL": "https://github.com/dayanch96/BHTikTok-Plus/releases/download/v2.3/BHTikTokPlus_31.5.0_2.3.ipa",
-    "assetSize": 239507576,
-    "assetUpdated": "2023-10-12T12:10:20Z",
-    "actualSize": 239507576,
-    "sha256": "b7832e5c6c66a6fb477feeb034ed2eccbb7d6e03e5d56229b774d9e75e88c2c5",
-    "tag": "v2.3",
+  "tiktok-plus": {
+    "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.7.0.+.RXTikTok.v2.0.4.ipa",
+    "actualSize": 541193819,
+    "sha256": "132056d50c3e6afd1268892dba6a75e98994a44049c9495a8729066b6f06aa34",
     "bundleIdentifier": "com.zhiliaoapp.musically",
-    "version": "31.5.0",
-    "buildVersion": "315008",
-    "minOSVersion": "10.0",
+    "version": "47.7.0",
+    "buildVersion": "477034",
+    "minOSVersion": "15.0",
     "privacy": {
       "NSAppleMusicUsageDescription": "To select sound from your library, allow us to access your Apple Music.",
+      "NSBluetoothAlwaysUsageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices.",
+      "NSBluetoothPeripheralUsageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices.",
       "NSCalendarsUsageDescription": "Add events to your device calendar to get reminders when events start.",
       "NSCameraUsageDescription": "You'll be able to record video.",
       "NSContactsUsageDescription": "Sync your contacts to easily find people you know on TikTok. Your contacts will only be used to help you connect with friends.",
+      "NSFaceIDUsageDescription": "We'll use this to unlock features that require added security.",
       "NSLocalNetworkUsageDescription": "The TikTok app will be able to discover and connect with devices that have the TikTok app installed for camera and screen sharing.",
-      "NSFaceIDUsageDescription": "To unlock TikTok using FaceID",
       "NSLocationWhenInUseUsageDescription": "If location services are enabled, TikTok will collect, store and use your device's approximate location to improve your experience.",
       "NSMicrophoneUsageDescription": "To record audio, allow us to access your Microphone.",
       "NSPhotoLibraryAddUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
       "NSPhotoLibraryUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
       "NSUserTrackingUsageDescription": "This allows TikTok to provide you with a better ads experience."
-    },
-    "displayName": "TikTok",
-    "history": {
-      "https://github.com/dayanch96/BHTikTok-Plus/releases/download/v2.3/BHTikTokPlus_31.5.0_2.3.ipa": {
-        "version": "31.5.0",
-        "buildVersion": "315008",
-        "minOSVersion": "10.0",
-        "sha256": "b7832e5c6c66a6fb477feeb034ed2eccbb7d6e03e5d56229b774d9e75e88c2c5",
-        "size": 239507576
-      }
     }
   }
 }
