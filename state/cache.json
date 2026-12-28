@@ -464,15 +464,15 @@
     }
   },
   "kazumi": {
-    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-    "assetSize": 31561544,
-    "assetUpdated": "2026-12-21T12:38:57Z",
-    "actualSize": 31561544,
-    "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
-    "tag": "2.5.1",
+    "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+    "assetSize": 31508308,
+    "assetUpdated": "2026-12-28T12:51:38Z",
+    "actualSize": 31508308,
+    "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
+    "tag": "2.5.2",
     "bundleIdentifier": "com.example.kazumi",
-    "version": "2.5.1",
-    "buildVersion": "20501",
+    "version": "2.5.2",
+    "buildVersion": "20502",
     "minOSVersion": "15.0",
     "privacy": {},
     "displayName": "Kazumi",
@@ -490,6 +490,13 @@
         "minOSVersion": "15.0",
         "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479",
         "size": 31561544
+      },
+      "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa": {
+        "version": "2.5.2",
+        "buildVersion": "20502",
+        "minOSVersion": "15.0",
+        "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
+        "size": 31508308
       }
     }
   },
@@ -889,15 +896,15 @@
     }
   },
   "venera-prime": {
-    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.7/venera-prime-ios-2.8.7%2B287.ipa",
-    "assetSize": 16919990,
-    "assetUpdated": "2026-12-27T12:38:17Z",
-    "actualSize": 16919990,
-    "sha256": "04f4334c9632071d344d57a156e1f0c93e0fbda1d1e5ce878685a67655ebef9e",
-    "tag": "v2.8.7",
+    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.8/venera-prime-ios-2.8.8%2B288.ipa",
+    "assetSize": 16959784,
+    "assetUpdated": "2026-12-28T07:02:34Z",
+    "actualSize": 16959784,
+    "sha256": "e96aa8aa7cf09780a86867d89d78cfcf33f1cc4c6d75e8e285b3a813a924844f",
+    "tag": "v2.8.8",
     "bundleIdentifier": "com.github.wgh136.venera.prime",
-    "version": "2.8.7",
-    "buildVersion": "287",
+    "version": "2.8.8",
+    "buildVersion": "288",
     "minOSVersion": "14.0",
     "privacy": {
       "NSCameraUsageDescription": "Scan WebDAV configuration QR codes",
@@ -926,6 +933,13 @@
         "minOSVersion": "14.0",
         "sha256": "04f4334c9632071d344d57a156e1f0c93e0fbda1d1e5ce878685a67655ebef9e",
         "size": 16919990
+      },
+      "https://github.com/venera-app/venera-prime/releases/download/v2.8.8/venera-prime-ios-2.8.8%2B288.ipa": {
+        "version": "2.8.8",
+        "buildVersion": "288",
+        "minOSVersion": "14.0",
+        "sha256": "e96aa8aa7cf09780a86867d89d78cfcf33f1cc4c6d75e8e285b3a813a924844f",
+        "size": 16959784
       }
     }
   },
@@ -1055,15 +1069,15 @@
     }
   },
   "javdb": {
-    "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
-    "assetSize": 14724142,
-    "assetUpdated": "2026-12-22T11:08:49Z",
-    "actualSize": 14724142,
-    "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20",
-    "tag": "v1.9.46",
+    "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+    "assetSize": 14786667,
+    "assetUpdated": "2026-12-28T07:54:51Z",
+    "actualSize": 14786667,
+    "sha256": "72b3c7600629d8df5aff00ea605b46a4c424057da2124a9c818545c365c4c034",
+    "tag": "v1.9.47",
     "bundleIdentifier": "com.javdb6.com",
-    "version": "1.9.46",
-    "buildVersion": "1.9.46",
+    "version": "1.9.47",
+    "buildVersion": "1.9.47",
     "minOSVersion": "15.0",
     "privacy": {
       "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
@@ -1079,6 +1093,13 @@
         "minOSVersion": "15.0",
         "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20",
         "size": 14724142
+      },
+      "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa": {
+        "version": "1.9.47",
+        "buildVersion": "1.9.47",
+        "minOSVersion": "15.0",
+        "sha256": "72b3c7600629d8df5aff00ea605b46a4c424057da2124a9c818545c365c4c034",
+        "size": 14786667
       }
     }
   },

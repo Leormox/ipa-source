@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-28T03:44:36Z",
+          "date": "2026-12-28T14:59:48Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -560,6 +560,16 @@
       "tintColor": "#22C55E",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\n- 我的页面新增近 7 天观看统计\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\n- 修复时间表切换季度后未回到顶部的问题",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "buildVersion": "20502",
+          "minOSVersion": "15.0",
+          "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6"
+        },
         {
           "version": "2.5.1",
           "date": "2026-12-21T12:39:03Z",
@@ -1081,6 +1091,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.8.8",
+          "date": "2026-12-28T07:02:40Z",
+          "localizedDescription": "# Venera Prime 2.8.8\n\n## 本次更新\n\n- **冷启动本地 SAF 封面缓存与初始化门控 #92**（@JieZhiF，`634aa13`）：新增 `ensureSafInitialized()` 并加固 `SAFTaskWorker` 初始化、执行与销毁生命周期，避免冷启动首帧触发 `LateInitializationError` 与 2 秒退避重试；`android://` 本地封面接入 `CacheManager`（独立前缀键 `local_cover:`，共用 `cache.db` 与「清除缓存」入口），消除双重 `exists()` 扫描并在删除漫画时失效缓存。\n- **导入弹窗卡死修复、取消支持与原生 SAF 目录扫描 #93**（@JieZhiF，`aea98cb`）：修复点击「在后台继续」后外层 `_ImportComicsWidget` 弹窗卡死及关闭按钮禁用的问题（补充 `PopScope` 与启动防护）；6 条导入路径统一支持取消与后台继续（`X`／返回键保持最小化到后台）；Android SAF 目录扫描改为原生 4 线程 `scanComicDirectory`（`flutter_saf/metadata`），复用首章封面，显著缩短多章节 SAF 导入耗时。\n- **全应用统一错误提示并保留原始错误内容 #94**（@JieZhiF，`26895a0`）：新增 `formatUserError` 覆盖 WebDAV、网络、HTTP `400–5xx`、DNS/TLS/代理/超时/连接中断、文件与归档异常等常见错误，统一展示「中文简要说明 + 空行 + `原始错误：<脱敏且去堆栈内容>`」；保留 `AppDio.onError` 原有英文契约与 `CloudflareException:` / `REMOTE_BACKUP_NEWER:` 透传；`Toast` 移除 3 行截断并支持滚动，`showDialogMessage` 与 `NetworkError` 支持滚动选中与复制。\n- **本地漫画 SAF 目录大小原生批量统计与持久化缓存 #95**（@JieZhiF，`6f95150`）：新增原生 `directorySize`（`flutter_saf/metadata` 独立线程池与 4 线程 BFS 查询 `COLUMN_SIZE`），绕开串行 `SAFTaskWorker`；引入 `_LocalComicSizeCache` 并持久化至本机 `appdata.implicitData['local_comic_sizes']`（不参与 WebDAV 同步），重进本地库或重启秒显不重扫，仅在章节增删、`createdAt` 变更、删除漫画或手动刷新书库时失效。\n- **本地漫画收藏筛选收进顶部菜单 #...",
+          "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.8/venera-prime-ios-2.8.8%2B288.ipa",
+          "size": 16959784,
+          "buildVersion": "288",
+          "minOSVersion": "14.0",
+          "sha256": "e96aa8aa7cf09780a86867d89d78cfcf33f1cc4c6d75e8e285b3a813a924844f"
+        },
+        {
           "version": "2.8.7",
           "date": "2026-12-27T12:38:25Z",
           "localizedDescription": "# Venera Prime 2.8.7\n\n## 本次更新\n\n- **SAF 取消清理、失败明细、worker 释放与冷启动自动续传开关 #90**（@suppermanzero；实现贡献：@JieZhiF）：\n  - 在 `safDownloadMode = staging` 下对已有本地漫画重新下载或追加时，启动原生批量拷贝前即登记新增 SAF 目标路径，取消时一并清理新增页与空新建章节目录，并保留原有文件；同时优化 Android SAF 取消清理路径。\n  - 补齐元数据加载（`comicInfo`）、封面下载（`cover`）与收尾校验（`finalize`）路径的失败明细记录，以及对应阶段重试成功后的自动清理。\n  - `_deleteDirectoriesInIsolate` 改为仅在涉及 `android://` 路径时初始化 `SAFTaskWorker`，并在 `try / finally` 中调用 `dispose()`。\n  - 在网络设置中新增「启动后自动继续未完成的下载」开关（默认关闭，维持原手动继续行为；开启后重启应用时自动恢复队列中未完成的下载任务）。\n- **#90 补充静态审阅问题修复 #90**（@suppermanzero；实现贡献：@JieZhiF）：\n  - 阅读页加载期间对 `_imageViewController` 增加空值保护，避免单击、复制或保存触发空指针异常。\n  - `retryAllErroredDownloads` 改为先清理错误标记再统一调用 `scheduleDownloads()`，不再逐任务调用 `startTaskManually`，遵守最大同时下载数限制。\n  - `switchToExistingLibrary` 先扫描目标目录再原子替换失效相对路径记录；扫描失败或目录消失时保留旧数据。\n  - `openFavPanel` 不再把整个侧栏生命周期包在 `DataSync.runBatched` 中，减少 WebDAV 自动同步延迟窗口。\n  - 「调试 → 清理中转缓存」前检查是否存在未完成下载任务，提示「请先完成或取消未完成的下载任务。」而非仅判断运行中任务。\n  - 将「没有图片」「未知错误」「打开文件夹失败」等提示文案接入 `.tl` 翻译，并修复 `lib/pages/settings/about.dart` 中 `sort_child_properties_last` lint 提示。\n- **冷启动漫画源异步初始化与无感首屏修复 #91**（@suppermanzero；实现贡献：@JieZhiF）：\n  - `ComicSourceManager` 暴露初始化就绪／进行中／错误状态，通过 `ensureComicSourcesInitialized()` 统一门控，移...",
@@ -1295,6 +1315,16 @@
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.9.47",
+          "date": "2026-12-28T07:55:11Z",
+          "localizedDescription": "- TOP250 榜單新增「VR」和「LTX破解」兩個分類\n- 影片列表新增「含LTX磁鏈」標識，方便快速識別帶 LTX 破解磁鏈的影片\n- 新增磁鏈提交功能，並在「我的」中新增「我的磁鏈提交」查看審核記錄\n- 影片詳情頁增加「想看破解版」按鈕 和「我的-求LTX破解」頁面，可收到LTX資源上線紅點通知。\n- 短評互動體驗優化：\n  - 支持直接點擊短評中的番號跳轉搜索\n  - 支持點擊短評中的磁鏈、ED2K 鏈接，彈出操作菜單快捷複製或打開\n- 詳情頁、清單、收藏、看過 / 想看等多個頁面頂部欄補充快捷搜索入口\n- 支付與訂單體驗優化\n- 其他性能和內存佔用優化以及 BUG 修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly ](https://sideloadly.io/)和 [altstore ](https://sideloadly.io/)工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
+          "size": 14786667,
+          "buildVersion": "1.9.47",
+          "minOSVersion": "15.0",
+          "sha256": "72b3c7600629d8df5aff00ea605b46a4c424057da2124a9c818545c365c4c034"
+        },
         {
           "version": "1.9.46",
           "date": "2026-12-22T11:09:02Z",
@@ -1522,7 +1552,7 @@
       "title": "自动同步完成 (37 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-28 · 每 6 小时自动更新",
-      "date": "2026-12-28T03:44:50Z",
+      "date": "2026-12-28T15:00:12Z",
       "tintColor": "#4F46E5",
       "notify": false
     }
