@@ -1025,15 +1025,15 @@
     }
   },
   "nekofin": {
-    "downloadURL": "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.13/nekofin-v0.1.0-beta.13-ios-unsigned.ipa",
-    "assetSize": 44230496,
-    "assetUpdated": "2026-12-26T04:10:14Z",
-    "actualSize": 44230496,
-    "sha256": "750e6be63dc4eb21e9732952db64a293bc8885a06a6f98705588c68f4d8c30a0",
-    "tag": "v0.1.0-beta.13",
+    "downloadURL": "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.14/nekofin-v0.1.0-beta.14-ios-unsigned.ipa",
+    "assetSize": 44242627,
+    "assetUpdated": "2026-12-28T15:33:38Z",
+    "actualSize": 44242627,
+    "sha256": "d20a85ea05f15b697d5ec5d58b17898473d23d3590bc277a39dc79c82c3076ba",
+    "tag": "v0.1.0-beta.14",
     "bundleIdentifier": "com.lonzzi.nekofin",
     "version": "0.1.0",
-    "buildVersion": "1.0.14",
+    "buildVersion": "1.0.15",
     "minOSVersion": "16.4",
     "privacy": {
       "NSLocalNetworkUsageDescription": "This app needs access to the internet to play media."
@@ -1053,6 +1053,13 @@
         "minOSVersion": "16.4",
         "sha256": "750e6be63dc4eb21e9732952db64a293bc8885a06a6f98705588c68f4d8c30a0",
         "size": 44230496
+      },
+      "https://github.com/lonzzi/nekofin/releases/download/v0.1.0-beta.14/nekofin-v0.1.0-beta.14-ios-unsigned.ipa": {
+        "version": "0.1.0",
+        "buildVersion": "1.0.15",
+        "minOSVersion": "16.4",
+        "sha256": "d20a85ea05f15b697d5ec5d58b17898473d23d3590bc277a39dc79c82c3076ba",
+        "size": 44242627
       }
     }
   },
