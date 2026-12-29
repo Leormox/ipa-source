@@ -633,15 +633,15 @@
     }
   },
   "nuvio": {
-    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
-    "assetSize": 93687418,
-    "assetUpdated": "2026-12-26T17:30:13Z",
-    "actualSize": 93687418,
-    "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
-    "tag": "1.1.0-beta.12",
+    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
+    "assetSize": 93870710,
+    "assetUpdated": "2026-12-29T06:44:59Z",
+    "actualSize": 93870710,
+    "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
+    "tag": "1.1.0-beta.13",
     "bundleIdentifier": "com.nuvio.media",
-    "version": "1.1.0-beta.12",
-    "buildVersion": "170",
+    "version": "1.1.0-beta.13",
+    "buildVersion": "171",
     "minOSVersion": "16.1",
     "privacy": {
       "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
@@ -675,6 +675,13 @@
         "minOSVersion": "16.1",
         "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
         "size": 93687418
+      },
+      "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa": {
+        "version": "1.1.0-beta.13",
+        "buildVersion": "171",
+        "minOSVersion": "16.1",
+        "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
+        "size": 93870710
       }
     }
   },
@@ -795,15 +802,15 @@
     }
   },
   "han1meviewer": {
-    "downloadURL": "https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.0/Han1meViewer-0.5.0-unsigned.ipa",
-    "assetSize": 20622381,
-    "assetUpdated": "2026-12-10T18:27:06Z",
-    "actualSize": 20622381,
-    "sha256": "c7ac83dfd9f870a31b9770029c575a71fd0656ac39370088c56612f8b806b222",
-    "tag": "v0.5.0",
+    "downloadURL": "https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.1/Han1meViewer-0.5.1-unsigned.ipa",
+    "assetSize": 20674415,
+    "assetUpdated": "2026-12-29T12:17:39Z",
+    "actualSize": 20674415,
+    "sha256": "a46ca16673aa14cf3bf6727867266f445068411ed03592bfcd30049a5ecbffa2",
+    "tag": "v0.5.1",
     "bundleIdentifier": "com.yenaly.han1meviewer.ios",
-    "version": "0.5.0",
-    "buildVersion": "10",
+    "version": "0.5.1",
+    "buildVersion": "12",
     "minOSVersion": "16.0",
     "privacy": {},
     "displayName": "Han1meViewer",
@@ -814,6 +821,13 @@
         "minOSVersion": "16.0",
         "sha256": "c7ac83dfd9f870a31b9770029c575a71fd0656ac39370088c56612f8b806b222",
         "size": 20622381
+      },
+      "https://github.com/pgs666/Han1meViewer-iOS/releases/download/v0.5.1/Han1meViewer-0.5.1-unsigned.ipa": {
+        "version": "0.5.1",
+        "buildVersion": "12",
+        "minOSVersion": "16.0",
+        "sha256": "a46ca16673aa14cf3bf6727867266f445068411ed03592bfcd30049a5ecbffa2",
+        "size": 20674415
       }
     }
   },
@@ -896,16 +910,16 @@
     }
   },
   "venera-prime": {
-    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.8/venera-prime-ios-2.8.8%2B288.ipa",
-    "assetSize": 16959784,
-    "assetUpdated": "2026-12-28T07:02:34Z",
-    "actualSize": 16959784,
-    "sha256": "e96aa8aa7cf09780a86867d89d78cfcf33f1cc4c6d75e8e285b3a813a924844f",
-    "tag": "v2.8.8",
+    "downloadURL": "https://github.com/venera-app/venera-prime/releases/download/v2.8.9/venera-prime-ios-2.8.9%2B289.ipa",
+    "assetSize": 20162894,
+    "assetUpdated": "2026-12-29T04:49:37Z",
+    "actualSize": 20162894,
+    "sha256": "6d662bf8558e1e1e8f9502fc671b0c5b44f84f235b7c1398ee4f35f2709c2a1e",
+    "tag": "v2.8.9",
     "bundleIdentifier": "com.github.wgh136.venera.prime",
-    "version": "2.8.8",
-    "buildVersion": "288",
-    "minOSVersion": "14.0",
+    "version": "2.8.9",
+    "buildVersion": "289",
+    "minOSVersion": "15.0",
     "privacy": {
       "NSCameraUsageDescription": "Scan WebDAV configuration QR codes",
       "NSFaceIDUsageDescription": "Ensure that the operation is being performed by the user themselves.",
@@ -940,6 +954,13 @@
         "minOSVersion": "14.0",
         "sha256": "e96aa8aa7cf09780a86867d89d78cfcf33f1cc4c6d75e8e285b3a813a924844f",
         "size": 16959784
+      },
+      "https://github.com/venera-app/venera-prime/releases/download/v2.8.9/venera-prime-ios-2.8.9%2B289.ipa": {
+        "version": "2.8.9",
+        "buildVersion": "289",
+        "minOSVersion": "15.0",
+        "sha256": "6d662bf8558e1e1e8f9502fc671b0c5b44f84f235b7c1398ee4f35f2709c2a1e",
+        "size": 20162894
       }
     }
   },
@@ -1111,15 +1132,15 @@
     }
   },
   "hentai-park": {
-    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-    "assetSize": 21905095,
-    "assetUpdated": "2026-12-27T19:13:51Z",
-    "actualSize": 21905095,
-    "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953",
-    "tag": "v0.18.6",
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+    "assetSize": 22183600,
+    "assetUpdated": "2026-12-29T12:38:56Z",
+    "actualSize": 22183600,
+    "sha256": "5b80410026010a803a06538df15586a94c26252856d3c3b3cb408fe8540d5946",
+    "tag": "v0.19.1",
     "bundleIdentifier": "com.hentaipark.hentaiPark",
-    "version": "0.18.6",
-    "buildVersion": "104",
+    "version": "0.19.1",
+    "buildVersion": "106",
     "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
@@ -1168,6 +1189,13 @@
         "minOSVersion": "15.0",
         "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953",
         "size": 21905095
+      },
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa": {
+        "version": "0.19.1",
+        "buildVersion": "106",
+        "minOSVersion": "15.0",
+        "sha256": "5b80410026010a803a06538df15586a94c26252856d3c3b3cb408fe8540d5946",
+        "size": 22183600
       }
     }
   },
