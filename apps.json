@@ -186,7 +186,7 @@
       "versions": [
         {
           "version": "8.5.10",
-          "date": "2026-12-30T03:58:31Z",
+          "date": "2026-11-19T11:00:00Z",
           "localizedDescription": "Infuse Plus v2.6.1\n\n- Added A-B Loop: an overlay button to loop a part of the video between two points. Set the points from the button menu; turning the loop on jumps to the start point, and seeking outside the range turns it off.\n- Added Tap to Skip: tap anywhere on the progress bar to jump to that position.\n- Added Control Center Skip Time: replaces the previous/next buttons in Control Center and on the Lock Screen with skip back/forward using your custom skip time.\n- Added a per-season episode offset for intros, for shows whose episode numbering differs between TMDB and IntroDB.\n- Custom skip time now also applies to the rewind buttons in the new player controls.\n- Intro segments now load when you turn the option on during playback.\n- Fixed Remember Playback Speed on newer versions of Infuse.\n- Fixed empty intro segments marking the whole episode as an intro.\n- Fixed Dolby Atmos tracks showing as Multichannel. If Remember Playback Speed was on, set the speed to 1.0× manually once.",
           "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/infp_2.6.1+8.5.10.ipa",
           "size": 97568863,
@@ -405,6 +405,16 @@
       "tintColor": "#FB7299",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-30T06:08:53Z",
+          "localizedDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复`粗体`跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "size": 25433314,
+          "buildVersion": "5765",
+          "minOSVersion": "15.0",
+          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443"
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-27T13:25:45Z",
@@ -1592,7 +1602,7 @@
       "title": "自动同步完成 (37 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-30 · 每 6 小时自动更新",
-      "date": "2026-12-30T03:58:42Z",
+      "date": "2026-12-30T13:19:27Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

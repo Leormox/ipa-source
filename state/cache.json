@@ -334,15 +334,15 @@
     }
   },
   "piliplus": {
-    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-    "assetSize": 25155285,
-    "assetUpdated": "2026-12-27T13:32:27Z",
-    "actualSize": 25155285,
-    "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c",
-    "tag": "2.2.2-pre2",
+    "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+    "assetSize": 25433314,
+    "assetUpdated": "2026-12-30T06:13:01Z",
+    "actualSize": 25433314,
+    "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
+    "tag": "2.2.2-pre3",
     "bundleIdentifier": "com.example.piliplus",
     "version": "2.2.2",
-    "buildVersion": "5726",
+    "buildVersion": "5765",
     "minOSVersion": "15.0",
     "privacy": {
       "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
@@ -372,6 +372,13 @@
         "minOSVersion": "15.0",
         "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c",
         "size": 25155285
+      },
+      "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa": {
+        "version": "2.2.2",
+        "buildVersion": "5765",
+        "minOSVersion": "15.0",
+        "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
+        "size": 25433314
       }
     }
   },
