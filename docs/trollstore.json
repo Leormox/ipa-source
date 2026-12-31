@@ -1408,6 +1408,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.19.2",
+          "date": "2026-12-31T02:48:13Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 最近的收藏和屏蔽操作可以逐项撤销。连续操作多部作品时，也可以一次撤销整组更改。\n- Android 和 Linux 恢复备份前可先预览内容，确认哪些数据会合并、哪些设置和站点登录状态可能被替换。\n- Android 支持从仓库批量安装站点。可以按分类和关键词筛选，安装前统一核对版本和访问范围。\n- Web 服务端可同时开放 HTTPS 代理和可信局域网 HTTP 直连。两个入口共用书库，分别登录和退出。\n\n### 改进\n\n- 内容翻译会保留已完成的译文，重新打开时可以直接阅读。小说按阅读位置逐段翻译，网络中断时仍可阅读原文。无痕模式不会保存新译文。\n- 以图搜图时可以拖动选区或输入四条边界的像素值，上传前能更精确地裁剪图片。\n- 聚合搜索可以单独重试加载失败的站点。添加订阅时会根据站点和订阅类型提示应填写的内容。\n- 调整了作品详情页的阅读、播放和目录入口，窄屏和大字号下更容易找到常用操作。\n- Apple 设备开启隐私遮罩后，弹窗也会随主窗口隐藏内容。返回书库时更容易回到上次浏览的位置。\n- 酒馆回复保存失败时可以重试或复制未保存的内容。生成会话摘要时可以选择纳入最近多少条消息。\n\n### 修复\n\n- 修复了在一个窗口确认删除历史记录时，另一个窗口刚更新的进度也可能被删除的问题。\n- 修复了小说译文与原文字数不同时，切换显示语言后阅读位置可能偏移的问题。\n- 修复了 Apple 设备在短视频列表加载下一页时点击下一条，加载完成后仍停留在原视频的问题。\n- 修复了 Apple 设备完成站点验证后，应用仍可能提示验证未完成的问题。\n\n### 插件更新\n\n- MissAV 0.0.20 改用 missav.live 为主站，保留 missav.ai 作为备用站，兼容两个域名的作品链接。\n\n## English\n\n### New\n\n- You can undo recent changes to favorites and blocked items individually or undo a group of changes made in quick succession.\n- On Android and Linux, preview a backup before restoring it to see which data will merge and which settings and site sign-ins may be replaced.\n- Android can install multiple sites from a repository at once. Filter by category or keyword and review versions and permissions befor...",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
+          "size": 22833955,
+          "buildVersion": "107",
+          "minOSVersion": "15.0",
+          "sha256": "05744474aa1f91e972c18ecee0b795bcd05594d26cb5045036d18ceb005c52d7"
+        },
+        {
           "version": "0.19.1",
           "date": "2026-12-29T12:39:21Z",
           "localizedDescription": "## 中文\n\n### 改进\n\n- Web 验证窗口会提示页面是否就绪，并区分需要登录、访问被拒绝和请求过于频繁等情况。连接短暂中断后，窗口会尝试恢复画面。\n- Web 会给加载较慢的验证页面更多时间。完成验证后，可在原页面重试受阻的读取，搜索时保留其他结果和翻页位置。\n- Web 连续浏览同一站点时会减少重复加载。站点要求稍后再试时，应用会在等待期间减少重复请求。\n\n### 修复\n\n- 修复了 Web 同时加载多个页面或翻页时，部分站点的会话可能意外失效的问题。\n- 修复了 Web 加载封面时可能清除同一站点其他页面登录状态的问题。\n- 修复了 Web 可能将含有隐藏验证组件的正常页面误判为需要验证的问题。\n\n## English\n\n### Improvements\n\n- The Web verification window now tells you when a page is ready and distinguishes sign-in requests, access denials and rate limits. It also tries to restore the view after a brief disconnection.\n- Web gives slow verification pages more time to load. After verification, you can retry the interrupted request without losing other search results or your place in the list.\n- Web reloads fewer pages as you browse a site and reduces repeat requests when the site asks you to wait.\n\n### Fixes\n\n- Fixed an issue that could cause Web to lose a site session when loading several pages at once or moving to the next page.\n- Fixed an issue where loading cover images on Web could sign you out of other pages on the same site.\n- Fixed an issue where Web could prompt for verification on a normal page with a hidden verification widget.",
@@ -1446,16 +1456,6 @@
           "buildVersion": "102",
           "minOSVersion": "15.0",
           "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4"
-        },
-        {
-          "version": "0.18.3",
-          "date": "2026-12-26T19:10:25Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- 站点频道可直接列出分类，或从作品列表打开分类目录。查找分类和搜索作品各有入口，返回目录时保留查找词和勾选。\n- Web 端可以在下载前逐集选择视频线路和清晰度。部分集数失败时，可只重试失败的集数。\n- Web 端导入游戏存档前会显示存档归属、条目数和覆盖范围，可先导出当前存档再确认。\n\n### 改进\n\n- 收藏、历史和下载的批量操作会随筛选结果更新，选择时可查看已选数量和可用操作。\n- 聚合搜索显示实际参与的站点。切换列表和网格时保留已加载的作品和浏览位置。\n- 音声筛选分为站点条件和当前结果，调整本地筛选无需重新加载。更多作品标题、正文和标签支持翻译。\n- Android 播放器拖动时可预览进度。Web 端可在阅读页收藏作品、查看下载状态和保存媒体。\n- Windows 缺少 WebView2 时会显示安装提示和官方下载入口。\n\n### 修复\n\n- 修复筛选后仍能批量操作隐藏项目、无痕模式下仍能手动修改已读状态的问题。Web 端删除历史前会核对记录是否已变化。\n- 修复 Android 自定义翻译服务设置无法保存，以及部分设备无法打开网页播放器或在线游戏的问题。\n- 修复 Web 端保存一组设置时误提交其他草稿的问题。编辑酒馆消息遇到版本冲突时可先查看新版。\n\n### 插件更新\n\n- 推特（X）0.0.29 适配新版推荐、搜索、详情和评论。\n- 每日大赛 0.0.16 支持分类目录和长按详情标签订阅。\n- Hentai ASMR 0.0.6、EroASMR 0.0.5、黑料网 0.0.16、51吃瓜网 0.0.16、PixiBB 0.0.11、秀人网 0.0.11 支持分类目录。\n- PornPics 0.0.13、CosplayTele 0.0.8、NudeCosplay 0.0.8、E-Hentai 0.0.28、禁漫天堂 0.0.24、nhentai 0.0.15 支持分类目录。\n- 绅士漫画 0.0.10、哔咔漫画 0.0.18、Hanime1 0.0.15、Rule34Video 0.0.14、MissAV 0.0.17、JableTV 0.0.12 支持分类目录。\n- 123AV 0.0.17、SupJav 0.0.14、Pornhub 0.0.17、XVideos 0.0.14、91视频 0.0.18、SpankBang 0.0.16 支持分类目录。\n- Eporner 0.0.13、Thumbzilla 0.0.13、iXXX 0.0.22、TubeSafari 0.0.12、肉视频 0.0.5、Fyptt 0.0.9 支持分类目录。\n- RedGifs 0.0.8、黄豆短剧 0.0.14、91短剧 0.0.14、黄果短剧 0.0.17、肉视频短剧 0.0.5、XloveCam 0.0.10 支持分类目录...",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
-          "size": 21463912,
-          "buildVersion": "101",
-          "minOSVersion": "15.0",
-          "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379"
         }
       ],
       "appPermissions": {
@@ -1655,8 +1655,8 @@
     {
       "title": "自动同步完成 (38 个应用)",
       "identifier": "auto-sync-status",
-      "caption": "最后检查时间：2026-12-30 · 每 6 小时自动更新",
-      "date": "2026-12-30T23:58:43Z",
+      "caption": "最后检查时间：2026-12-31 · 每 6 小时自动更新",
+      "date": "2026-12-31T04:08:49Z",
       "tintColor": "#4F46E5",
       "notify": false
     }
