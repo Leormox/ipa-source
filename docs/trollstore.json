@@ -839,6 +839,16 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-31T11:31:20Z",
+          "localizedDescription": "# Nuvio 1.1.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose **Stable** in **Settings → About → Update channel** for fewer updates and a more stable build. Choose **Beta** for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on **Beta** until you switch.\n>\n> On iOS, choose the [stable or beta source](https://github.com/NuvioMedia/NuvioMobile#get-nuvio-mobile) in AltStore or SideStore.\n\n## What's new\n\n### Episode calendar\n- See when new episodes air for shows you watch or have in your library. Switch between Agenda and Month views, with layouts for tablets and phones in landscape (@tapframe)\n- Calendar marks season premieres and hides shows marked On Hold or Dropped (@skoruppa)\n- Episode release alerts now follow the schedule in Calendar (@tapframe)\n- Continue Watching can show premieres of new series in your library, with shorter air dates on poster cards (@skoruppa, @Alr67)\n\n### Library and tracking\n- Organize your Nuvio library by Watching, Plan to Watch, On Hold, Completed, or Dropped. Statuses update as you watch and sync across devices (@...",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+          "size": 93876117,
+          "buildVersion": "172",
+          "minOSVersion": "16.1",
+          "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f"
+        },
+        {
           "version": "1.1.0-beta.13",
           "date": "2026-12-29T07:20:15Z",
           "localizedDescription": "> [!IMPORTANT]\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\n\n- e8dc38deb match detail action icons @tapframe  \n- [Update Spanish mobile translations (#3238)](https://github.com/NuvioMedia/NuvioMobile/pull/3238) @IberianSoldierPC  \n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3240)](https://github.com/NuvioMedia/NuvioMobile/pull/3240) @jhojhocraazy  \n- [i18n: add French strings for Usenet filters and partial sync status (#3210)](https://github.com/NuvioMedia/NuvioMobile/pull/3210) @SK-Gits  \n- [Fix #3199: Keep the subtitle when switching to other decoders (#3207)](https://github.com/NuvioMedia/NuvioMobile/pull/3207) @DAnaeto  \n- [Fix #3198: Apply an audio track picked while the video loads (#3206)](https://github.com/NuvioMedia/NuvioMobile/pull/3206) @DAnaeto  \n- [Fix #3197: Select an add-on ASS subtitle despite a preferred language (#3205)](https://github.com/NuvioMedia/NuvioMobile/pull/3205) @DAnaeto  \n- [Fix #3196: Restore the right one of several matching audio tracks (#3204)](https://github.com/NuvioMedia/NuvioMobile/pull/3204...",
@@ -877,16 +887,6 @@
           "buildVersion": "168",
           "minOSVersion": "16.1",
           "sha256": "7e8a9fdfba4db1a3bad30c0234c14e76705ce436f8265536321c4049f593571c"
-        },
-        {
-          "version": "1.1.0-beta.9",
-          "date": "2026-12-16T04:45:04Z",
-          "localizedDescription": "> [!IMPORTANT]\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\n\n- f60d4fe29 fix(app): play the splash animation with every theme @skoruppa  \n- [fix(player): match the skip button to TV (#3041)](https://github.com/NuvioMedia/NuvioMobile/pull/3041) @skoruppa  \n- [fix(android): restore the transparent status bar after the splash screen exits (#3046)](https://github.com/NuvioMedia/NuvioMobile/pull/3046) @skoruppa  \n- aaceeca8f fix(watching): preserve resume when watched completion is behind resume position @ofers  \n- [feat(simkl): Simkl rewatches with TV parity (builds on #1881) (#2844)](https://github.com/NuvioMedia/NuvioMobile/pull/2844) @skoruppa  \n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3035)](https://github.com/NuvioMedia/NuvioMobile/pull/3035) @jhojhocraazy  \n- [fix(subtitles): load external ASS subtitles into libass without reloading the video (#3043)](https://github.com/NuvioMedia/NuvioMobile/pull/3043) @skoruppa  \n- [fix(subtitles): keep imported font selected across devices (#3039)](https://github.com/NuvioMedia/NuvioMobil...",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
-          "size": 92996675,
-          "buildVersion": "167",
-          "minOSVersion": "16.1",
-          "sha256": "2048bf139375e6891f2d241fd81e799eacc2c4ae76e2fa83286a04fc2e4bb55b"
         }
       ],
       "appPermissions": {
@@ -1689,7 +1689,7 @@
       "title": "自动同步完成 (39 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-31 · 每 6 小时自动更新",
-      "date": "2026-12-31T10:55:13Z",
+      "date": "2026-12-31T13:37:49Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

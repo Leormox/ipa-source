@@ -640,15 +640,15 @@
     }
   },
   "nuvio": {
-    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
-    "assetSize": 93870710,
-    "assetUpdated": "2026-12-29T06:44:59Z",
-    "actualSize": 93870710,
-    "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
-    "tag": "1.1.0-beta.13",
+    "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+    "assetSize": 93876117,
+    "assetUpdated": "2026-12-31T10:32:17Z",
+    "actualSize": 93876117,
+    "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f",
+    "tag": "1.1.0",
     "bundleIdentifier": "com.nuvio.media",
-    "version": "1.1.0-beta.13",
-    "buildVersion": "171",
+    "version": "1.1.0",
+    "buildVersion": "172",
     "minOSVersion": "16.1",
     "privacy": {
       "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
@@ -689,6 +689,13 @@
         "minOSVersion": "16.1",
         "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
         "size": 93870710
+      },
+      "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa": {
+        "version": "1.1.0",
+        "buildVersion": "172",
+        "minOSVersion": "16.1",
+        "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f",
+        "size": 93876117
       }
     }
   },
