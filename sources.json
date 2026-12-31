@@ -500,6 +500,18 @@
       "description": "持续更新的 TikTok 增强版（BHTikTok++ 继任者 RXTikTok，来自 WuXu1 源，支持去广告、无水印下载、地区切换等）。"
     },
     {
+      "id": "douduo",
+      "name": "DouDuo",
+      "type": "github",
+      "repo": "81199000/DouDuo",
+      "asset_regex": "^DouDuo-.*-unsigned\\.ipa$",
+      "developer": "81199000",
+      "subtitle": "Third-party Douyin client (SwiftUI)",
+      "category": "entertainment",
+      "tintColor": "#111827",
+      "description": "抖多：开源免费的第三方抖音客户端（原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad，支持推荐/关注/直播/弹幕/评论/预缓存）。"
+    },
+    {
       "id": "reynard-browser",
       "name": "Reynard Browser",
       "type": "github",

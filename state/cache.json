@@ -1261,5 +1261,34 @@
       "NSPhotoLibraryUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
       "NSUserTrackingUsageDescription": "This allows TikTok to provide you with a better ads experience."
     }
+  },
+  "douduo": {
+    "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+    "assetSize": 25364557,
+    "assetUpdated": "2026-12-25T12:07:24Z",
+    "actualSize": 25364557,
+    "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
+    "tag": "v3.3.0",
+    "bundleIdentifier": "me.rrmm.douduo",
+    "version": "3.3.0",
+    "buildVersion": "163",
+    "minOSVersion": "26.0",
+    "privacy": {
+      "NSCameraUsageDescription": "发布作品时拍摄视频或照片，扫电视上的二维码",
+      "NSLocalNetworkUsageDescription": "抖多需要访问本地网络，才能找到家里的电视，看它正在播什么，给它装应用、传壁纸",
+      "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
+      "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
+      "NSPhotoLibraryUsageDescription": "发布作品、传电视壁纸时从相册选择视频或图片"
+    },
+    "displayName": "抖多",
+    "history": {
+      "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa": {
+        "version": "3.3.0",
+        "buildVersion": "163",
+        "minOSVersion": "26.0",
+        "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
+        "size": 25364557
+      }
+    }
   }
 }
