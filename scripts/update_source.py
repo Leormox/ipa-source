@@ -34,6 +34,11 @@ from typing import Any
 
 from PIL import Image, ImageDraw, ImageFont
 
+try:
+    import liblzfse  # type: ignore[import-not-found]
+except ImportError:
+    liblzfse = None
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "sources.json"
 DOCS_DIR = ROOT / "docs"
@@ -241,13 +246,194 @@ def generate_monogram_icon(label: str, color_hex: str, size: int = 256) -> bytes
     return out.getvalue()
 
 
+def _read_bom_tree(data: bytes, blocks: list[tuple[int, int]], blk_idx: int) -> list[tuple[bytes, bytes]]:
+    """Walk all leaf entries of an Apple BOM B-tree block."""
+    off, length = blocks[blk_idx]
+    tree = data[off : off + length]
+    if len(tree) < 21 or tree[:4] != b"tree":
+        return []
+    _, _, child_idx, _, _, _ = struct.unpack(">4sIIIIB", tree[:21])
+    curr = child_idx
+    visited: set[int] = set()
+    while curr != 0 and curr not in visited:
+        visited.add(curr)
+        boff, blen = blocks[curr]
+        is_leaf, _, _, _ = struct.unpack(">HHII", data[boff : boff + 12])
+        if is_leaf:
+            break
+        curr = struct.unpack(">I", data[boff + 12 : boff + 16])[0]
+
+    results: list[tuple[bytes, bytes]] = []
+    visited.clear()
+    while curr != 0 and curr not in visited:
+        visited.add(curr)
+        boff, blen = blocks[curr]
+        node = data[boff : boff + blen]
+        is_leaf, count, fwd, _ = struct.unpack(">HHII", node[:12])
+        pos = 12
+        for _ in range(count):
+            val_idx, key_idx = struct.unpack(">II", node[pos : pos + 8])
+            pos += 8
+            koff, klen = blocks[key_idx]
+            voff, vlen = blocks[val_idx]
+            results.append((data[koff : koff + klen], data[voff : voff + vlen]))
+        curr = fwd
+    return results
+
+
+def _decompress_celm_chunk(comp: int, payload: bytes) -> bytes | None:
+    if comp == 0:
+        return payload
+    if comp == 2:
+        return zlib.decompress(payload)
+    if comp in (3, 4):
+        if liblzfse is None:
+            return None
+        return liblzfse.decompress(payload)
+    return None
+
+
+def _decode_csi_bgra(v: bytes) -> bytes | None:
+    """Decode an ISTC (CoreUI Structured Image) BGRA rendition into normalized PNG bytes."""
+    if len(v) < 184 or v[:4] != b"ISTC":
+        return None
+    _, _, w, h, _, pixfmt = struct.unpack("<IIIIII", v[4:28])
+    if struct.pack("<I", pixfmt) != b"BGRA" or w < 16 or h < 16:
+        return None
+    info_len, bm_cnt = struct.unpack("<II", v[168:176])
+    bm_start = 176 + info_len + (bm_cnt + 1) * 4
+    if bm_start + 16 > len(v) or v[bm_start : bm_start + 4] != b"MLEC":
+        return None
+    bm_ver, bm_comp, bm_len = struct.unpack("<III", v[bm_start + 4 : bm_start + 16])
+
+    raw_pixels = bytearray()
+    if bm_ver >= 2:
+        cpos = bm_start + 16
+        for _ in range(bm_len):
+            if cpos + 20 > len(v) or v[cpos : cpos + 4] != b"KCBC":
+                return None
+            _, _, _, c_len = struct.unpack("<IIII", v[cpos + 4 : cpos + 20])
+            chunk = _decompress_celm_chunk(bm_comp, v[cpos + 20 : cpos + 20 + c_len])
+            if chunk is None:
+                return None
+            raw_pixels.extend(chunk)
+            cpos += 20 + c_len
+    else:
+        chunk = _decompress_celm_chunk(bm_comp, v[bm_start + 16 : bm_start + 16 + bm_len])
+        if chunk is None:
+            return None
+        raw_pixels.extend(chunk)
+
+    if len(raw_pixels) < w * h * 4 or len(raw_pixels) % h != 0:
+        return None
+    stride = len(raw_pixels) // h
+    img = Image.frombytes("RGBA", (w, h), bytes(raw_pixels), "raw", "BGRA", stride, 1)
+    out = io.BytesIO()
+    img.save(out, format="PNG")
+    return normalize_icon_png(out.getvalue())
+
+
+def _extract_icon_from_assets_car(car_bytes: bytes, icon_prefixes: list[str]) -> bytes | None:
+    """Extract the highest-resolution primary app icon from an Apple Assets.car (BOMStore)."""
+    if len(car_bytes) < 32 or car_bytes[:8] != b"BOMStore":
+        return None
+    try:
+        _, _, _, idx_off, _, vars_off, _ = struct.unpack(">8sIIIIII", car_bytes[:32])
+        num_entries = struct.unpack(">I", car_bytes[idx_off : idx_off + 4])[0]
+        blocks = [
+            struct.unpack(">II", car_bytes[idx_off + 4 + i * 8 : idx_off + 4 + (i + 1) * 8])
+            for i in range(num_entries)
+        ]
+        num_vars = struct.unpack(">I", car_bytes[vars_off : vars_off + 4])[0]
+        pos = vars_off + 4
+        vars_map: dict[str, int] = {}
+        for _ in range(num_vars):
+            blk_idx, name_len = struct.unpack(">IB", car_bytes[pos : pos + 5])
+            pos += 5
+            vname = car_bytes[pos : pos + name_len].decode("utf-8", "replace")
+            pos += name_len
+            vars_map[vname] = blk_idx
+
+        if "KEYFORMAT" not in vars_map or "RENDITIONS" not in vars_map:
+            return None
+
+        kf_off, kf_len = blocks[vars_map["KEYFORMAT"]]
+        kf = car_bytes[kf_off : kf_off + kf_len]
+        _, _, kf_cnt = struct.unpack("<4sII", kf[:12])
+        kf_attrs = struct.unpack(f"<{kf_cnt}I", kf[12 : 12 + kf_cnt * 4])
+
+        wanted = [p.replace(".png", "").lower() for p in icon_prefixes if p]
+        target_ids: set[int] = set()
+        fallback_ids: set[int] = set()
+        if "FACETKEYS" in vars_map:
+            for fk, fv in _read_bom_tree(car_bytes, blocks, vars_map["FACETKEYS"]):
+                fname = fk.decode("utf-8", "replace").lower()
+                if len(fv) < 6:
+                    continue
+                _, _, cnt = struct.unpack("<HHH", fv[:6])
+                attrs = dict(struct.unpack("<HH", fv[6 + i * 4 : 10 + i * 4]) for i in range(cnt))
+                ident = attrs.get(17)
+                if ident is None:
+                    continue
+                if any(fname == w or fname.startswith(w) for w in wanted):
+                    target_ids.add(ident)
+                elif ("appicon" in fname or "icon" in fname) and not any(
+                    bad in fname for bad in ("launch", "splash", "logo", "glyph", "/")
+                ):
+                    fallback_ids.add(ident)
+
+        if not target_ids:
+            target_ids = fallback_ids
+
+        candidates: list[tuple[tuple[int, int, int, int], bytes]] = []
+        for rk, rv in _read_bom_tree(car_bytes, blocks, vars_map["RENDITIONS"]):
+            if len(rv) < 184 or rv[:4] != b"ISTC":
+                continue
+            _, _, w, h, _, pixfmt = struct.unpack("<IIIIII", rv[4:28])
+            if struct.pack("<I", pixfmt) != b"BGRA" or w < 60 or h < 60 or w != h:
+                continue
+            layout = struct.unpack("<H", rv[36:38])[0]
+            if layout == 1004:  # packed texture atlas
+                continue
+            rname = rv[40:168].split(b"\x00", 1)[0].decode("utf-8", "replace")
+            rname_l = rname.lower()
+            if rname_l.startswith("zzzzpackedasset"):
+                continue
+
+            key_vals = struct.unpack(f"<{len(rk) // 2}H", rk)
+            key_dict = {
+                kf_attrs[i]: key_vals[i]
+                for i in range(min(len(kf_attrs), len(key_vals)))
+                if key_vals[i] != 0
+            }
+            ident = key_dict.get(17)
+            part = key_dict.get(2, 0)
+            appearance = key_dict.get(7, 0)
+
+            matches_target = 1 if (ident in target_ids or any(rname_l.startswith(w) for w in wanted)) else 0
+            if target_ids and not matches_target and "icon" not in rname_l:
+                continue
+            is_default_look = 1 if (appearance == 0 and "dark" not in rname_l and "tinted" not in rname_l) else 0
+            is_appicon_part = 1 if part == 220 else 0
+            candidates.append(((matches_target, is_default_look, is_appicon_part, w), rv))
+
+        for _, rv in sorted(candidates, key=lambda x: x[0], reverse=True):
+            try:
+                norm = _decode_csi_bgra(rv)
+                if norm:
+                    return norm
+            except Exception:
+                continue
+    except Exception:
+        return None
+    return None
+
+
 def extract_icon_from_ipa(zf: zipfile.ZipFile, app_dir: str, info: dict[str, Any]) -> bytes | None:
-    """Find and normalize the highest-resolution icon PNG inside Payload/*.app/."""
+    """Find and normalize the highest-resolution icon PNG inside Payload/*.app/ (loose PNGs or Assets.car)."""
     names = zf.namelist()
     app_prefix = app_dir.rstrip("/") + "/"
     app_pngs = [n for n in names if n.startswith(app_prefix) and "/" not in n[len(app_prefix):] and n.lower().endswith(".png")]
-    if not app_pngs:
-        return None
 
     icon_prefixes: list[str] = []
     for key in ("CFBundleIcons", "CFBundleIcons~ipad"):
@@ -276,9 +462,6 @@ def extract_icon_from_ipa(zf: zipfile.ZipFile, app_dir: str, info: dict[str, Any
             if any(k in base for k in ("appicon", "icon")) and not any(bad in base for bad in ("launch", "splash", "logo", "glyph")):
                 matched.append(n)
 
-    if not matched:
-        return None
-
     # Sort by file size descending (bigger PNG usually = higher resolution)
     # Prefer @3x / 60x60 / 76x76 / 1024 when close in size
     def score(path: str) -> tuple[int, int]:
@@ -301,6 +484,11 @@ def extract_icon_from_ipa(zf: zipfile.ZipFile, app_dir: str, info: dict[str, Any
                 return norm
         except Exception:
             continue
+
+    car_path = f"{app_prefix}Assets.car"
+    if car_path in names:
+        return _extract_icon_from_assets_car(zf.read(car_path), icon_prefixes)
+
     return None
 
 
