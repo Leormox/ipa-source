@@ -1408,6 +1408,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.20.0",
+          "date": "2026-12-31T19:03:11Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- 在设置页搜索功能名称，点击结果即可跳到对应设置。\n- Apple、Windows 和 Linux 可在设置中检查软件更新，下载适用的安装包。Windows 便携版更新会保留数据目录，macOS 新增 PKG 安装包。\n- Web 可提醒软件和插件更新。管理员配置宿主机升级任务后，可从网页发起升级，服务会暂停并备份数据。\n- Android 和 Apple 设备可批量检测所选站点，按结果筛选并手动停用。Apple 设备也可以从仓库批量审阅和安装站点。\n- 点击短视频卡片即可从所选视频开始播放。默认循环当前视频，打开“自动连播”后按列表顺序播放。短剧支持上下滑动切集。\n- Linux 阅读器支持章内搜索、分页翻阅和从当前位置朗读，在线阅读和离线阅读都能从目录切章。\n- Web 服务端可在“隐私与安全”中设置实例账号和密码，在“网络”中调整代理、自定义 DoH 和内网模型访问权限。\n\n### 改进\n\n- Web 端从下载列表打开作品时，可在已下载的章节间切换，查看离线字幕并从上次的位置继续播放。\n- Windows 和 Linux 可调整双击快进或快退的秒数和长按播放倍速。Windows 支持在图文详情中连续浏览图片和视频。\n- 双页阅读漫画时，宽页可以独占一屏。Apple、Windows 和 Linux 的本地漫画阅读也支持双页显示。\n- Windows 发现页和站点页可更早显示首批作品。鼠标停在横向列表上时，滚轮上下滚动页面，按住 Shift 再滚动可横移列表。\n- Windows 支持按标签页记录返回与前进，侧栏将“发现”与“全部域”分开，发现页筛选条和域标签支持按窗口宽度换行与翻页。\n- 优化各端首页和站点列表的分页加载与导航布局，Linux 普通浏览支持滚动自动加载，打开设置时不再自动聚焦搜索框。\n- Windows 漫画阅读器可用工具栏或 Ctrl 加滚轮缩放，点击百分比恢复原始大小。\n- 酒馆可连接可信内网中的模型服务。使用 HTTP 时不能发送 API 密钥，对话内容会以明文传输。\n- 漫画导出会缩短过长的文件名，保留已有的同名文件。导出失败时会提示检查存储空间、写入权限或下载内容。\n\n### 修复\n\n- 修复了从本地文件安装站点插件后，恢复备份时可能误报文件无效的问题。\n- 修复了漫画末页仅预加载或加载失败时，章节可能被提前标为已读的问题。回看前页时会保留章节已读状态。\n- 修复了检查插件更新时，可能把暂不兼容的插件误判为已撤回的问题。\n- 修复了调整字号、重新排版或切换章节后，小说阅读进度可能跳到错误位置的问题。\n- 修复了站点检测结果刷新时，正在进行的插件安装或更新可能中断的问题。\n- 修复了 Windows 设置搜索框使用输入法时，候选词尚未确认就触发搜索的问题。\n\n### 插件更新\n\n- Pixiv 0...",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+          "size": 23413798,
+          "buildVersion": "109",
+          "minOSVersion": "15.0",
+          "sha256": "5caf7ab2f7119016a7338b8307eb771ea31a8b2678323a029e7ed7bfb40bc0ea"
+        },
+        {
           "version": "0.19.2",
           "date": "2026-12-31T02:48:13Z",
           "localizedDescription": "## 中文\n\n### 新功能\n\n- 最近的收藏和屏蔽操作可以逐项撤销。连续操作多部作品时，也可以一次撤销整组更改。\n- Android 和 Linux 恢复备份前可先预览内容，确认哪些数据会合并、哪些设置和站点登录状态可能被替换。\n- Android 支持从仓库批量安装站点。可以按分类和关键词筛选，安装前统一核对版本和访问范围。\n- Web 服务端可同时开放 HTTPS 代理和可信局域网 HTTP 直连。两个入口共用书库，分别登录和退出。\n\n### 改进\n\n- 内容翻译会保留已完成的译文，重新打开时可以直接阅读。小说按阅读位置逐段翻译，网络中断时仍可阅读原文。无痕模式不会保存新译文。\n- 以图搜图时可以拖动选区或输入四条边界的像素值，上传前能更精确地裁剪图片。\n- 聚合搜索可以单独重试加载失败的站点。添加订阅时会根据站点和订阅类型提示应填写的内容。\n- 调整了作品详情页的阅读、播放和目录入口，窄屏和大字号下更容易找到常用操作。\n- Apple 设备开启隐私遮罩后，弹窗也会随主窗口隐藏内容。返回书库时更容易回到上次浏览的位置。\n- 酒馆回复保存失败时可以重试或复制未保存的内容。生成会话摘要时可以选择纳入最近多少条消息。\n\n### 修复\n\n- 修复了在一个窗口确认删除历史记录时，另一个窗口刚更新的进度也可能被删除的问题。\n- 修复了小说译文与原文字数不同时，切换显示语言后阅读位置可能偏移的问题。\n- 修复了 Apple 设备在短视频列表加载下一页时点击下一条，加载完成后仍停留在原视频的问题。\n- 修复了 Apple 设备完成站点验证后，应用仍可能提示验证未完成的问题。\n\n### 插件更新\n\n- MissAV 0.0.20 改用 missav.live 为主站，保留 missav.ai 作为备用站，兼容两个域名的作品链接。\n\n## English\n\n### New\n\n- You can undo recent changes to favorites and blocked items individually or undo a group of changes made in quick succession.\n- On Android and Linux, preview a backup before restoring it to see which data will merge and which settings and site sign-ins may be replaced.\n- Android can install multiple sites from a repository at once. Filter by category or keyword and review versions and permissions befor...",
@@ -1446,22 +1456,13 @@
           "buildVersion": "103",
           "minOSVersion": "15.0",
           "sha256": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925"
-        },
-        {
-          "version": "0.18.4",
-          "date": "2026-12-26T21:14:34Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 站点列表和搜索结果会显示当前页码。点按页码即可跳到指定页，加载下一页时仍能看到正在浏览的页码。\n- 站点自动验证时会显示当前步骤，方便区分人机验证、站点确认和重新加载。\n\n### 改进\n\n- 从作品列表打开详情或返回列表时，已加载的封面可以直接复用。清理缓存空间时会优先保留近期看过的封面。\n- 向后跳页时可从已加载的位置继续，减少重复等待。Android 和 Web 还可以直接定位到已加载的页面。\n\n### 修复\n\n- 修复 Android 站点列表、书库和历史记录有时无法完全回到顶部的问题。\n\n### 插件更新\n\n- PixiBB 0.0.12 加快了推荐列表的首次加载和翻页速度。\n\n## English\n\n### New\n\n- Android now shows the current page in site listings and search results. Tap the page number to jump to another page. The number stays visible while the next page loads.\n- Automatic site verification now shows which step is in progress, including human verification, site confirmation and reloading content.\n\n### Improvements\n\n- Lists and detail pages reuse loaded covers when you open a work or return to the list. Recently viewed covers get priority when the cache fills up.\n- Forward jumps can resume from the last loaded page. Android and Web can also jump directly to pages already on screen or in the loaded list.\n\n### Fixes\n\n- Fixed an issue on Android where scrolling back to the top could stop short in site listings, the library and history.\n\n### Plugin updates\n\n- PixiBB 0.0.12 speeds up the first page of recommendations and subsequent pages.",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-          "size": 21482863,
-          "buildVersion": "102",
-          "minOSVersion": "15.0",
-          "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
+          "NSLocalNetworkUsageDescription": "Connect to the AI service you configured on your local network.",
           "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
         }
       },
@@ -1607,6 +1608,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "3.4.0",
+          "date": "2026-12-31T16:13:28Z",
+          "localizedDescription": "# DouDuo 3.4.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n## 优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n## 修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+          "size": 25406829,
+          "buildVersion": "164",
+          "minOSVersion": "26.0",
+          "sha256": "22cdf92e43ef2f8166af0cfc532c468c39ded3a1b4ef4843a654f5b221f11d55"
+        },
+        {
           "version": "3.3.0",
           "date": "2026-12-25T12:07:02Z",
           "localizedDescription": "# DouDuo 3.3.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n## 优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n## 修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
@@ -1635,7 +1646,7 @@
       "title": "自动同步完成 (38 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2026-12-31 · 每 6 小时自动更新",
-      "date": "2026-12-31T13:37:49Z",
+      "date": "2026-12-31T22:56:12Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

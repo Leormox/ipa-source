@@ -1146,18 +1146,19 @@
     }
   },
   "hentai-park": {
-    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
-    "assetSize": 22833955,
-    "assetUpdated": "2026-12-31T02:47:54Z",
-    "actualSize": 22833955,
-    "sha256": "05744474aa1f91e972c18ecee0b795bcd05594d26cb5045036d18ceb005c52d7",
-    "tag": "v0.19.2",
+    "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+    "assetSize": 23413798,
+    "assetUpdated": "2026-12-31T19:02:50Z",
+    "actualSize": 23413798,
+    "sha256": "5caf7ab2f7119016a7338b8307eb771ea31a8b2678323a029e7ed7bfb40bc0ea",
+    "tag": "v0.20.0",
     "bundleIdentifier": "com.hentaipark.hentaiPark",
-    "version": "0.19.2",
-    "buildVersion": "107",
+    "version": "0.20.0",
+    "buildVersion": "109",
     "minOSVersion": "15.0",
     "privacy": {
       "NSFaceIDUsageDescription": "Authenticate to unlock HentaiPark.",
+      "NSLocalNetworkUsageDescription": "Connect to the AI service you configured on your local network.",
       "NSPhotoLibraryAddUsageDescription": "Save the selected page to your photo library."
     },
     "displayName": "HentaiPark",
@@ -1217,6 +1218,13 @@
         "minOSVersion": "15.0",
         "sha256": "05744474aa1f91e972c18ecee0b795bcd05594d26cb5045036d18ceb005c52d7",
         "size": 22833955
+      },
+      "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa": {
+        "version": "0.20.0",
+        "buildVersion": "109",
+        "minOSVersion": "15.0",
+        "sha256": "5caf7ab2f7119016a7338b8307eb771ea31a8b2678323a029e7ed7bfb40bc0ea",
+        "size": 23413798
       }
     }
   },
@@ -1270,15 +1278,15 @@
     }
   },
   "douduo": {
-    "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-    "assetSize": 25364557,
-    "assetUpdated": "2026-12-25T12:07:24Z",
-    "actualSize": 25364557,
-    "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
-    "tag": "v3.3.0",
+    "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+    "assetSize": 25406829,
+    "assetUpdated": "2026-12-31T16:13:59Z",
+    "actualSize": 25406829,
+    "sha256": "22cdf92e43ef2f8166af0cfc532c468c39ded3a1b4ef4843a654f5b221f11d55",
+    "tag": "v3.4.0",
     "bundleIdentifier": "me.rrmm.douduo",
-    "version": "3.3.0",
-    "buildVersion": "163",
+    "version": "3.4.0",
+    "buildVersion": "164",
     "minOSVersion": "26.0",
     "privacy": {
       "NSCameraUsageDescription": "发布作品时拍摄视频或照片，扫电视上的二维码",
@@ -1295,6 +1303,13 @@
         "minOSVersion": "26.0",
         "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
         "size": 25364557
+      },
+      "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa": {
+        "version": "3.4.0",
+        "buildVersion": "164",
+        "minOSVersion": "26.0",
+        "sha256": "22cdf92e43ef2f8166af0cfc532c468c39ded3a1b4ef4843a654f5b221f11d55",
+        "size": 25406829
       }
     }
   }
