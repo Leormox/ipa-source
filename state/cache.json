@@ -219,12 +219,12 @@
     }
   },
   "ytmace": {
-    "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-    "assetSize": 106355420,
-    "assetUpdated": "2026-12-23T18:08:03Z",
-    "actualSize": 106355420,
-    "sha256": "3ded07db115afbccb39f2d5c83d698131fa85b21b722197f55b4dbd48b37a36f",
-    "tag": "v0.2.1",
+    "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+    "assetSize": 106407798,
+    "assetUpdated": "2027-01-01T22:01:42Z",
+    "actualSize": 106407798,
+    "sha256": "36b7dd40d8e0fbf529b1b664404823e93894803652a7665a259de6297964f21a",
+    "tag": "v0.2.2",
     "bundleIdentifier": "com.google.ios.youtubemusic",
     "version": "9.51.1",
     "buildVersion": "9.51.1",
@@ -254,6 +254,13 @@
         "minOSVersion": "17.0",
         "sha256": "3ded07db115afbccb39f2d5c83d698131fa85b21b722197f55b4dbd48b37a36f",
         "size": 106355420
+      },
+      "https://github.com/itzzace/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa": {
+        "version": "9.51.1",
+        "buildVersion": "9.51.1",
+        "minOSVersion": "17.0",
+        "sha256": "36b7dd40d8e0fbf529b1b664404823e93894803652a7665a259de6297964f21a",
+        "size": 106407798
       }
     }
   },
