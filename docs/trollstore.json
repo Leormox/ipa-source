@@ -120,6 +120,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1.1",
+          "date": "2027-01-01T04:44:58Z",
+          "localizedDescription": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\n- WUA, WUD, WUX, WUHB, RPX\n- Faster interpreter: instruction fusion, caching, multithreading\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\n- JIT, multicore emulation, async shaders, dynamic memory\n- Community patches match each game to cut crashes, glitches, instability\n- Per-game settings: resolution, filters, language, dual-screen volume, overlay\n- Import key files and save guidance\n- Apple TV layouts; pointer control for the GamePad\n- Import folder ROMs and DLC; delete DLC or the local game separately\n\nNew Pokéwalker\nTake a Pokémon for a stroll on iPhone and Apple Watch.\n- Works with melonDS, DeSmuME, and PokeDaisyDS\n- Earn Watts from real steps, catch Pokémon, find items, bring rewards back\n- Classic LCD, buttons, and controls\n- Enhanced Mode: touch, LCD colors, daily goal, stroll history\n- Apple Watch: Digital Crown controls, syncs with iPhone games\n- Manage multiple Pokéwalkers and switch partners\n\nPokeDais...",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "buildVersion": "5",
+          "minOSVersion": "15.0",
+          "sha256": "e39a938f44f27a2e10934624ad36ad4432ec78c527bc2315046660aed29570b2"
+        },
+        {
           "version": "2.1.0",
           "date": "2026-12-16T01:25:41Z",
           "localizedDescription": "- Added PS2 support\n  · RetroAchievements\n  · Advanced core settings\n  · Online Cheat Codes, resolution, and Save States\n- Added PSV support\n  · JIT support\n  · Advanced core settings\n  · Online Cheat Codes, patches, mods, and trophies\n- Integrated the PokeDaisy core\n  · A creative, powerful core with a built-in game companion\n  · GB, GBC, GBA, and NDS\n  · Dual-screen skins for GB, GBC, and GBA\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\n- Added watchOS support\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\n  · Game Save sync\n  · Screenshots, Fast Forward, Save States, and volume\n  · Manage watchOS games anytime from Manic EMU on iOS\n- Added tvOS support\n  · Nearly the same experience as Manic EMU on iOS\n  · Same platforms as iOS, except WebKit cores such as J2ME and Flash\n  · Two Library modes\n  · Transfer mode uses your iPhone or iPad as external storage: data is read from the device and written back to iOS in real time\n  · Local mode stores data on Apple TV\n  · Global navigation with Siri Remote and external controllers\n  · Top Shelf shortcuts for history and the Library\n  · Use the iOS Remote app trackpad a...",
@@ -135,9 +145,10 @@
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
           "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
-          "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
           "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
           "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+          "NSMotionUsageDescription": "Manic EMU uses your steps to earn Pokéwalker Watts and 3DS Play Coins.",
+          "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
           "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
         }
       },
@@ -617,6 +628,16 @@
       "tintColor": "#3B82F6",
       "category": "social",
       "versions": [
+        {
+          "version": "4.3.1",
+          "date": "2027-01-01T05:39:28Z",
+          "localizedDescription": "### Features\n\n- Give each **saved category** a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde)\n  - A saved item's ••• and hold menus have **Categories** to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list\n  - With All Items showing, the Saved page names each item's category\n- Add three **app icons**: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII)\n\n### Fixes\n\n- Fix **Pixel Pals** crashing Apollo, or losing the ball, when you fed your pet or started a game while another game was still going (#2001: @icpryde)\n- Fix a crash while a **picture** was loading and there wasn't enough memory to draw its blurry preview (#2001: @icpryde)\n- Open links written as **app://** on their web page, instead of a tap doing nothing and Open in Safari crashing Apollo (#1981: @EricKirschenmann)\n- Go straight to YouTube when it won't play a video in the post, such as an age-restricted one, with **YouTube** set to Play in Post, instead of stopping at an error in the classic p...",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "size": 142642683,
+          "buildVersion": "308",
+          "minOSVersion": "15.0",
+          "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f"
+        },
         {
           "version": "4.3.0",
           "date": "2026-12-24T20:23:04Z",
@@ -1700,7 +1721,7 @@
       "title": "自动同步完成 (39 个应用)",
       "identifier": "auto-sync-status",
       "caption": "最后检查时间：2027-01-01 · 每 6 小时自动更新",
-      "date": "2027-01-01T04:26:57Z",
+      "date": "2027-01-01T14:05:56Z",
       "tintColor": "#4F46E5",
       "notify": false
     }

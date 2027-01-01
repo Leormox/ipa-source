@@ -81,22 +81,23 @@
     }
   },
   "manic-emu": {
-    "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-    "assetSize": 326348407,
-    "assetUpdated": "2026-12-16T00:37:52Z",
-    "actualSize": 326348407,
-    "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
-    "tag": "v2.1.0",
+    "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+    "assetSize": 354438899,
+    "assetUpdated": "2027-01-01T04:09:56Z",
+    "actualSize": 354438899,
+    "sha256": "e39a938f44f27a2e10934624ad36ad4432ec78c527bc2315046660aed29570b2",
+    "tag": "v2.1.1",
     "bundleIdentifier": "com.aoshuang.manicemu",
-    "version": "2.1.0",
-    "buildVersion": "9",
+    "version": "2.1.1",
+    "buildVersion": "5",
     "minOSVersion": "15.0",
     "privacy": {
       "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
       "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
-      "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
       "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
       "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+      "NSMotionUsageDescription": "Manic EMU uses your steps to earn Pokéwalker Watts and 3DS Play Coins.",
+      "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
       "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
     },
     "displayName": "Manic EMU",
@@ -107,6 +108,13 @@
         "minOSVersion": "15.0",
         "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
         "size": 326348407
+      },
+      "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa": {
+        "version": "2.1.1",
+        "buildVersion": "5",
+        "minOSVersion": "15.0",
+        "sha256": "e39a938f44f27a2e10934624ad36ad4432ec78c527bc2315046660aed29570b2",
+        "size": 354438899
       }
     }
   },
@@ -508,15 +516,15 @@
     }
   },
   "apollo": {
-    "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
-    "assetSize": 138390526,
-    "assetUpdated": "2026-12-24T20:21:21Z",
-    "actualSize": 138390526,
-    "sha256": "4a4ae7283fdc4417ef20d86886f525c9678d9eba5597186a65e196ef048b729b",
-    "tag": "v1.15.11_4.3.0",
+    "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+    "assetSize": 142642683,
+    "assetUpdated": "2027-01-01T05:38:28Z",
+    "actualSize": 142642683,
+    "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f",
+    "tag": "v1.15.11_4.3.1",
     "bundleIdentifier": "com.christianselig.Apollo",
-    "version": "4.3.0",
-    "buildVersion": "307",
+    "version": "4.3.1",
+    "buildVersion": "308",
     "minOSVersion": "15.0",
     "privacy": {
       "NSCameraUsageDescription": "Used to take photos to upload for sharing.",
@@ -541,6 +549,13 @@
         "minOSVersion": "15.0",
         "sha256": "4a4ae7283fdc4417ef20d86886f525c9678d9eba5597186a65e196ef048b729b",
         "size": 138390526
+      },
+      "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa": {
+        "version": "4.3.1",
+        "buildVersion": "308",
+        "minOSVersion": "15.0",
+        "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f",
+        "size": 142642683
       }
     }
   },
