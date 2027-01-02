@@ -1720,8 +1720,8 @@
     {
       "title": "自动同步完成 (39 个应用)",
       "identifier": "auto-sync-status",
-      "caption": "最后检查时间：2027-01-01 · 每 6 小时自动更新",
-      "date": "2027-01-01T22:58:43Z",
+      "caption": "最后检查时间：2027-01-02 · 每 6 小时自动更新",
+      "date": "2027-01-02T03:55:46Z",
       "tintColor": "#4F46E5",
       "notify": false
     }
